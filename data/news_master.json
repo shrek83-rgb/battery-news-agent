@@ -1,5 +1,383 @@
 [
   {
+    "title": "피노, '삼원계 전구체 세계 1위' CNGR 니켈 광산 사들인다",
+    "description": "‘피노’가 2차전지 소재 유통기업에서 광산과 생산시설을 갖춘 종합 소재기업으로 변신에 속도를 내고... 피노가 밝힌 주요 고객군은 한국·미국·일본의 양극재 및 배터리 업체다. 이미 생산설비와 고객 기반을...",
+    "link": "https://dealsite.co.kr/articles/173155",
+    "source": "dealsite.co.kr",
+    "published_at": "2026-12-04",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "피노",
+      "CNGR",
+      "2차전지"
+    ],
+    "summary_3_sentences": [
+      "2차전지 소재 유통기업인 피노가 삼원계 전구체 세계 1위 기업인 CNGR의 니켈 광산을 인수합니다.",
+      "이번 인수를 통해 피노는 광산과 생산시설을 갖춘 종합 소재 기업으로 변모를 가속화할 계획입니다.",
+      "피노의 주요 고객은 한국, 미국, 일본의 양극재 및 배터리 업체입니다."
+    ],
+    "uid": "35b1f3a8494d9d60875972df71eb39dd1b5d85d3"
+  },
+  {
+    "title": "충북도, 앤비티에스 차세대 배터리 공장에 국비 45억 확보",
+    "description": "사업' 2차 공모에 도내 기업 앤비티에스가 선정됐다고 밝혔다. 이번 사업은 국가첨단전략산업의 핵심 소재... 충북도는 이번 투자가 차세대 배터리의 국내 생산기반 확충과 상용화 촉진은 물론 지역 이차전지산업의...",
+    "link": "https://www.newstnt.com/news/articleView.html?idxno=732097",
+    "source": "www.newstnt.com",
+    "published_at": "2026-12-03",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "앤비티에스",
+      "충북도",
+      "국가첨단전략산업"
+    ],
+    "summary_3_sentences": [
+      "충북도 내 기업인 앤비티에스가 국가첨단전략산업 소재·부품·장비 투자지원사업 2차 공모에 선정되어 국비 45억원을 확보했습니다.",
+      "이번 사업 선정으로 앤비티에스는 차세대 배터리 공장을 충주에 구축할 예정입니다.",
+      "충북도는 이번 투자가 차세대 배터리의 국내 생산기반 확충과 상용화 촉진에 기여할 것으로 기대하고 있습니다."
+    ],
+    "uid": "a7bb9ea1bbd0cc2e40ef3be2dbb056601ce2f790"
+  },
+  {
+    "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추...",
+    "description": "미국 배터리 기업 팩토리얼 에너지가 2026년 12월 1일(현지시각) 추가 파트너십을 확보하며 세계 10대 완성차 업체 가운데 6곳과 전고체 배터리 플랫폼 협약을 맺었다. 전기차 전문 매체 일렉트렉은 이날 6개사 전체가...",
+    "link": "https://www.g-enews.com/view.php?ud=202612031918242320fbbec65dfb_1",
+    "source": "www.g-enews.com",
+    "published_at": "2026-12-03",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.theguru.co.kr",
+        "link": "https://www.theguru.co.kr/news/article.html?no=110526"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "팩토리얼 에너지",
+      "현대차",
+      "벤츠"
+    ],
+    "summary_3_sentences": [
+      "미국 배터리 기업 팩토리얼 에너지가 현대차, 벤츠 등 완성차 6곳과 전고체 배터리 플랫폼 협약을 맺었습니다.",
+      "이는 2026년 12월 1일(현지시각) 추가 파트너십 확보를 통해 이루어졌습니다.",
+      "이번 협약은 1200km 주행 가능한 전고체 배터리의 상용화를 앞당길 것으로 보입니다."
+    ],
+    "uid": "35888260156d4913f51841087f5fab53e3c38c96"
+  },
+  {
+    "title": "청주에 차세대 '무음극 배터리' 공장 신축",
+    "description": "사업' 2차 공모에 선정돼 국비 45억원을 확보했다. 이 업체는 이번 공모 선정을 계기로 2028년까지 청주... 도는 이번 생산시설 구축이 차세대 배터리의 국내 생산기반 확충과 상용화를 앞당기고, 충북 이차전지산업의...",
+    "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876989",
+    "source": "www.dynews.co.kr",
+    "published_at": "2026-12-03",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.inews365.com",
+        "link": "https://www.inews365.com/news/article.html?no=946482"
+      },
+      {
+        "source": "www.widedaily.com",
+        "link": "https://www.widedaily.com/news/articleView.html?idxno=305520"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "anode",
+    "companies": [
+      "이차전지산업"
+    ],
+    "summary_3_sentences": [
+      "청주에 차세대 무음극 배터리 공장이 신축될 예정입니다.",
+      "이 사업은 국비 45억원을 확보했으며, 2028년까지 완료를 목표로 합니다.",
+      "이번 생산시설 구축은 차세대 배터리의 국내 생산기반 확충과 상용화를 앞당길 것으로 기대됩니다."
+    ],
+    "uid": "42715dcaf36ec4cd4b1a3c8750ec43efff1fa5a3"
+  },
+  {
+    "title": "리튬이온 넘어 리튬메탈로…충북 차세대 이차전지 생산기반 확충",
+    "description": "리튬이온배터리를 중심으로 성장해 온 충북 이차전지산업이 차세대 배터리 분야로 생산기반을 넓힌다. 3일 충북도에 따르면 산업통상부가 주관한 '2026년도 국가첨단전략산업 소재·부품·장비 투자지원사업' 2차 공모에...",
+    "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115502",
+    "source": "www.ccdn.co.kr",
+    "published_at": "2026-12-03",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.newspim.com",
+        "link": "https://www.newspim.com/news/view/20261203000245"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "장비",
+    "companies": [
+      "충북도",
+      "리튬이온",
+      "이차전지"
+    ],
+    "summary_3_sentences": [
+      "충북 이차전지산업이 리튬이온배터리를 넘어 차세대 배터리 분야로 생산기반을 확장합니다.",
+      "이는 산업통상부의 '2026년도 국가첨단전략산업 소재·부품·장비 투자지원사업' 2차 공모 선정에 따른 것입니다.",
+      "충북도는 이번 사업을 통해 차세대 배터리 생산 기반을 확충하고 관련 산업을 육성할 계획입니다."
+    ],
+    "uid": "851039f4a0084010d46d1450f5c1a35619db0b76"
+  },
+  {
+    "title": "Lithium-ion battery safety bill backed by TN governor-elect heads to Trump’s desk",
+    "published_at": "2026-12-03",
+    "source": "WSMV",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSXRBY2M1NERUbGVBdEZkVGVYVUNUN0ZxTmtaZ2NEQnl4VVpoRGI5aXoyNEZIQzBKU1RLeDBzZFoxd2VxR1RDbk8wVTRoeWxoWTdWYkxEUXB6alcwSTdLM3d4am1aNzhYVEtRRHJiNHlNWHBEN2NSZktyYVhqdWVlek9BTFQxQllIZXBVZnJJMzJxUGg0MU9TanI3TmEwMnVoZjBVdTNQY09LaENONC1z?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPSXRBY2M1NERUbGVBdEZkVGVYVUNUN0ZxTmtaZ2NEQnl4VVpoRGI5aXoyNEZIQzBKU1RLeDBzZFoxd2VxR1RDbk8wVTRoeWxoWTdWYkxEUXB6alcwSTdLM3d4am1aNzhYVEtRRHJiNHlNWHBEN2NSZktyYVhqdWVlek9BTFQxQllIZXBVZnJJMzJxUGg0MU9TanI3TmEwMnVoZjBVdTNQY09LaENONC1z?oc=5\" target=\"_blank\">Lithium-ion battery safety bill backed by TN governor-elect heads to Trump’s desk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSMV</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "TN",
+      "WSMV"
+    ],
+    "summary_3_sentences": [
+      "테네시 주지사 당선인이 지지한 리튬이온 배터리 안전 법안이 트럼프 대통령에게 전달되었습니다.",
+      "이 법안은 리튬이온 배터리의 안전 규정을 강화하는 것을 목표로 합니다.",
+      "향후 리튬이온 배터리 산업에 영향을 미칠 수 있는 중요한 법안입니다."
+    ],
+    "uid": "c9a59239e3b661b299cbb58fbe413b8d701d0f1b"
+  },
+  {
+    "title": "Lithium-ion battery fire risk touches Fayetteville | Opinion",
+    "published_at": "2026-12-03",
+    "source": "The Fayetteville Observer",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEtadWVaMEJ0SVFSMmZ1V1A5VkRVVERwb0NnalJ0em1lZXJkYk1HSUtaRWpfd3VMUHVUY1hESmFqRnV0eEp5bnZhYjlRaG5FUlRrWE40OTk0b3Izc0ZVYUFqSVZQTFp6MVdMOGZXbUpRWjJKdzRMS21wRmpqQm5Ta29GNzJ1Vm9zbjd5TVdGLWdaZTFJMDBLamh0b1RnbVdUeDRfOV9ia1BoNVIxSzR0SllIZ2o0MUZic1lfekFXdjA4YjRLdkc3NA?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEtadWVaMEJ0SVFSMmZ1V1A5VkRVVERwb0NnalJ0em1lZXJkYk1HSUtaRWpfd3VMUHVUY1hESmFqRnV0eEp5bnZhYjlRaG5FUlRrWE40OTk0b3Izc0ZVYUFqSVZQTFp6MVdMOGZXbUpRWjJKdzRMS21wRmpqQm5Ta29GNzJ1Vm9zbjd5TVdGLWdaZTFJMDBLamh0b1RnbVdUeDRfOV9ia1BoNVIxSzR0SllIZ2o0MUZic1lfekFXdjA4YjRLdkc3NA?oc=5\" target=\"_blank\">Lithium-ion battery fire risk touches Fayetteville | Opinion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Fayetteville Observer</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "페이엣빌 지역에서 리튬이온 배터리의 화재 위험성에 대한 우려가 제기되었습니다.",
+      "이는 리튬이온 배터리 사용 증가에 따른 안전 문제에 대한 경각심을 높입니다.",
+      "지역 사회와 관련 기관의 주의 깊은 관리가 필요함을 시사합니다."
+    ],
+    "uid": "870fe0ec0c5bf47039038f7b230e13751e52c2bf"
+  },
+  {
+    "title": "California in Shock as Fire Engulfs Tesla Lithium Battery Warehouse",
+    "published_at": "2026-12-03",
+    "source": "Tasnim",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamkzbDhHU1RNN0xIMHg5ODk3UmZZVjNnbFktQUUwQUhvZkpYbkJqLV9VelV0ZG9oMzBjRFNiS2N0MktYc0ZjdmNGQ1JsQUJUWVVMLWtZYlhIbm9EMXhUNlpycU9ZRW10Q3NScnRzdlg5QXY1ZVgtWVNuZFpCOVgxQlRIWEg0UEtZcGhJMk1uRGdURGl0UzY4V1hfNjFzMGItYVdjeTdYdUFST3dPYzZRN1ROTzJDMmx3ZVNiS9IBwgFBVV95cUxQNEF0RHdBWi1RT2lVczAwY3gzWUNGSGxaVWZINlR0VmlmZnp2UmJ4SEJUMmxsTjlxWTFiZUhCMWFoVDhiVnU3QS1iS3QzMVhnZFU2dW1xcTVJQ09SN19SV1RZaHp5VzNUY25JWHhQcGhON3RuRjJRQUN3SGpTbF80ei1QRGtZeWc5bExJaUZqZVlrTzNPSERvRXNESWY5R1RBWlgzeTBGLWROLTE2aUxNN3c4ZlFSejd0Q1ZDYWJZOWM2dw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPamkzbDhHU1RNN0xIMHg5ODk3UmZZVjNnbFktQUUwQUhvZkpYbkJqLV9VelV0ZG9oMzBjRFNiS2N0MktYc0ZjdmNGQ1JsQUJUWVVMLWtZYlhIbm9EMXhUNlpycU9ZRW10Q3NScnRzdlg5QXY1ZVgtWVNuZFpCOVgxQlRIWEg0UEtZcGhJMk1uRGdURGl0UzY4V1hfNjFzMGItYVdjeTdYdUFST3dPYzZRN1ROTzJDMmx3ZVNiS9IBwgFBVV95cUxQNEF0RHdBWi1RT2lVczAwY3gzWUNGSGxaVWZINlR0VmlmZnp2UmJ4SEJUMmxsTjlxWTFiZUhCMWFoVDhiVnU3QS1iS3QzMVhnZFU2dW1xcTVJQ09SN19SV1RZaHp5VzNUY25JWHhQcGhON3RuRjJRQUN3SGpTbF80ei1QRGtZeWc5bExJaUZqZVlrTzNPSERvRXNESWY5R1RBWlgzeTBGLWROLTE2aUxNN3c4ZlFSejd0Q1ZDYWJZOWM2dw?oc=5\" target=\"_blank\">California in Shock as Fire Engulfs Tesla Lithium Battery Warehouse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tasnim</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "테슬라",
+      "Tesla"
+    ],
+    "summary_3_sentences": [
+      "캘리포니아의 한 테슬라 리튬 배터리 창고에서 화재가 발생했습니다.",
+      "이 화재는 리튬 배터리 저장 시설의 안전 문제에 대한 우려를 증폭시켰습니다.",
+      "사고 원인과 재발 방지 대책 마련이 시급합니다."
+    ],
+    "uid": "5eea009daddfa2f53670ed39e6a6e41de8c8c25c"
+  },
+  {
+    "title": "How should I store lithium RV house batteries for winter, and should I disconnect the solar panels?",
+    "published_at": "2026-12-03",
+    "source": "RVtravel",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOUZYcENRMjVPWWptY1dmU191b1pEMnlsZ1pfWk9NaE1vU1NPcUM3S2ZrMmJfRXh2QzJpOTAxV3RPMzg4d2lxZlRLRTl4SkJSeHNVQkFXY1ZzRENZblpJQlY1REg3WGpsZ0FNMy1GekNtbFlZRXFwUkhFcWJncWczT0d3TDZxM1UzbFE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPOUZYcENRMjVPWWptY1dmU191b1pEMnlsZ1pfWk9NaE1vU1NPcUM3S2ZrMmJfRXh2QzJpOTAxV3RPMzg4d2lxZlRLRTl4SkJSeHNVQkFXY1ZzRENZblpJQlY1REg3WGpsZ0FNMy1GekNtbFlZRXFwUkhFcWJncWczT0d3TDZxM1UzbFE?oc=5\" target=\"_blank\">How should I store lithium RV house batteries for winter, and should I disconnect the solar panels?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RVtravel</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "RV"
+    ],
+    "summary_3_sentences": [
+      "겨울철 리튬 RV(레크리에이션 차량) 하우스 배터리 보관 방법과 태양광 패널 분리 여부에 대한 질문이 제기되었습니다.",
+      "이는 리튬 배터리의 효율적인 동계 관리에 대한 정보를 제공합니다.",
+      "RV 사용자들에게 유용한 실용적인 정보를 담고 있습니다."
+    ],
+    "uid": "64a6f922356ab83f7f871d4dff384831ee9cbd2a"
+  },
+  {
+    "title": "The energy-density cost of stack pressure in solid-state batteries",
+    "published_at": "2026-12-03",
+    "source": "Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtRE1kMDkyWW5YOGhZLW4tX2VuM2xKRTUtemFEcmc1aHh2NE9SMndlRk5PYkVEa3kwc28zd0l6R3FKUUFWVTlfdGdod0FIZW15QUJ3QjZmMDJBeG4wYTI0?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtRE1kMDkyWW5YOGhZLW4tX2VuM2xKRTUtemFEcmc1aHh2NE9SMndlRk5PYkVEa3kwc28zd0l6R3FKUUFWVTlfdGdod0FIZW15QUJ3QjZmMDJBeG4wYTI0?oc=5\" target=\"_blank\">The energy-density cost of stack pressure in solid-state batteries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [],
+    "summary_3_sentences": [
+      "전고체 배터리에서 스택 압력이 에너지 밀도에 미치는 영향에 대한 연구가 진행되었습니다.",
+      "이 연구는 입자 패킹 이론을 통해 전고체 배터리의 성능 한계를 진단하고 극복하는 방법을 제시합니다.",
+      "이는 전고체 배터리 기술 발전에 기여할 수 있는 중요한 연구 결과입니다."
+    ],
+    "uid": "6afec6c0f23a44a3639a431a94906a5ae46e39b5"
+  },
+  {
+    "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+    "published_at": "2026-12-03",
+    "source": "Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTjFPNl9SODR3VW5XcGFhUEZaM1JXcDJFTWVIZ0N4ZkxWTmhIYksyS3JMcThGTE1UU3V3OWxwdzd6NGRLYWFkTHJNVVF3SDg1dDlWMFRsS1U4Mm5DZ0Rj?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTjFPNl9SODR3VW5XcGFhUEZaM1JXcDJFTWVIZ0N4ZkxWTmhIYksyS3JMcThGTE1UU3V3OWxwdzd6NGRLYWFkTHJNVVF3SDg1dDlWMFRsS1U4Mm5DZ0Rj?oc=5\" target=\"_blank\">Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [],
+    "summary_3_sentences": [
+      "입자 패킹 이론을 활용하여 전고체 배터리의 복합 전극 성능 한계를 진단하고 극복하는 방법이 연구되었습니다.",
+      "이 연구는 전고체 배터리의 에너지 밀도와 안정성을 향상시키는 데 기여할 수 있습니다.",
+      "이는 차세대 배터리 기술 개발에 중요한 통찰력을 제공합니다."
+    ],
+    "uid": "40632c13323f5369277eaa227557e9ac576412b8"
+  },
+  {
+    "title": "Short circuit sparks lithium-ion battery fire at OKC recycling plant Wednesday afternoon",
+    "published_at": "2026-12-03",
+    "source": "KOKH",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQclVfTzdQTWtxalo0M2VVOVhOa2hCTlFrMzNVbnBHUnV2bUhCRV9BTGZtQzFmeXh1c0FHVTlxb0NlMmVZY3VMV0E2V3NHTC1XclJremJ2bDZjWktsS1BHb0QwdF9EVHJQUEhOZ2tNSTlIU1hza1FJZnExZUdHejZGWDJ1N0pPNmNCek05bmhaVDRCNUVzX1RLcm4wOGVUTjJGVHEtVTVrdGlyMWdNbXpRZDZzdlR0QUxrMUE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQclVfTzdQTWtxalo0M2VVOVhOa2hCTlFrMzNVbnBHUnV2bUhCRV9BTGZtQzFmeXh1c0FHVTlxb0NlMmVZY3VMV0E2V3NHTC1XclJremJ2bDZjWktsS1BHb0QwdF9EVHJQUEhOZ2tNSTlIU1hza1FJZnExZUdHejZGWDJ1N0pPNmNCek05bmhaVDRCNUVzX1RLcm4wOGVUTjJGVHEtVTVrdGlyMWdNbXpRZDZzdlR0QUxrMUE?oc=5\" target=\"_blank\">Short circuit sparks lithium-ion battery fire at OKC recycling plant Wednesday afternoon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KOKH</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "재활용",
+    "companies": [
+      "OKC",
+      "KOKH"
+    ],
+    "summary_3_sentences": [
+      "OKC 재활용 공장에서 발생한 단락으로 인해 리튬이온 배터리 화재가 발생했습니다.",
+      "이 사고는 배터리 재활용 과정에서의 잠재적 위험성을 보여줍니다.",
+      "안전 관리 강화 및 사고 예방 대책 마련이 필요합니다."
+    ],
+    "uid": "b1756d69bb636e24fccce6957cccaacd018f02f3"
+  },
+  {
+    "title": "Cheaper EV cathode keeps about 88% of its capacity after 100 cycles",
+    "published_at": "2026-12-03",
+    "source": "Interesting Engineering",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJRFZvTTdRMGQzbC1hd3hYRER4ZkpEemxqTkpQUkdyc1I4eV9rQng2QkttWkhZVEVVUHlvcGJGYWZVWmRMUHVHUEtHblJYZEhfQzI2MlFoQnZzVVYzYjI3bkoyWEo4dkdJdkdudkdISlJ1X2RZakZobA?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBJRFZvTTdRMGQzbC1hd3hYRER4ZkpEemxqTkpQUkdyc1I4eV9rQng2QkttWkhZVEVVUHlvcGJGYWZVWmRMUHVHUEtHblJYZEhfQzI2MlFoQnZzVVYzYjI3bkoyWEo4dkdJdkdudkdISlJ1X2RZakZobA?oc=5\" target=\"_blank\">Cheaper EV cathode keeps about 88% of its capacity after 100 cycles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interesting Engineering</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [],
+    "summary_3_sentences": [
+      "더 저렴한 EV(전기차) 양극재가 100회의 충방전 주기 후에도 약 88%의 용량을 유지하는 것으로 나타났습니다.",
+      "이는 전기차 배터리의 비용 효율성과 성능을 개선할 수 있는 중요한 기술 발전입니다.",
+      "향후 전기차 가격 경쟁력 확보에 기여할 것으로 기대됩니다."
+    ],
+    "uid": "623f506f1b70a86652c7f304ec05f7677e06dc0b"
+  },
+  {
+    "title": "The Global Battery Boom Is Outpacing Recycling, UN Report Finds",
+    "published_at": "2026-12-03",
+    "source": "Gizmodo",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUZzVl9TUU9PZXRDRnpQQ1g3NTNkX0FDNmtsTDB1XzRVVjNOQTlTUk5QOU5LZTVxX2xDN3pLMVYwTVQxWWcwZEdDVlY4QXpKaVFUaWY1N2ZHb0NxYjQ4d011VXJYZGhoblhSbGFSa2VIMGNGN2dzQmpSLTFkLWh0NzNubUZjaUZXdmllTVFwaFhMeDVIekd1T3M0ZjJMblJ4ZFk2MQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUZzVl9TUU9PZXRDRnpQQ1g3NTNkX0FDNmtsTDB1XzRVVjNOQTlTUk5QOU5LZTVxX2xDN3pLMVYwTVQxWWcwZEdDVlY4QXpKaVFUaWY1N2ZHb0NxYjQ4d011VXJYZGhoblhSbGFSa2VIMGNGN2dzQmpSLTFkLWh0NzNubUZjaUZXdmllTVFwaFhMeDVIekd1T3M0ZjJMblJ4ZFk2MQ?oc=5\" target=\"_blank\">The Global Battery Boom Is Outpacing Recycling, UN Report Finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "재활용",
+    "companies": [
+      "UN"
+    ],
+    "summary_3_sentences": [
+      "UN 보고서에 따르면 전 세계 배터리 생산량 증가가 재활용 능력을 앞지르고 있습니다.",
+      "이는 폐배터리 처리 및 재활용 시스템 구축의 시급성을 강조합니다.",
+      "지속 가능한 배터리 산업 생태계 조성을 위한 노력이 필요합니다."
+    ],
+    "uid": "b62576c1f6c738b166d93e7575b4c77a0c9453e6"
+  },
+  {
+    "title": "South Korean battery maker ships first US-made LFP storage system - Energy Storage",
+    "published_at": "2026-12-03",
+    "source": "ESS News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDA4bjlOemIyYlp3Y3FSa0VuWDM4N1E0NDdNbWM3VXFOM2s5Zi12ZzZPbVU4LUxIUW5uWGlRQjNNWmxXQUMwR3FPX0xnZS1ZUUV3QlFQV2lsNnBvNWhIR21jV3pNOUZRWjFDYzVqQklQWHhtcEJEREtuZkR2b0xWckR3UTZZVmhxc2ExRHdrSlFYTDFTN3Bwa0hQSjFxdU1NSUVLQw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDA4bjlOemIyYlp3Y3FSa0VuWDM4N1E0NDdNbWM3VXFOM2s5Zi12ZzZPbVU4LUxIUW5uWGlRQjNNWmxXQUMwR3FPX0xnZS1ZUUV3QlFQV2lsNnBvNWhIR21jV3pNOUZRWjFDYzVqQklQWHhtcEJEREtuZkR2b0xWckR3UTZZVmhxc2ExRHdrSlFYTDFTN3Bwa0hQSjFxdU1NSUVLQw?oc=5\" target=\"_blank\">South Korean battery maker ships first US-made LFP storage system - Energy Storage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESS News</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 60,
+    "monitoring_importance": 10,
+    "monitor_score": 45,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "US",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "한국의 한 배터리 제조업체가 미국에서 생산된 첫 LFP 에너지 저장 시스템을 출하했습니다.",
+      "이는 미국 내 에너지 저장 시스템 생산 능력을 강화하는 중요한 발걸음입니다.",
+      "이번 출하는 미국 시장에서의 한국 배터리 기업의 입지를 넓히는 데 기여할 것으로 보입니다."
+    ],
+    "uid": "97ff83e8702e159db70f4f313efda04b27893d75"
+  },
+  {
     "title": "NH투자증권 \"2차전지 실적, 내년부터 반등…최소 2029년까지 개선\"",
     "description": "NH투자증권은 2일 2차전지 업종에 대해 \"에너지저장장치(ESS) 수요가 실적 회복을 이끌고 이후 전기차 수요가... 전기차 수요까지 회복해 성장 속도가 빨라지는 시기에는 전기차 배터리 수요에 대응할 역량을 갖춘...",
     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142360",
