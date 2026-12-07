@@ -1,5 +1,94 @@
 [
   {
+    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’...",
+    "description": "삼성전자가 개발 중인 휴머노이드(인간형 로봇)에 내년 삼성에스디아이(SDI)의 전고체 배터리를 탑재하는 방향으로 설계를 진행하고 있다. 리튬이온 배터리와 전고체 배터리를 같은 자리에 모두 끼울 수 있도록 호환...",
+    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
+    "source": "www.hani.co.kr",
+    "published_at": "2026-12-07",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "kpenews.com",
+        "link": "https://kpenews.com/View.aspx?No=4346322"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 95,
+    "monitoring_importance": 95,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "삼성전자",
+      "삼성SDI",
+      "리튬이온"
+    ],
+    "summary_3_sentences": [
+      "삼성전자가 개발 중인 휴머노이드 로봇에 내년 삼성SDI의 전고체 배터리가 탑재될 예정입니다.",
+      "이는 기존 리튬이온 배터리와 전고체 배터리를 모두 사용할 수 있도록 호환성을 갖춘 설계로 진행됩니다.",
+      "로봇 분야에서 '꿈의 배터리'로 불리는 전고체 배터리의 상용화 가능성을 보여줍니다."
+    ],
+    "uid": "15cfb55e448c9fa3e5687502f7ffbb56707b6265"
+  },
+  {
+    "title": "[이슈 진단] 해킹에 멈춰 선 LG엔솔 글로벌 공장… LG전자·CNS도 '보안 비...",
+    "description": "사태가 길어지면 GM·현대차그룹·스텔란티스 등 글로벌 완성차 납품 일정과 양극재·분리막 등 소재 협력사 발주 계획에도 영향을 미칠 수 있다. 삼성전자 등 국내 주요 제조 대기업들도 이번 사태를 계기로...",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305412",
+    "source": "www.financialpost.co.kr",
+    "published_at": "2026-12-07",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 92,
+    "monitoring_importance": 92,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "LG엔솔",
+      "GM",
+      "현대차그룹"
+    ],
+    "summary_3_sentences": [
+      "LG엔솔 글로벌 공장의 해킹 사태로 인해 GM, 현대차그룹, 스텔란티스 등 글로벌 완성차 업체의 납품 일정에 차질이 예상됩니다.",
+      "또한 양극재, 분리막 등 소재 협력사의 발주 계획에도 영향을 미칠 수 있습니다.",
+      "이번 사태는 국내 주요 제조 대기업들의 보안 강화 필요성을 부각시키고 있습니다."
+    ],
+    "uid": "6178b2105643baf4e73ee5fc2b4a8443554eb538"
+  },
+  {
+    "title": "SK이노-SKIET 삼수 끝 효력 발생…내년 2월 합병 추진",
+    "description": "SK이노베이션은 2차전지 분리막 생산 자회사인 SKIET와의 합병 관련 증권신고서가 지난 5일부로 효력이... 분리막 사업을 직접 운영하는 체제로 전환해 경영 효율성을 높이고 배터리 소재 사업의 경쟁력을...",
+    "link": "https://www.etnews.com/20261207000361",
+    "source": "www.etnews.com",
+    "published_at": "2026-12-07",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.dailian.co.kr",
+        "link": "https://www.dailian.co.kr/news/view/1724183/?sc=Naver"
+      },
+      {
+        "source": "www.cstimes.com",
+        "link": "https://www.cstimes.com/news/articleView.html?idxno=730940"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "separator",
+    "companies": [
+      "SK이노베이션",
+      "SKIET",
+      "2차전지"
+    ],
+    "summary_3_sentences": [
+      "SK이노베이션과 SKIET의 합병이 삼수 끝에 효력을 발생하여 내년 2월 합병 추진이 예상됩니다.",
+      "이번 합병은 분리막 사업을 직접 운영하는 체제로 전환하여 경영 효율성을 높이고 배터리 소재 사업의 경쟁력을 강화하기 위함입니다.",
+      "이는 SK이노베이션의 배터리 사업 경쟁력 강화 전략의 일환입니다."
+    ],
+    "uid": "f0d037adad4b87a412fb5034cf660bde718312d0"
+  },
+  {
     "title": "전기차 폐배터리, ESS 새 공급원 급부상…K배터리도 시장 진입 채비",
     "description": "국내에서도 완성차 업체와 배터리 업체가 손잡고 사용 후 배터리 ESS 실증에 나섰다. 현대차·기아는 지난 9월 LG에너지솔루션, 현대엔지니어링, 원익피앤이와 함께 경기 화성 원익피앤이 동탄 사업장에서 사용 후...",
     "link": "http://www.metroseoul.co.kr/article/20261206500218",
@@ -96,6 +185,120 @@
       "탄탄한 고객사와의 파트너십은 삼성SDI의 미래 성장 동력 확보에 중요한 역할을 할 것으로 기대됩니다."
     ],
     "uid": "e75215c9e74a35711f7a8e14810cc6f90b8252e2"
+  },
+  {
+    "title": "The Most Dangerous Place to Store a Rechargeable Battery",
+    "published_at": "2026-12-06",
+    "source": "Yahoo News Canada",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN01jNng1eFpQbFRKWGNlMDNkV3V1ZDl0dnpMZUU4OTNaQWVOZVJwQ0p1MXFTemw4RjJNelprYkp3UW0xdWRLUVVsbXNGQURJcnJtei02RGhydUh6Z3BXXy14MjJFNTFLU2xTT1NnOWhlVWlHbk94bndhbDdLbWVWcGwxakhuQjQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNN01jNng1eFpQbFRKWGNlMDNkV3V1ZDl0dnpMZUU4OTNaQWVOZVJwQ0p1MXFTemw4RjJNelprYkp3UW0xdWRLUVVsbXNGQURJcnJtei02RGhydUh6Z3BXXy14MjJFNTFLU2xTT1NnOWhlVWlHbk94bndhbDdLbWVWcGwxakhuQjQ?oc=5\" target=\"_blank\">The Most Dangerous Place to Store a Rechargeable Battery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News Canada</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 60,
+    "monitor_score": 81,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "재충전 가능한 배터리를 보관하기에 가장 위험한 장소에 대한 정보가 제공됩니다.",
+      "이는 배터리 안전한 사용 및 보관의 중요성을 강조합니다.",
+      "사용자에게 잠재적 위험을 알리고 안전 수칙 준수를 권장합니다."
+    ],
+    "uid": "7294020bd433aa9494fa26628c83dbaa410da1be"
+  },
+  {
+    "title": "Carbon Nanotube Battery Anode Drops Copper to Lift Capacity 25%",
+    "published_at": "2026-12-06",
+    "source": "Intelligent Living",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nOW9PdzRONnFVLUtaeUltWE14RzlFUE9iSkdFSnpUck1ya2tPYzdmVFF4bXpET2F0MGptX2czb1ZCQjJ1T1RmclRaQ1ZzS3ptZTNldHFHejhwQ1liSmx3SjVRSGN3LWZISGJqLXEzZkI5UXBPWGN3Yg?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1nOW9PdzRONnFVLUtaeUltWE14RzlFUE9iSkdFSnpUck1ya2tPYzdmVFF4bXpET2F0MGptX2czb1ZCQjJ1T1RmclRaQ1ZzS3ptZTNldHFHejhwQ1liSmx3SjVRSGN3LWZISGJqLXEzZkI5UXBPWGN3Yg?oc=5\" target=\"_blank\">Carbon Nanotube Battery Anode Drops Copper to Lift Capacity 25%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Intelligent Living</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 100,
+    "monitoring_importance": 70,
+    "monitor_score": 91,
+    "tier": 3,
+    "category": "anode",
+    "companies": [],
+    "summary_3_sentences": [
+      "탄소 나노튜브 배터리 양극재는 구리를 제거하여 용량을 25% 향상시켰습니다.",
+      "이는 배터리 에너지 밀도를 높이는 새로운 접근 방식을 제시합니다.",
+      "이 기술은 더 높은 성능의 배터리 개발에 기여할 수 있습니다."
+    ],
+    "uid": "0329b056484dc7b0165f3894646236ade3e144a3"
+  },
+  {
+    "title": "Samsung SDI Begins Shipping US-Made LFP Batteries From Stellantis Joint Venture Plant",
+    "published_at": "2026-12-06",
+    "source": "Electric Cars Report",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjZSN3RHQS1EVVFfS09sM0JHb1g0RnFNNktaRFgzeWlCajBVbExiYXl2UFlFTlQ0WkJsLXBrLVpTQmxTNFlELVRtYkNZVG1yMkpfVFp3WU5PQjlORU9VUHE1b1I3Mkh3OGRuSEtGN3lxNW1sRVRkWG5TTm5UWjhBa2s2NFpSSGNVbU1mTXJTcXM4S00?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjZSN3RHQS1EVVFfS09sM0JHb1g0RnFNNktaRFgzeWlCajBVbExiYXl2UFlFTlQ0WkJsLXBrLVpTQmxTNFlELVRtYkNZVG1yMkpfVFp3WU5PQjlORU9VUHE1b1I3Mkh3OGRuSEtGN3lxNW1sRVRkWG5TTm5UWjhBa2s2NFpSSGNVbU1mTXJTcXM4S00?oc=5\" target=\"_blank\">Samsung SDI Begins Shipping US-Made LFP Batteries From Stellantis Joint Venture Plant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Electric Cars Report</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 100,
+    "monitoring_importance": 95,
+    "monitor_score": 98,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "Samsung SDI",
+      "Stellantis",
+      "SDI"
+    ],
+    "summary_3_sentences": [
+      "Samsung SDI가 스텔란티스 합작 공장에서 미국산 LFP 배터리 선적을 시작했습니다.",
+      "이는 미국 내 전기차 배터리 생산 능력을 강화하고 현지 공급망을 확대하는 데 기여할 것입니다.",
+      "이번 선적은 미국 전기차 시장에서의 경쟁력을 높이기 위한 중요한 단계입니다."
+    ],
+    "uid": "05136512206ab23b705cfd5fb15eb694e5c7594b"
+  },
+  {
+    "title": "Tailored dual-cation electrolyte enables lithium-ion battery operation down to –50 °C",
+    "published_at": "2026-12-06",
+    "source": "Bioengineer.org",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSUEtMVpjbDJlM0tMSzZvbUkyMmt1LVY2ZnlweFdUUWJOdGltNnBPRndLUVgyUzRlLTFmTnVXQnVOZ0RMUDRGc01lSmlBOUZvYVU2ejFFVHY0UExMTENYak5WY3hGd3NsaEdpS2JNM0Vmdy1wbTRvanU3Tzl1Smo5T0RMX0RmR3hoM2NLUlhlMy1sdUwycjE2YnpwM1lZMC1feE9WaWNsSlpUX25K?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSUEtMVpjbDJlM0tMSzZvbUkyMmt1LVY2ZnlweFdUUWJOdGltNnBPRndLUVgyUzRlLTFmTnVXQnVOZ0RMUDRGc01lSmlBOUZvYVU2ejFFVHY0UExMTENYak5WY3hGd3NsaEdpS2JNM0Vmdy1wbTRvanU3Tzl1Smo5T0RMX0RmR3hoM2NLUlhlMy1sdUwycjE2YnpwM1lZMC1feE9WaWNsSlpUX25K?oc=5\" target=\"_blank\">Tailored dual-cation electrolyte enables lithium-ion battery operation down to –50 °C</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bioengineer.org</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 100,
+    "monitoring_importance": 80,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "electrolyte",
+    "companies": [],
+    "summary_3_sentences": [
+      "맞춤형 이중 양이온 전해질을 통해 리튬이온 배터리가 영하 50도에서도 작동할 수 있게 되었습니다.",
+      "이는 극한 환경에서의 배터리 성능을 크게 향상시켜 다양한 응용 분야를 가능하게 할 것입니다.",
+      "이 기술은 저온 환경에서의 배터리 사용에 대한 오랜 과제를 해결하는 데 기여합니다."
+    ],
+    "uid": "d19e90372e7698f71d74699049584cc4c5b414f2"
+  },
+  {
+    "title": "Composite silicon oxide nanofibers hold capacity across 985 lithium half-cell cycles",
+    "published_at": "2026-12-06",
+    "source": "Bioengineer.org",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3daU1JGd1phTkxIZDdDbDdKamRwdnhhbGQ1SE56MDhsT1plWU9hRUtnNWk5OWdPeFhQS3JjS3BmZEZ0U1BuMkhZODJ1WmpEYUNCVEd5ZGE3WHVBamk0T093SER4bHQ0WndwdlMybHpCY2V0MHNTLWhSeDU2T1htR1B5M2h5VFFoRzJUMlExVVF2dUE0MFNMRy1fejJjbkE3aDNSYV9wbXRJVzE4Smc?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3daU1JGd1phTkxIZDdDbDdKamRwdnhhbGQ1SE56MDhsT1plWU9hRUtnNWk5OWdPeFhQS3JjS3BmZEZ0U1BuMkhZODJ1WmpEYUNCVEd5ZGE3WHVBamk0T093SER4bHQ0WndwdlMybHpCY2V0MHNTLWhSeDU2T1htR1B5M2h5VFFoRzJUMlExVVF2dUE0MFNMRy1fejJjbkE3aDNSYV9wbXRJVzE4Smc?oc=5\" target=\"_blank\">Composite silicon oxide nanofibers hold capacity across 985 lithium half-cell cycles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bioengineer.org</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 100,
+    "monitoring_importance": 75,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "anode",
+    "companies": [],
+    "summary_3_sentences": [
+      "복합 실리콘 산화물 나노섬유는 985번의 리튬 반쪽 전지 사이클 동안 용량을 유지했습니다.",
+      "이는 차세대 배터리 기술 개발에 있어 중요한 진전을 나타냅니다.",
+      "이러한 나노섬유 기술은 배터리 수명과 성능 향상에 기여할 수 있습니다."
+    ],
+    "uid": "442bb7693d29438173b1ff2d095e50b6c7f10ea6"
   },
   {
     "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기",
