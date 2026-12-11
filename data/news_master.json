@@ -1,5 +1,210 @@
 [
   {
+    "title": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화",
+    "description": "같은 공장에서 생산하는 테슬라용 ESS 배터리 용량은 365Ah다. 스타플러스에너지는 내년 삼성SDI 실적을 좌우할 핵심 거점이다. 4개의 생산라인을 갖췄으며 현재 2라인과 3라인이 가동 중이다. 당초 전기차(EV)...",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66742",
+    "source": "www.thelec.kr",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 90,
+    "monitoring_importance": 90,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "삼성SDI",
+      "테슬라",
+      "스타플러스에너지"
+    ],
+    "summary_3_sentences": [
+      "삼성SDI가 약 3조 원 규모의 ESS 배터리 프로젝트를 본격화하고 있습니다.",
+      "이 프로젝트는 테슬라용 ESS 배터리 생산을 포함하며, 스타플러스에너지가 핵심 거점 역할을 할 것입니다.",
+      "이는 삼성SDI의 ESS 사업 강화 전략의 일환으로, 향후 실적에 중요한 영향을 미칠 것으로 예상됩니다."
+    ],
+    "uid": "7b78971fb50febe041fe2b027606c15bec4f9713"
+  },
+  {
+    "title": "전고체 배터리 상용화 속도전…中 당국, '안전 표준 제정' 첫 회의 개최",
+    "description": "표준제정 전담팀 구성…CATL, BYD 등 핵심 기업 총출동 중국이 전고체 배터리 안전 표준 마련에 속도를 내고 있다. 주요 배터리 기업이 표준 제정에 직접 참여해 시험 방법과 평가 기준을 논의하면서 안전규범 마련...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110935",
+    "source": "www.theguru.co.kr",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.newspim.com",
+        "link": "https://www.newspim.com/news/view/20261210001082"
+      },
+      {
+        "source": "www.newspim.com",
+        "link": "https://www.newspim.com/news/view/20261210001081"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 95,
+    "monitoring_importance": 95,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "CATL",
+      "BYD"
+    ],
+    "summary_3_sentences": [
+      "중국 당국이 전고체 배터리 안전 표준 제정을 위한 첫 회의를 개최했습니다.",
+      "CATL, BYD 등 주요 배터리 기업들이 참여하여 시험 방법과 평가 기준을 논의하며 안전 규범 마련에 속도를 내고 있습니다.",
+      "이는 전고체 배터리 상용화를 위한 경쟁 속에서 안전성 확보를 위한 중요한 움직임입니다."
+    ],
+    "uid": "ea522b1e728811b93bc270c894836a8b301eb1f9"
+  },
+  {
+    "title": "[2026 결산-배터리] 전기차 부진 뚫은 ESS···K배터리 '승부처' 바꿨다",
+    "description": "구광모 ㈜LG 대표(왼쪽에서 세 번째)가 LG에너지솔루션의 북미 ESS SI 전문 자회사 버테크에서 ESS 배터리팩에 들어가는 파우치형 배터리셀을 살펴보고 있다. 사진=LG ◇전기차 빈자리 채우는 ESS…배터리 3사 사업재편...",
+    "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329687",
+    "source": "www.pointdaily.co.kr",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 90,
+    "monitoring_importance": 90,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "LG",
+      "LG에너지솔루션",
+      "결산-배터리"
+    ],
+    "summary_3_sentences": [
+      "2026년 배터리 시장은 전기차 부진에도 불구하고 ESS 시장의 성장으로 반전을 이루었습니다.",
+      "LG에너지솔루션의 북미 ESS SI 전문 자회사 버테크는 ESS 배터리팩에 사용되는 파우치형 배터리셀을 생산하고 있습니다.",
+      "이는 K-배터리 3사의 사업 재편이 ESS 시장을 중심으로 이루어지고 있음을 보여줍니다."
+    ],
+    "uid": "17ec72a2bc320a9c5fd4818e10f94e77af4bc648"
+  },
+  {
+    "title": "[이슈] 삼성SDI, 각형·LFP·전고체 '3각 편대'...EV 넘어 ESS·로봇으로...",
+    "description": "삼성SDI의 전고체 배터리 '솔리드스택' [사진=김소연 기자] ◆ 전고체는 휴머노이드 로봇용 먼저…차량용은 2030년께 전망 삼성SDI는 전고체 브랜드 '솔리드스택'으로 각형과 파우치형 두 가지 폼팩터를 함께 개발하고...",
+    "link": "http://www.paxetv.com/news/articleView.html?idxno=289238",
+    "source": "www.paxetv.com",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 95,
+    "monitoring_importance": 95,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "삼성SDI",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "삼성SDI는 각형, LFP, 전고체 배터리를 중심으로 EV 시장을 넘어 ESS 및 로봇 시장으로 사업 영역을 확장하고 있습니다.",
+      "특히 전고체 배터리 브랜드 '솔리드스택'은 각형과 파우치형 폼팩터로 개발 중이며, 휴머노이드 로봇용으로 먼저 적용될 전망입니다.",
+      "차량용 전고체 배터리는 2030년경 상용화될 것으로 예상됩니다."
+    ],
+    "uid": "2769d936d66b26b53aae6e585c88e381929c8855"
+  },
+  {
+    "title": "경쟁 너머 핵심 공급사로…엘앤에프, 하이니켈·LFP 투트랙 가속",
+    "description": "양극재를 국내에서 생산하더라도 전구체와 핵심 원료의 중국 의존도가 높으면 공급망 경쟁력을 확보하기... 조달한 자금은 NCM·LFP 양극재 생산에 필요한 원재료 구매와 운영자금으로 활용할 예정이다. 내년 울트라...",
+    "link": "https://www.ddaily.co.kr/page/view/2026121018090627902",
+    "source": "www.ddaily.co.kr",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 88,
+    "monitoring_importance": 88,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "엘앤에프",
+      "LFP",
+      "NCM"
+    ],
+    "summary_3_sentences": [
+      "엘앤에프는 하이니켈과 LFP(리튬인산철) 양극재를 병행 생산하는 투트랙 전략을 가속화하고 있습니다.",
+      "이는 중국산 전구체 및 핵심 원료 의존도를 낮추고 공급망 경쟁력을 확보하기 위한 노력의 일환입니다.",
+      "엘앤에프는 조달한 자금을 NCM 및 LFP 양극재 생산에 필요한 원자재 구매와 운영자금으로 활용할 계획입니다."
+    ],
+    "uid": "10f163029480e1e63a3ad2381bb1ab173f55c9fb"
+  },
+  {
+    "title": "[2027 전망] ③ LG·삼성·SK, 전기차·ESS 동반 성장… “K-배터리, 제2 ...",
+    "description": "전고체 배터리를 비롯해 리튬황과 리튬망간리치(LMR), 나트륨 등 차세대 제품 개발이 이어지면서 국내 업체들의 기술 경쟁도 새로운 국면에 접어들 전망이다. 특히 전고체 배터리는 에너지밀도와 안전성을 높일 수...",
+    "link": "https://www.ceoscoredaily.com/page/view/2026121014240151001",
+    "source": "www.ceoscoredaily.com",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 90,
+    "monitoring_importance": 90,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "LG",
+      "삼성",
+      "SK"
+    ],
+    "summary_3_sentences": [
+      "2027년까지 LG, 삼성, SK는 전기차 및 ESS 시장의 동반 성장을 목표로 하고 있습니다.",
+      "국내 배터리 업체들은 전고체, 리튬황, 리튬망간리치, 나트륨 등 차세대 배터리 기술 개발 경쟁에 돌입했습니다.",
+      "특히 전고체 배터리는 에너지 밀도와 안전성을 높일 수 있어 K-배터리의 새로운 성장 동력이 될 것으로 기대됩니다."
+    ],
+    "uid": "fac7360ded3dbf59489fccbd73c8a79892118e88"
+  },
+  {
+    "title": "2차전지 전고체 배터리 관련주 혼조…한농화성·삼성SDI 하락, 이수스페...",
+    "description": "2차전지 업종에 하락세가 우세한 가운데 전고체 배터리 관련주에서는 종목별로 온도 차가 나타나고 있다. 삼성SDI와 한농화성이 약세를 보이는 반면 이수스페셜티케미컬과 레몬은 상승권에 진입했다....",
+    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635445",
+    "source": "www.cbci.co.kr",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "삼성SDI",
+      "한농화성",
+      "이수스페셜티케미컬"
+    ],
+    "summary_3_sentences": [
+      "전고체 배터리 관련 주식 시장에서 종목별로 다른 움직임이 나타나고 있습니다.",
+      "삼성SDI와 한농화성은 약세를 보이는 반면, 이수스페셜티케미컬과 레몬은 상승세를 보이고 있습니다.",
+      "이는 전고체 배터리 기술 개발 경쟁 속에서 투자자들의 관심이 분산되고 있음을 시사합니다."
+    ],
+    "uid": "5151e780f833a7554bc8b367a874094d3933b226"
+  },
+  {
+    "title": "중국 CATL '나트륨 배터리' ESS 첫 출하해 현장 설치, \"납품 단계로 발전...",
+    "description": "나트륨 배터리는 리튬 대신 매장량이 풍부한 나트륨 이온이 양극과 음극을 오가며 충방전하는 방식으로 원료비를 낮추고 저온 성능과 안전성을 높일 수 있지만 리튬 배터리보다 에너지 밀도가 낮다는 한계가...",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454288",
+    "source": "www.businesspost.co.kr",
+    "published_at": "2026-12-11",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 90,
+    "monitoring_importance": 90,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "CATL"
+    ],
+    "summary_3_sentences": [
+      "중국 CATL이 나트륨 배터리를 탑재한 ESS(에너지 저장 시스템)를 처음으로 출하하여 현장에 설치했습니다.",
+      "나트륨 배터리는 리튬 대신 나트륨을 사용하여 원료비를 낮추고 저온 성능과 안전성을 높일 수 있다는 장점이 있습니다.",
+      "이는 나트륨 배터리가 ESS 분야에서 리튬 배터리의 대안으로 부상할 가능성을 보여줍니다."
+    ],
+    "uid": "42423ca139d4eae38546aa7db7ce840caf3db66c"
+  },
+  {
     "title": "'전해액 강자' 엔켐 무너졌다…K-배터리 공급망 비상",
     "description": "&lt;앵커&gt; 배터리 업황이 꺾인 상황에서 회생 신청까지 나왔는데요. 2차전지 업계 전반으로 위기가 번질 수 있나요? &lt;기자&gt; 이번 사태는 업계 전반의 문제보다는 엔켐의 무리한 자금 조달 때문에 벌어진 겁니다. 하지만 회생을...",
     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100090&t=NNv",
@@ -114,6 +319,177 @@
       "정부는 LG 계열사 침해 연관성에 대한 조사를 진행 중입니다."
     ],
     "uid": "0ba0204128f250b29b28104667ad5a91cadb22fd"
+  },
+  {
+    "title": "Lithium-ion battery sparks fire at East Providence warehouse",
+    "published_at": "2026-12-10",
+    "source": "WPRI.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEtMcjNPTnZKbUV0eVVzZUw1YWJnWUxRR2ZFUkdocE5ZYzhzZDNETTNySnF6R1N5U0hiTkt5ZncwZXVCWDg2YmMzeGtjVWswSVcwQlktdlgtM2pLNGFXRTkyQ1JaLVJvNDhMOWpUUGF2NGdRTzdzYjFQS2taeElnam5JX0ZxNzBULW1QTkxJclppZGJVNGJiV2MzTnZNLW8wOGJWUmRwbWszdTg3SXfSAbMBQVVfeXFMUGdCVkZOWUh2MzJ5RFNHcEdHdGlHM1A5SGVZU3A3d19GVWMzQ25XX3ozQkxlUEFfLUpDU29lbFJxMkkzRFkzdzVpU3kwaG9jenFDXzVDZ0ozRlRCYktTTm5pbHlpSERIeXhYaHpsSHBfbVFvbW56OG5xR0I2TnFIVWlOSl8wS0g0b1FTOVlIU3ZiV3FVcUJ2Y0RpaThQa1BtMzI3UGpQUjhqdWVkdGRrVjRVMlk?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEtMcjNPTnZKbUV0eVVzZUw1YWJnWUxRR2ZFUkdocE5ZYzhzZDNETTNySnF6R1N5U0hiTkt5ZncwZXVCWDg2YmMzeGtjVWswSVcwQlktdlgtM2pLNGFXRTkyQ1JaLVJvNDhMOWpUUGF2NGdRTzdzYjFQS2taeElnam5JX0ZxNzBULW1QTkxJclppZGJVNGJiV2MzTnZNLW8wOGJWUmRwbWszdTg3SXfSAbMBQVVfeXFMUGdCVkZOWUh2MzJ5RFNHcEdHdGlHM1A5SGVZU3A3d19GVWMzQ25XX3ozQkxlUEFfLUpDU29lbFJxMkkzRFkzdzVpU3kwaG9jenFDXzVDZ0ozRlRCYktTTm5pbHlpSERIeXhYaHpsSHBfbVFvbW56OG5xR0I2TnFIVWlOSl8wS0g0b1FTOVlIU3ZiV3FVcUJ2Y0RpaThQa1BtMzI3UGpQUjhqdWVkdGRrVjRVMlk?oc=5\" target=\"_blank\">Lithium-ion battery sparks fire at East Providence warehouse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WPRI.com</font>",
+    "provider": "google",
+    "related_links": [
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0xzWnVFUXFsX2FGYTA1X2F5cXVRZDBzYi10M3dYV1ZWNUhBZFJUbXNEZ0dEY00wQWRYRE9POWU5RzNkYVNkSzRoN2g2ZTFVdjlVdk44anJDZ2RSSkE0RDExdkdKNjdsZkZRam1oNjhKWVdfMnA0cEMwWnRFcXAzR1NnYkNiNWg4dGc?oc=5",
+      {
+        "source": "KCRA",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0NWMUgtcTRrREI4ZTlLYWxSRmU3UHpnbEhhbzR5elBuelYwdVBlYk9sM3RwblVucDlmUERHUF9YTFZTOVhJbEdfcXcyUGF1elg3MFBaX2paLU5XNklHdDlCQjlDb2tTLWN0U29iSVBVWm0tUGgtaXJrcmd6ZUhrTmxqZkttM01oRWpUbmxaV1NNa3V4QWJJ?oc=5"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "WPRI"
+    ],
+    "summary_3_sentences": [
+      "미국 이스트 프로비던스 지역의 한 창고에서 리튬이온 배터리 화재가 발생했습니다.",
+      "이 사건은 리튬이온 배터리의 안전한 보관 및 취급의 중요성을 다시 한번 강조합니다.",
+      "배터리 관련 안전 사고 예방을 위한 조치가 필요함을 시사합니다."
+    ],
+    "uid": "fd97a02abe6ea4b4287fc3f432f42fa6228c10cd"
+  },
+  {
+    "title": "Adden Energy Unveils Solid-State Battery Cells That Need No Clamps",
+    "published_at": "2026-12-10",
+    "source": "The EV Report",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPai1UdTFUNmN1VkJoNFhJd3l1TjVYS1Ytakc4WTNqRUN1TGtXRnVLOV92YVRNYy1SUDZkdkFGMW5XdTI2SUtoZ0VoYlpiQ0h1RW1sYzNjbWFDMnFyRENBZ1NhdnBPWG5FOHNrZG1XMVJMc1RwOTBuUnB3YndjelVlUzZB?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPai1UdTFUNmN1VkJoNFhJd3l1TjVYS1Ytakc4WTNqRUN1TGtXRnVLOV92YVRNYy1SUDZkdkFGMW5XdTI2SUtoZ0VoYlpiQ0h1RW1sYzNjbWFDMnFyRENBZ1NhdnBPWG5FOHNrZG1XMVJMc1RwOTBuUnB3YndjelVlUzZB?oc=5\" target=\"_blank\">Adden Energy Unveils Solid-State Battery Cells That Need No Clamps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The EV Report</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "Adden Energy"
+    ],
+    "summary_3_sentences": [
+      "Adden Energy는 별도의 고정 장치가 필요 없는 전고체 배터리 셀을 공개했습니다.",
+      "이 기술은 전고체 배터리의 구조적 단순화 및 성능 향상 가능성을 보여줍니다.",
+      "이는 전고체 배터리 상용화를 위한 기술적 진보를 나타냅니다."
+    ],
+    "uid": "524449e5125ae8fe0976f22810f7d0110e15e74b"
+  },
+  {
+    "title": "Beijing proposes world’s first 60-minute post-crash fire ban on EV batteries",
+    "published_at": "2026-12-10",
+    "source": "South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOblI1NDRLbjFyUlVieEhhN213SDEwaTdQWjktTlpFaHE2SmxZajd1YWlINi0zZWhKTms4RElBOE1wZzd3ZUZtenY4djhHUnM5enFrVmQ4MHNYSDlfS0JBS3JuQVp5Y2tXUTEzTGViUFJtVlk4UFVFSHhqYVZHWlJxY2tyYWJBWTBwMXp6MUN5MEdybzk4MEs2bjZLcUF0Vkc1cUlpU2pNRkFGTGtfN3NLU3FqOEhtV0ZxN1hCMHdUQ1NrYzFlUkZmREpXS0lRUi00UWdRNjBR0gHWAUFVX3lxTE9xcVBNTTRkcVRFRnkyYkN5UzJTLUhiOFJpWDBtUl9HVXhJd0NTSGVMQUhwTmdNZnZEOTFUVGxJZTgtZ2tNSUtGZTdhd0xIRWNKZGtXSU41aXFKWTJ3ZzAwQXotd1B4bTM1bTU5aFhSNmVESjNlWkh2Z3ZpZjVIeWVmUEVxS05lNkQ5dVNJQUg5R01VYzJzYWJaNEpOZjl1d3dGVllUTXhKNTBVb0R0aXVCTVV0bWx5bWVMRGU2MDl3Rld3MDBHcnFnaVRrZEhTSzlMa0JBQ1E?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOblI1NDRLbjFyUlVieEhhN213SDEwaTdQWjktTlpFaHE2SmxZajd1YWlINi0zZWhKTms4RElBOE1wZzd3ZUZtenY4djhHUnM5enFrVmQ4MHNYSDlfS0JBS3JuQVp5Y2tXUTEzTGViUFJtVlk4UFVFSHhqYVZHWlJxY2tyYWJBWTBwMXp6MUN5MEdybzk4MEs2bjZLcUF0Vkc1cUlpU2pNRkFGTGtfN3NLU3FqOEhtV0ZxN1hCMHdUQ1NrYzFlUkZmREpXS0lRUi00UWdRNjBR0gHWAUFVX3lxTE9xcVBNTTRkcVRFRnkyYkN5UzJTLUhiOFJpWDBtUl9HVXhJd0NTSGVMQUhwTmdNZnZEOTFUVGxJZTgtZ2tNSUtGZTdhd0xIRWNKZGtXSU41aXFKWTJ3ZzAwQXotd1B4bTM1bTU5aFhSNmVESjNlWkh2Z3ZpZjVIeWVmUEVxS05lNkQ5dVNJQUg5R01VYzJzYWJaNEpOZjl1d3dGVllUTXhKNTBVb0R0aXVCTVV0bWx5bWVMRGU2MDl3Rld3MDBHcnFnaVRrZEhTSzlMa0JBQ1E?oc=5\" target=\"_blank\">Beijing proposes world’s first 60-minute post-crash fire ban on EV batteries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "Beijing"
+    ],
+    "summary_3_sentences": [
+      "베이징은 전기차 배터리의 충돌 후 60분 이내 화재 발생 금지를 세계 최초로 제안했습니다.",
+      "이는 전기차 안전 기준을 강화하려는 움직임의 일환입니다.",
+      "이 제안은 전기차 배터리 안전 기술 개발에 영향을 미칠 것으로 예상됩니다."
+    ],
+    "uid": "22c48d1548554af13c7b965c894f7a8097ea9ee9"
+  },
+  {
+    "title": "Lithium-ion batteries now banned from disposal -",
+    "published_at": "2026-12-10",
+    "source": "Smoky Mountain News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDJYc3YyZ1NzaHoyd3pUN1ViVG1xYndJcmlwNWJhbjVWcXNGOGlrMXdibVJULTlRV2hqMWhsMGtsSjQzaDVGTjQzNkJUZWlvd1ByRXA2NXF0MHZQU0JnbHBWWUFMQ3VWWWpuSEtQTFhRTWQ1X2NnOXZ3QmY4UWRaSXN4djlWYTFKakVwMUU0QWlDcXVxZEFIenU0bkVkbmZaZmFj?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDJYc3YyZ1NzaHoyd3pUN1ViVG1xYndJcmlwNWJhbjVWcXNGOGlrMXdibVJULTlRV2hqMWhsMGtsSjQzaDVGTjQzNkJUZWlvd1ByRXA2NXF0MHZQU0JnbHBWWUFMQ3VWWWpuSEtQTFhRTWQ1X2NnOXZ3QmY4UWRaSXN4djlWYTFKakVwMUU0QWlDcXVxZEFIenU0bkVkbmZaZmFj?oc=5\" target=\"_blank\">Lithium-ion batteries now banned from disposal -</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smoky Mountain News</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "리튬이온 배터리의 폐기물 매립이 금지되었습니다.",
+      "이는 환경 보호 및 자원 재활용을 위한 조치로 해석됩니다.",
+      "이러한 규제는 리튬이온 배터리 폐기물 처리 방식에 변화를 가져올 것입니다."
+    ],
+    "uid": "8a52c056780a4034c81d93db36dc970a39ffc02a"
+  },
+  {
+    "title": "EU export ban on battery waste to non-OECD countries takes effect",
+    "published_at": "2026-12-10",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjhLbExxNG9nVnE5Nk9DaE9oNTBDZTVzUDZ5SzBnajR3a3VIWFR1VnJpZHNDbUo0RDhIcVdYYjBobThSYkFzQm9sN2VCUnlPUWxxcmNFRk9wXzZXa2FLcTRONkllSWFuYk1YZFpLUVB0eG9hUmQ2a0JVTXlqT0hSTDRmYXl6WGJGXzMzVk1zR1dHM0hHQ0tLRFZsdUd6THVSSWY1WUZfTUt3UGM?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjhLbExxNG9nVnE5Nk9DaE9oNTBDZTVzUDZ5SzBnajR3a3VIWFR1VnJpZHNDbUo0RDhIcVdYYjBobThSYkFzQm9sN2VCUnlPUWxxcmNFRk9wXzZXa2FLcTRONkllSWFuYk1YZFpLUVB0eG9hUmQ2a0JVTXlqT0hSTDRmYXl6WGJGXzMzVk1zR1dHM0hHQ0tLRFZsdUd6THVSSWY1WUZfTUt3UGM?oc=5\" target=\"_blank\">EU export ban on battery waste to non-OECD countries takes effect</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "EU",
+      "OECD"
+    ],
+    "summary_3_sentences": [
+      "유럽연합(EU)이 비 OECD 국가로의 배터리 폐기물 수출 금지 규정을 발효했습니다.",
+      "이는 배터리 폐기물의 환경적 영향을 줄이고 재활용률을 높이기 위한 조치입니다.",
+      "이 규정은 전 세계 배터리 폐기물 처리 및 재활용 시장에 영향을 미칠 것으로 보입니다."
+    ],
+    "uid": "2f7a6c14e951eb32c439c897c2169d981c1f444d"
+  },
+  {
+    "title": "The 2027 EU Battery Passport Mandate: A Compliance Watershed for Industrial Lithium Battery Exports",
+    "published_at": "2026-12-10",
+    "source": "Forkliftaction",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkRYaFdJY0c5UGRQOHgzbWUyZWZ3NERXZTktaFYtdjh6T1RkRm8tU0F1YjJjRTZFRW1oNkc4dkxoaHBfVF85OWNjWVlMT1FVQy1YN0docEJJTExqSWtfRVBYaHZfQ0g0a2FPY21ZckFGT09rZ3FxQ1hxRUxSUVh4LW85eHNFeXpZaXJ6UXoyRUJuazZBV2hfT1ZDMVZzd0d4c2E4QU5LUk1UdGF4SUJqT3kwbDE2b3o5VlVQTjh3Yk5CNWoxVDVQdkF6WlEtQXJwZXIzZXRNRUpVQUI3MW8tWQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkRYaFdJY0c5UGRQOHgzbWUyZWZ3NERXZTktaFYtdjh6T1RkRm8tU0F1YjJjRTZFRW1oNkc4dkxoaHBfVF85OWNjWVlMT1FVQy1YN0docEJJTExqSWtfRVBYaHZfQ0g0a2FPY21ZckFGT09rZ3FxQ1hxRUxSUVh4LW85eHNFeXpZaXJ6UXoyRUJuazZBV2hfT1ZDMVZzd0d4c2E4QU5LUk1UdGF4SUJqT3kwbDE2b3o5VlVQTjh3Yk5CNWoxVDVQdkF6WlEtQXJwZXIzZXRNRUpVQUI3MW8tWQ?oc=5\" target=\"_blank\">The 2027 EU Battery Passport Mandate: A Compliance Watershed for Industrial Lithium Battery Exports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forkliftaction</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 95,
+    "monitor_score": 95,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "EU"
+    ],
+    "summary_3_sentences": [
+      "2027년부터 유럽연합(EU)은 산업용 리튬 배터리에 대한 배터리 여권(Battery Passport) 규정을 시행할 예정입니다.",
+      "이 규정은 배터리의 지속 가능성, 안전성, 재활용성을 강화하고 공급망 투명성을 높이는 것을 목표로 합니다.",
+      "이러한 규제는 EU로 수출하는 산업용 리튬 배터리 제조업체들에게 중요한 규정 준수 과제가 될 것입니다."
+    ],
+    "uid": "84973cee7acae990ebd77de924376710e23550e8"
+  },
+  {
+    "title": "Landfill ban enacted on lithium-ion batteries found in vapes, earbuds, tools",
+    "published_at": "2026-12-10",
+    "source": "Carolina Coast Online",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3N5azN3LXlrQ0M2eDcxRnktWTNGNkVLQ0hJMmVDb3JtU1lOWFZZazhLT0w2OUQxRGxFTHc3Z29ZVUVjZkgyLVNKc0pXSWJEM1NBSDhhcUV0NlVSdnhBZW41WG1QQnlrUWZrMnk0dEVvUDNGZGZQVEJxTVJza3JhYTVKVm1RS3duM2NzUTFkeG1vV09aTGNmTnRn?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3N5azN3LXlrQ0M2eDcxRnktWTNGNkVLQ0hJMmVDb3JtU1lOWFZZazhLT0w2OUQxRGxFTHc3Z29ZVUVjZkgyLVNKc0pXSWJEM1NBSDhhcUV0NlVSdnhBZW41WG1QQnlrUWZrMnk0dEVvUDNGZGZQVEJxTVJza3JhYTVKVm1RS3duM2NzUTFkeG1vV09aTGNmTnRn?oc=5\" target=\"_blank\">Landfill ban enacted on lithium-ion batteries found in vapes, earbuds, tools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carolina Coast Online</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "전자담배, 이어폰, 전동 공구 등에 사용되는 리튬이온 배터리의 매립이 금지되었습니다.",
+      "이는 소형 리튬이온 배터리의 안전한 폐기 및 재활용을 촉진하기 위한 조치입니다.",
+      "이번 금지 조치는 관련 제품의 폐기물 관리 방안에 영향을 줄 것입니다."
+    ],
+    "uid": "b4aaae0aad7efb573fceb427ceaae32e1c9957bb"
   },
   {
     "title": "전극 단자 저항 30% 이상 낮췄다…삼성SDI, 각형 배터리로 대통령상 수상",
