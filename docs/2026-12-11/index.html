@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>배터리 카드뉴스 - 2026-12-11</title>
+  <style>
+    :root {
+      --blue:#0B4EDB;
+      --blue2:#0A43C2;
+      --yellow:#FFD24A;
+      --ink:#0A1B3D;
+      --muted:#5B6B88;
+      --line:rgba(10,27,61,.10);
+      --card:#FFFFFF;
+      --panel:#F5F7FF;
+
+      /* category colors */
+      --cathode:#FF5A5F;
+      --anode:#00A870;
+      --electrolyte:#7C3AED;
+      --separator:#2563EB;
+      --solid:#F59E0B;
+      --sodium:#06B6D4;
+      --recycling:#10B981;
+      --equipment:#6B7280;
+      --policy:#EF4444;
+      --etc:#64748B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg,var(--blue),var(--blue2));
+      color: var(--ink);
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 16px 60px;
+    }
+    .frame {
+      background: var(--card);
+      border-radius: 22px;
+      border: 6px solid rgba(255,255,255,.25);
+      box-shadow: 0 14px 40px rgba(0,0,0,.18);
+      overflow:hidden;
+    }
+    .head {
+      padding: 26px 26px 18px;
+      background: #fff;
+    }
+    .pill {
+      display:inline-flex; align-items:center; gap:10px;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight:800;
+      border-radius: 14px;
+      padding: 10px 14px;
+      border: 3px solid rgba(11,78,219,.18);
+    }
+    .pill .dot {
+      width:28px;height:28px;border-radius:10px;
+      background: var(--blue);
+      color:#fff; display:flex; align-items:center; justify-content:center;
+      font-weight:900;
+    }
+    h1 {
+      margin:16px 0 0;
+      font-size: 34px;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin-top:10px; color: var(--muted); font-size: 14px; line-height:1.5;
+    }
+    .sub a { color: var(--blue); text-decoration: none; border-bottom:1px solid rgba(11,78,219,.25); }
+
+    .grid {
+      padding: 18px 26px 26px;
+      background: var(--panel);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 900px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .card {
+      --cat: var(--etc);
+      display:block;
+      text-decoration:none;
+      color:inherit;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+      box-shadow: 0 10px 20px rgba(10,27,61,.06);
+      transition: transform .08s ease, box-shadow .12s ease, border-color .12s ease;
+      border-left: 10px solid var(--cat);
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px rgba(10,27,61,.12);
+      border-color: rgba(11,78,219,.25);
+    }
+
+    /* category color binding */
+    .cat-cathode { --cat: var(--cathode); }
+    .cat-anode { --cat: var(--anode); }
+    .cat-electrolyte { --cat: var(--electrolyte); }
+    .cat-separator { --cat: var(--separator); }
+    .cat-solid_state { --cat: var(--solid); }
+    .cat-sodium { --cat: var(--sodium); }
+    .cat-recycling { --cat: var(--recycling); }
+    .cat-equipment { --cat: var(--equipment); }
+    .cat-policy { --cat: var(--policy); }
+    .cat-etc { --cat: var(--etc); }
+
+    .cardTop {
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+      margin-bottom: 10px;
+    }
+    .num {
+      width:44px;height:44px;border-radius:14px;
+      background: var(--blue);
+      color:#fff;
+      display:flex; align-items:center; justify-content:center;
+      font-weight: 900;
+      letter-spacing:.02em;
+      flex: 0 0 auto;
+    }
+    .badgeRow {
+      flex:1;
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      padding-top: 2px;
+    }
+    .badge {
+      display:inline-flex;
+      padding: 6px 10px;
+      background: color-mix(in srgb, var(--cat) 14%, white);
+      color: var(--cat);
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 12px;
+      border: 1px solid color-mix(in srgb, var(--cat) 22%, white);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+      font-weight: 800;
+    }
+    .title {
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+
+    .rows { margin-top: 8px; display: grid; gap: 8px; }
+    .row { display:flex; gap:10px; align-items:flex-start; }
+    .k { width:64px; flex:0 0 auto; font-size:12px; color: var(--muted); font-weight:900; }
+    .v { flex:1; font-size:13px; color:#223253; line-height:1.35; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; }
+    .chip {
+      display:inline-flex; align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(11,78,219,.14);
+      background: rgba(11,78,219,.06);
+      color:#0B4EDB;
+      font-weight:900;
+      font-size:12px;
+    }
+    .chip.muted {
+      background: #f2f4f8;
+      color:#6b7280;
+      border-color:#e5e7eb;
+    }
+
+    .summaryBox {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .summaryTitle {
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .summary {
+      margin: 0;
+      padding-left: 18px;
+      color: #223253;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .footer {
+      margin-top: 12px;
+      display:flex; justify-content:flex-end;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .bottom {
+      padding: 14px 26px 20px;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .bottom a { color: var(--blue); text-decoration:none; border-bottom:1px solid rgba(11,78,219,.25); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="frame">
+      <div class="head">
+        <div class="pill"><span class="dot">N</span> 오늘의 배터리 카드뉴스</div>
+        <h1>2026-12-11 전날 뉴스 TOP</h1>
+        <div class="sub">
+          카드 클릭 시 원문이 새 탭에서 열립니다. · <a href="../">전체 아카이브</a>
+        </div>
+      </div>
+
+      <div class="grid">
+        
+        <a class="card cat-cathode" href="https://www.the-today.com/news/articleView.html?idxno=94966" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">01</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">[단독] 유럽의회 잠정안, 배터리 부품은 &#x27;역내산&#x27;만 인정…한국 양극재...</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.the-today.com</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">CATL</span><span class="chip">셈코프</span><span class="chip">화유코발트</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>유럽의회 잠정안은 배터리 부품에 대해 역내산만 인정하는 내용을 담고 있습니다.</li><li>이는 한국의 양극재 수출에 부정적인 영향을 미칠 수 있으며, CATL, 셈코프, 화유코발트 등 중국 기업들도 현지 공장에서 어려움을 겪고 있습니다.</li><li>이러한 규제는 배터리 공급망 내에서의 역내 생산 및 재활용을 강화하려는 유럽의 의지를 보여줍니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jSENqUktudTN3UmptUEFCdGdONXBvNjZPclJWSWtaT0c5Q1kzdTgxSnFudU1PUmhUdU9kemxQVWRhckU2b0NEOUM0ZVk?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">02</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Video Fire departments across US warn of lithium-ion battery dangers - ABC News - Breaking News, Latest News and Videos</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">ABC News - Breaking News, Latest News and Videos</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">US</span><span class="chip">ABC</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>미국 전역의 소방 당국이 리튬이온 배터리의 위험성에 대해 경고하고 있습니다.</li><li>이는 리튬이온 배터리 사용 증가에 따른 안전 문제에 대한 우려를 반영합니다.</li><li>이러한 경고는 배터리 안전 관리의 중요성을 강조합니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-11</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQOVVJcWM4a19uMEJhbG5jU0NwclhmOURnN1NEUTU4NnozUVZYWUdsR0FtQ2pUU3FSVF8tOU5BX29PeGF1eWE5eUVBX3VEVjhUVHU4WnBaaVh0V0dnNWZCc0lmVDlkZUR6SjNxbmtYbmhmbUc4VFgtWkpZS2hpOTdWWXg3emR0NG52SkM3dnREdHROVVdvSW80Y3Jqb01mRnhWbWdZMWFNYjd0ZHV6SGY5dWkyNmE?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">03</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Lithium-ion battery fire safety warning</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">KXLY.com</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">KXLY</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>리튬이온 배터리의 화재 안전성에 대한 경고가 제기되었습니다.</li><li>이는 리튬이온 배터리 사용과 관련된 잠재적 위험을 강조합니다.</li><li>안전한 배터리 사용 및 관리에 대한 주의가 요구됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-11</div>
+          </div>
+        </a>
+        
+        <a class="card cat-sodium" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUJaNjlWa3VUVHJMV0U3VVkySlFhWmtlYU5UV0VyN01YVGg1Z28zUGJKTjY5UVJSanBIOHNkZWdNOWhtX29jMk9FYVFJOFhLYzVPdFdOekVGalhPNUhYVWdvUVNMX3pDUjhxTlg1cUN2dFJreE1USWJKLVZ0eFlMLXFwNnpNbTBlU3NwREpPaGxydTNLZGg0SEstR05OLW1rNy1QajZuS1h4YzdfQnExMzB5YWhwX1hXSDdzVTQ1UzFDS2dBQlpwOGNoQ3BzTVdIaHU0WkxZMUl4czdIQUR2LWJvNWIwWEhVelE4RUgtcXQ4Zw?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">04</div>
+            <div class="badgeRow">
+              <span class="badge">나트륨</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">BYD puts sodium-ion batteries in what it calls the world&#x27;s first port AGV as CATL begins mass-producing sodium storage systems</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">GlobalChinaEV</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">BYD</span><span class="chip">CATL</span><span class="chip">AGV</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>BYD는 세계 최초로 나트륨이온 배터리를 탑재한 항만 AGV를 출시했으며, CATL은 나트륨 저장 시스템의 양산을 시작했습니다.</li><li>이는 기존 리튬이온 배터리를 대체할 수 있는 나트륨이온 배터리 기술의 상용화가 진행되고 있음을 보여줍니다.</li><li>이러한 움직임은 배터리 기술의 다변화와 새로운 시장 경쟁의 시작을 알립니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-11</div>
+          </div>
+        </a>
+        
+        <a class="card cat-recycling" href="https://www.theguru.co.kr/news/article.html?no=110913" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">05</div>
+            <div class="badgeRow">
+              <span class="badge">재활용</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.theguru.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">EU</span><span class="chip">OECD</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>유럽연합(EU)이 폐배터리 재활용 원료인 블랙매스의 비OECD 국가 수출을 전면 금지했습니다.</li><li>이는 유럽 물량의 해외 유출을 막고 역내 재활용을 활성화하여 핵심 원자재 공급망을 보호하려는 조치입니다.</li><li>이러한 규제는 중국의 희토류 통제에 대한 대응책으로 해석될 수 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://sateconomy.co.kr/news/view/1065618074615858" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">06</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">美, 배터리·ESS 232조 조사 공식화…K배터리 소재·부품 공급망까지 영...</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">sateconomy.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">삼성SDI</span><span class="chip">주피터파워</span><span class="chip">스타플러스에너지</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>삼성SDI는 미국 인디애나주 합작법인에서 현지 생산한 리튬인산철(LFP) 배터리 기반 ESS 제품의 양산을 시작했습니다.</li><li>또한 미국 에너지 기업 주피터파워와 대규모 LFP 배터리 공급 계약을 체결했습니다.</li><li>이는 미국 시장 내 K배터리의 입지 강화와 공급망 구축 노력의 일환입니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-policy" href="http://www.newstomato.com/ReadNews.aspx?no=1323928&amp;inflow=N" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">07</div>
+            <div class="badgeRow">
+              <span class="badge">정책</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">미국, 수입 배터리 국가안보 조사…중국산 추가관세 겨냥</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.newstomato.com</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>미국이 수입 배터리와 에너지저장장치(ESS)에 대한 국가안보 조사를 공식 착수했습니다.</li><li>이는 세계 배터리 시장을 장악한 중국의 공급망 영향력을 견제하고 추가 관세 부과 근거를 마련하기 위한 움직임입니다.</li><li>이번 조사는 미국 내 배터리 산업 보호 및 경쟁력 강화 전략의 일환으로 풀이됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGxtUU9BRnNTLUlNc2ZIanZ4ZlRvNWlXTW02bXVBOGxka3NlblZLalhJZG13bjJPR3lXTlNhalBtdnpCZU9ENW5qbFVRamVOX1NRZ3VJbFB5Y2dnalBWYm8xTlBSZkZKRjNESEFVY0FRaHZIVU1qWl94cnZWcDhkTG5EcWhFNzUxZS1OdWl0ek5Eend4ZHFFZkxZRVVobHlndHI5UmtRTUktRGpUbHZkSG41MHFvM0Y3aGFfcThJSWVnUDN6WHVLb9IBzgFBVV95cUxOTDJWQzB6NVpIOHVMUVdNOHI1ci1ta0NVSTd1dm8wN3ZpT3VXS2JEMF9LbVJrQ0lDeGxoNjg1SVhmdmdnZEI2dndQUlFOQzdOdW5IQVdic3dPOFQ5TWlWMDBiZ1BORHV0ZlZzUHZKRnZ0N0kwUzZ4MzNKaEpZUzZuLUpONVp4OWRQdFlFRkRFeGt4LTNGOUhqSE1KVjR0LUJ4Q3FZcVIyeEZrVkxJZTVRUkFhcjBaNnRBZnB4X0d1QzF6Y1lNZm54ZWdpZUlrUQ?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">08</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Family loses Holiday home, 2 kittens after fire likely caused by lithium-ion battery, investigators say</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">FOX 13 Tampa Bay</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">FOX</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>리튬이온 배터리가 원인으로 추정되는 화재로 인해 한 가족이 휴가용 주택과 두 마리 새끼 고양이를 잃었습니다.</li><li>이는 리튬이온 배터리 취급 및 사용 시 발생할 수 있는 심각한 안전 사고의 위험성을 보여줍니다.</li><li>배터리 관련 안전 수칙 준수의 중요성이 다시 한번 강조됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-11</div>
+          </div>
+        </a>
+        
+        <a class="card cat-sodium" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnk4UEx2SjF6WlNGUEUzY1ExX0NaRXhlV3ozOERadUMzbTgtaDJ0VlBoT0NzUUtUeTJYSlJiZXZYTFNrcVloa1c5VlhDV3BocWFrN3RCM0FjdTBMOW1tZ2pYWlJyS0NRSnc2V3hPYVFlejYtSHN1UGp2TVU0TlVSYlVDcHJoUS14VGc?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">09</div>
+            <div class="badgeRow">
+              <span class="badge">나트륨</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">CnEVPost</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">BYD</span><span class="chip">AGV</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>BYD는 칭다오항 AGV에 나트륨이온 배터리를 적용하여 상용화를 추진하고 있습니다.</li><li>이는 나트륨이온 배터리 기술의 실질적인 적용 사례를 보여주며 상용화 가능성을 높입니다.</li><li>BYD의 이러한 움직임은 배터리 시장에서의 기술 경쟁 심화를 예고합니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-11</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkNTTDFjUG03MmFuYUJVeUNVaTVRSFVIZmJhck1aLXAwUm9ldlJTSTZhNVJuSWVjQVlveTRGQ1MySmNTMnB5OXI3S2ExN2VfVjJsSnNGM2ZDTnVRNmpHUElDbU9HS1hueE9vWEM4cHg3R1BjQS1YdWVVempiNGwwOUZTYXJYZUVDSXdV0gGQAUFVX3lxTFBLSVVOLWNHeDY5SUFVd1JkRnZIaVc1YS1KVEVaTEJGcVBiR0tNSG1fQUhyRW1FNk1HUkxWbjRRWDI3MGVyRktCRW1nU1hnN202YzRSS0lRR1hjTFYzX1pNV1Q2Sk1qdWVyWEdrUW5nNDh4WGNLM3dweXl2UGNtSDl3MXU0bE5nQTJrVmphNDU3NQ?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">10</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">E-bike battery explodes in Pomona as officials warn of dangers</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">ABC7 Los Angeles</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>포모나에서 발생한 전동 자전거 배터리 폭발 사고와 관련하여 관계 당국이 위험성을 경고했습니다.</li><li>이는 리튬이온 배터리를 사용하는 전동 자전거의 안전 문제에 대한 우려를 제기합니다.</li><li>사용자들은 배터리 충전 및 사용 시 안전 지침을 준수해야 합니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-11</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://www.danbinews.com/news/articleView.html?idxno=34345" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">11</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">폐배터리 폭발·화재, &#x27;에코디자인&#x27;으로 막자</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.danbinews.com</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">리튬이온</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>폐배터리에서 리튬이온 전지를 선별하는 과정에서 발생하는 안전 문제를 &#x27;에코디자인&#x27;을 통해 해결하려는 노력이 있습니다.</li><li>이는 폐배터리 재활용 과정에서의 화재 및 폭발 위험을 줄이기 위한 방안을 모색하는 것입니다.</li><li>오스트리아와 프랑스 등은 소비자의 수리비 지원 사업을 통해 이러한 문제에 대응하고 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-recycling" href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008890038&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">12</div>
+            <div class="badgeRow">
+              <span class="badge">재활용</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">핵심 광물 확보 전쟁…폐자원까지 &#x27;빗장&#x27;</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">news.sbs.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>핵심 광물 확보 경쟁이 치열해지면서 폐자원에서 희토류 등을 회수하는 중요성이 부각되고 있습니다.</li><li>과거에는 폐기물로 처리되던 자원들이 이제는 중요한 광물 공급원으로 인식되고 있습니다.</li><li>미국과 인도는 폐배터리에서 추출한 원료 물질의 수출을 금지하는 등 자원 확보를 위한 움직임을 보이고 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-sodium" href="https://www.theguru.co.kr/news/article.html?no=110685" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">13</div>
+            <div class="badgeRow">
+              <span class="badge">나트륨</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">LG엔솔, 중국서 배터리 혁신 대회·청년 포럼 개최…현지 R&amp;D 인재 확보 ...</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.theguru.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">LG에너지솔루션</span><span class="chip">LG엔솔</span><span class="chip">나트륨이온전지</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>LG에너지솔루션은 중국 난징 공장에서 배터리 혁신 경진대회와 청년 혁신 포럼을 개최했습니다.</li><li>이는 나트륨이온전지 및 차세대 배터리 분야의 연구 인재를 발굴하고 기술 교류를 활성화하기 위한 목적입니다.</li><li>LG엔솔은 현지 R&amp;D 인재 확보를 통해 미래 배터리 기술 경쟁력을 강화하고자 합니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://www.kbsm.net/news/view.php?idx=545590" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">14</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">포항시, 양극재 중심 이차전지 산업 체질 바꾼다</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.kbsm.net</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">이차전지</span><span class="chip">확대한다.철강산업</span><span class="chip">LFP</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>포항시가 양극재 중심의 이차전지 산업 구조를 리튬인산철(LFP) 배터리, ESS, 사용후 배터리 재활용 분야로 다각화합니다.</li><li>이는 전기차 수요 둔화에 대응하고 지역 산업의 체질을 개선하기 위한 전략입니다.</li><li>철강산업 부산물을 활용하는 방안도 모색하며 이차전지 산업 생태계 확장을 목표로 합니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-policy" href="https://www.edaily.co.kr/News/Read?newsId=02020486645677864&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">15</div>
+            <div class="badgeRow">
+              <span class="badge">정책</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">中 &#x27;수수 35만t&#x27; 구매·美 &#x27;배터리 관세&#x27;...회담 전야 ‘동상이몽’</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.edaily.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>미국 상무부가 수입 배터리 및 고성능 에너지 저장장치(ESS)에 대해 무역확장법 232조에 따른 국가안보 조사를 공식 착수했습니다.</li><li>이는 외국산 수입품이 미국의 국가안보를 위협하는지 평가하고, 잠재적으로 추가 관세를 부과하기 위한 절차입니다.</li><li>이번 조사는 특히 중국산 배터리 및 ESS에 대한 견제를 염두에 둔 것으로 분석됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://www.vegannews.co.kr/news/article.html?no=420462" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">16</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">“충전지 단자를 왜 덮을까”…금속 접촉에 따른 합선 방지</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.vegannews.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">2차전지</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>충전지 단자를 덮는 것은 동전이나 열쇠고리 같은 금속 물체와의 접촉으로 인한 합선을 방지하기 위함입니다.</li><li>합선은 배터리 과열 및 화재 위험을 초래할 수 있으므로 주의가 필요합니다.</li><li>서울시는 2차전지를 사용하는 전자제품을 분리하지 않고 원형 그대로 배출하도록 안내하고 있어, 제품 배출 시 주의가 요구됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-12</div>
+          </div>
+        </a>
+        
+      </div>
+
+      <div class="bottom">
+        <div>우선순위: 공시/보도자료(1) &gt; 주요 언론(2) &gt; 업계/기타(3)</div>
+        <div><a href="../">아카이브로 이동</a></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

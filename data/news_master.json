@@ -1,5 +1,238 @@
 [
   {
+    "title": "“충전지 단자를 왜 덮을까”…금속 접촉에 따른 합선 방지",
+    "description": "합선으로 배터리가 과열되면 화재 위험이 생길 수 있다. 한국소비자원은 동전이나 열쇠고리 같은 금속 물체가... 서울시는 2차전지를 사용하는 전자제품을 분리하지 않고 원형 그대로 배출하도록 안내하므로, 제품이나...",
+    "link": "https://www.vegannews.co.kr/news/article.html?no=420462",
+    "source": "www.vegannews.co.kr",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 71,
+    "monitoring_importance": 71,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "2차전지"
+    ],
+    "summary_3_sentences": [
+      "충전지 단자를 덮는 것은 동전이나 열쇠고리 같은 금속 물체와의 접촉으로 인한 합선을 방지하기 위함입니다.",
+      "합선은 배터리 과열 및 화재 위험을 초래할 수 있으므로 주의가 필요합니다.",
+      "서울시는 2차전지를 사용하는 전자제품을 분리하지 않고 원형 그대로 배출하도록 안내하고 있어, 제품 배출 시 주의가 요구됩니다."
+    ],
+    "uid": "ca325e9ea5a6258640cdeabddb6ed06fa2e10c0a"
+  },
+  {
+    "title": "LG엔솔, 중국서 배터리 혁신 대회·청년 포럼 개최…현지 R&D 인재 확보 ...",
+    "description": "난징 공장에서 배터리 혁신 경진대회·청년 혁신 포럼 개최 나트륨이온전지·차세대 배터리 과제 심사 및 인재 풀 편입 기회 LG에너지솔루션이 중국 현지 대학생과 차세대 배터리 연구 인재를 대상으로 기술 교류와...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110685",
+    "source": "www.theguru.co.kr",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 84,
+    "monitoring_importance": 84,
+    "tier": 3,
+    "category": "나트륨",
+    "companies": [
+      "LG에너지솔루션",
+      "LG엔솔",
+      "나트륨이온전지"
+    ],
+    "summary_3_sentences": [
+      "LG에너지솔루션은 중국 난징 공장에서 배터리 혁신 경진대회와 청년 혁신 포럼을 개최했습니다.",
+      "이는 나트륨이온전지 및 차세대 배터리 분야의 연구 인재를 발굴하고 기술 교류를 활성화하기 위한 목적입니다.",
+      "LG엔솔은 현지 R&D 인재 확보를 통해 미래 배터리 기술 경쟁력을 강화하고자 합니다."
+    ],
+    "uid": "80efa54fc4f6cc0d74a417c5597791fbbe30f39c"
+  },
+  {
+    "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
+    "description": "유럽 물량 60% 해외 유출 막아 역내 재활용 연 1.5억 유로 규모…핵심 원자재 공급망 사수 유럽연합(EU)이 폐배터리 재활용 원료인 '블랙 매스'를 경제협력개발기구(OECD) 비회원국으로 수출하는 것을 전면 금지했다....",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110913",
+    "source": "www.theguru.co.kr",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "재활용",
+    "companies": [
+      "EU",
+      "OECD"
+    ],
+    "summary_3_sentences": [
+      "유럽연합(EU)이 폐배터리 재활용 원료인 블랙매스의 비OECD 국가 수출을 전면 금지했습니다.",
+      "이는 유럽 물량의 해외 유출을 막고 역내 재활용을 활성화하여 핵심 원자재 공급망을 보호하려는 조치입니다.",
+      "이러한 규제는 중국의 희토류 통제에 대한 대응책으로 해석될 수 있습니다."
+    ],
+    "uid": "4dc213cae04b0eb3536a1b80b92719b06685dafe"
+  },
+  {
+    "title": "[단독] 유럽의회 잠정안, 배터리 부품은 '역내산'만 인정…한국 양극재...",
+    "description": "CATL은 데브레첸 공장의 산업안전 문제로 셀 양산 일정을 수개월 늦췄다가 12월 초 생산에 들어갔고, 분리막 업체 셈코프는 환경오염으로 공장 가동이 중단됐으며 양극재 업체 화유코발트는 투자 철회를 검토 중이다....",
+    "link": "https://www.the-today.com/news/articleView.html?idxno=94966",
+    "source": "www.the-today.com",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 97,
+    "monitoring_importance": 97,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "CATL",
+      "셈코프",
+      "화유코발트"
+    ],
+    "summary_3_sentences": [
+      "유럽의회 잠정안은 배터리 부품에 대해 역내산만 인정하는 내용을 담고 있습니다.",
+      "이는 한국의 양극재 수출에 부정적인 영향을 미칠 수 있으며, CATL, 셈코프, 화유코발트 등 중국 기업들도 현지 공장에서 어려움을 겪고 있습니다.",
+      "이러한 규제는 배터리 공급망 내에서의 역내 생산 및 재활용을 강화하려는 유럽의 의지를 보여줍니다."
+    ],
+    "uid": "563fd34977c56a401f44363623662cec65964a43"
+  },
+  {
+    "title": "미국, 수입 배터리 국가안보 조사…중국산 추가관세 겨냥",
+    "description": "뉴스토마토 = 오세은 기자 | 미국이 수입 배터리와 에너지저장장치(ESS)를 대상으로 국가안보 조사에 착수했습니다. 세계 배터리 시장을 장악한 중국의 공급망 영향력을 견제하고, 추가 관세 부과를 위한 근거를...",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1323928&inflow=N",
+    "source": "www.newstomato.com",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "정책",
+    "companies": [],
+    "summary_3_sentences": [
+      "미국이 수입 배터리와 에너지저장장치(ESS)에 대한 국가안보 조사를 공식 착수했습니다.",
+      "이는 세계 배터리 시장을 장악한 중국의 공급망 영향력을 견제하고 추가 관세 부과 근거를 마련하기 위한 움직임입니다.",
+      "이번 조사는 미국 내 배터리 산업 보호 및 경쟁력 강화 전략의 일환으로 풀이됩니다."
+    ],
+    "uid": "91a6a2309eb2f443fb8613a6f3c67819038dfec1"
+  },
+  {
+    "title": "포항시, 양극재 중심 이차전지 산업 체질 바꾼다",
+    "description": "포항시가 전기차 수요 정체 장기화에 대응해 양극재에 편중된 지역 이차전지 산업을 리튬인산철(LFP) 배터리와 에너지저장장치(ESS), 사용후 배터리 재활용 분야로 확대한다.철강산업에서 발생하는 부산물을 이차전지...",
+    "link": "https://www.kbsm.net/news/view.php?idx=545590",
+    "source": "www.kbsm.net",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 84,
+    "monitoring_importance": 84,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "이차전지",
+      "확대한다.철강산업",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "포항시가 양극재 중심의 이차전지 산업 구조를 리튬인산철(LFP) 배터리, ESS, 사용후 배터리 재활용 분야로 다각화합니다.",
+      "이는 전기차 수요 둔화에 대응하고 지역 산업의 체질을 개선하기 위한 전략입니다.",
+      "철강산업 부산물을 활용하는 방안도 모색하며 이차전지 산업 생태계 확장을 목표로 합니다."
+    ],
+    "uid": "6ee9b6765a9b0be15d974a17b7a62b0e2944d759"
+  },
+  {
+    "title": "中 '수수 35만t' 구매·美 '배터리 관세'...회담 전야 ‘동상이몽’",
+    "description": "미국 상무부는 이날 수입 배터리와 고성능 에너지 저장장치(ESS) 및 파생 제품을 대상으로 무역확장법 232조에 따른 국가안보 조사에 착수했다고 밝혔다. 무역확장법 232조는 외국산 수입품이 미국 국가안보를 위협한다고...",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02020486645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "source": "www.edaily.co.kr",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 82,
+    "monitoring_importance": 82,
+    "tier": 3,
+    "category": "정책",
+    "companies": [],
+    "summary_3_sentences": [
+      "미국 상무부가 수입 배터리 및 고성능 에너지 저장장치(ESS)에 대해 무역확장법 232조에 따른 국가안보 조사를 공식 착수했습니다.",
+      "이는 외국산 수입품이 미국의 국가안보를 위협하는지 평가하고, 잠재적으로 추가 관세를 부과하기 위한 절차입니다.",
+      "이번 조사는 특히 중국산 배터리 및 ESS에 대한 견제를 염두에 둔 것으로 분석됩니다."
+    ],
+    "uid": "2332789c57f59e551aab577f862c11eb77319de7"
+  },
+  {
+    "title": "폐배터리 폭발·화재, '에코디자인'으로 막자",
+    "description": "신경 써서 골라내도 폐기물에 섞이는 리튬이온 전지 이렇게 선별장에서 배터리를 애써 골라내지만, 중소형... 현재 2차 지원사업이 진행되고 있다. 오스트리아와 프랑스는 소비자의 수리비를 지원하는 사업을 펴고...",
+    "link": "https://www.danbinews.com/news/articleView.html?idxno=34345",
+    "source": "www.danbinews.com",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 90,
+    "monitoring_importance": 90,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "리튬이온"
+    ],
+    "summary_3_sentences": [
+      "폐배터리에서 리튬이온 전지를 선별하는 과정에서 발생하는 안전 문제를 '에코디자인'을 통해 해결하려는 노력이 있습니다.",
+      "이는 폐배터리 재활용 과정에서의 화재 및 폭발 위험을 줄이기 위한 방안을 모색하는 것입니다.",
+      "오스트리아와 프랑스 등은 소비자의 수리비 지원 사업을 통해 이러한 문제에 대응하고 있습니다."
+    ],
+    "uid": "17f6e1c911c58c1bdc9d238a5129dda9e714c072"
+  },
+  {
+    "title": "美, 배터리·ESS 232조 조사 공식화…K배터리 소재·부품 공급망까지 영...",
+    "description": "삼성SDI는 지난 2일 미국 인디애나주 스텔란티스 합작법인 스타플러스에너지에서 현지 생산한 리튬인산철(LFP) 배터리 기반 ESS 제품의 양산 출하를 시작했다. 지난달에는 미국 에너지 기업 주피터파워와 16GWh 규모의 LFP...",
+    "link": "https://sateconomy.co.kr/news/view/1065618074615858",
+    "source": "sateconomy.co.kr",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "삼성SDI",
+      "주피터파워",
+      "스타플러스에너지"
+    ],
+    "summary_3_sentences": [
+      "삼성SDI는 미국 인디애나주 합작법인에서 현지 생산한 리튬인산철(LFP) 배터리 기반 ESS 제품의 양산을 시작했습니다.",
+      "또한 미국 에너지 기업 주피터파워와 대규모 LFP 배터리 공급 계약을 체결했습니다.",
+      "이는 미국 시장 내 K배터리의 입지 강화와 공급망 구축 노력의 일환입니다."
+    ],
+    "uid": "cffe0a94f395b258d115be7dbe4313217e73c6f4"
+  },
+  {
+    "title": "핵심 광물 확보 전쟁…폐자원까지 '빗장'",
+    "description": "지금까지는 희토류를 재활용하지 않고 바로 고철로 처리했지만 이제는 상황이 달라졌습니다. 중국의 수출... 미국은 지난 8월 폐배터리에서 추출한 원료물질, 블랙매스를 1년간 수출을 금지했습니다. 지난달 인도에 이어...",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890038&plink=ORI&cooper=NAVER",
+    "source": "news.sbs.co.kr",
+    "published_at": "2026-12-12",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 85,
+    "monitoring_importance": 85,
+    "tier": 3,
+    "category": "재활용",
+    "companies": [],
+    "summary_3_sentences": [
+      "핵심 광물 확보 경쟁이 치열해지면서 폐자원에서 희토류 등을 회수하는 중요성이 부각되고 있습니다.",
+      "과거에는 폐기물로 처리되던 자원들이 이제는 중요한 광물 공급원으로 인식되고 있습니다.",
+      "미국과 인도는 폐배터리에서 추출한 원료 물질의 수출을 금지하는 등 자원 확보를 위한 움직임을 보이고 있습니다."
+    ],
+    "uid": "e7c1af3ae0dad3e587a4def1bc2463a8928f9fc4"
+  },
+  {
     "title": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화",
     "description": "같은 공장에서 생산하는 테슬라용 ESS 배터리 용량은 365Ah다. 스타플러스에너지는 내년 삼성SDI 실적을 좌우할 핵심 거점이다. 4개의 생산라인을 갖췄으며 현재 2라인과 3라인이 가동 중이다. 당초 전기차(EV)...",
     "link": "https://www.thelec.kr/news/articleView.html?idxno=66742",
@@ -203,6 +436,171 @@
       "이는 나트륨 배터리가 ESS 분야에서 리튬 배터리의 대안으로 부상할 가능성을 보여줍니다."
     ],
     "uid": "42423ca139d4eae38546aa7db7ce840caf3db66c"
+  },
+  {
+    "title": "Lithium-ion battery fire safety warning",
+    "published_at": "2026-12-11",
+    "source": "KXLY.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOVVJcWM4a19uMEJhbG5jU0NwclhmOURnN1NEUTU4NnozUVZYWUdsR0FtQ2pUU3FSVF8tOU5BX29PeGF1eWE5eUVBX3VEVjhUVHU4WnBaaVh0V0dnNWZCc0lmVDlkZUR6SjNxbmtYbmhmbUc4VFgtWkpZS2hpOTdWWXg3emR0NG52SkM3dnREdHROVVdvSW80Y3Jqb01mRnhWbWdZMWFNYjd0ZHV6SGY5dWkyNmE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQOVVJcWM4a19uMEJhbG5jU0NwclhmOURnN1NEUTU4NnozUVZYWUdsR0FtQ2pUU3FSVF8tOU5BX29PeGF1eWE5eUVBX3VEVjhUVHU4WnBaaVh0V0dnNWZCc0lmVDlkZUR6SjNxbmtYbmhmbUc4VFgtWkpZS2hpOTdWWXg3emR0NG52SkM3dnREdHROVVdvSW80Y3Jqb01mRnhWbWdZMWFNYjd0ZHV6SGY5dWkyNmE?oc=5\" target=\"_blank\">Lithium-ion battery fire safety warning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KXLY.com</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "KXLY"
+    ],
+    "summary_3_sentences": [
+      "리튬이온 배터리의 화재 안전성에 대한 경고가 제기되었습니다.",
+      "이는 리튬이온 배터리 사용과 관련된 잠재적 위험을 강조합니다.",
+      "안전한 배터리 사용 및 관리에 대한 주의가 요구됩니다."
+    ],
+    "uid": "e95b730ef638079fced8f51f3cad21eb2630aaa6"
+  },
+  {
+    "title": "BYD puts sodium-ion batteries in what it calls the world's first port AGV as CATL begins mass-producing sodium storage systems",
+    "published_at": "2026-12-11",
+    "source": "GlobalChinaEV",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUJaNjlWa3VUVHJMV0U3VVkySlFhWmtlYU5UV0VyN01YVGg1Z28zUGJKTjY5UVJSanBIOHNkZWdNOWhtX29jMk9FYVFJOFhLYzVPdFdOekVGalhPNUhYVWdvUVNMX3pDUjhxTlg1cUN2dFJreE1USWJKLVZ0eFlMLXFwNnpNbTBlU3NwREpPaGxydTNLZGg0SEstR05OLW1rNy1QajZuS1h4YzdfQnExMzB5YWhwX1hXSDdzVTQ1UzFDS2dBQlpwOGNoQ3BzTVdIaHU0WkxZMUl4czdIQUR2LWJvNWIwWEhVelE4RUgtcXQ4Zw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUJaNjlWa3VUVHJMV0U3VVkySlFhWmtlYU5UV0VyN01YVGg1Z28zUGJKTjY5UVJSanBIOHNkZWdNOWhtX29jMk9FYVFJOFhLYzVPdFdOekVGalhPNUhYVWdvUVNMX3pDUjhxTlg1cUN2dFJreE1USWJKLVZ0eFlMLXFwNnpNbTBlU3NwREpPaGxydTNLZGg0SEstR05OLW1rNy1QajZuS1h4YzdfQnExMzB5YWhwX1hXSDdzVTQ1UzFDS2dBQlpwOGNoQ3BzTVdIaHU0WkxZMUl4czdIQUR2LWJvNWIwWEhVelE4RUgtcXQ4Zw?oc=5\" target=\"_blank\">BYD puts sodium-ion batteries in what it calls the world's first port AGV as CATL begins mass-producing sodium storage systems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GlobalChinaEV</font>",
+    "provider": "google",
+    "related_links": [
+      {
+        "source": "Gasgoo",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOEswNHVBVTVtNFJkOEZUSVZTUFctYlRoRWlaYVAwWTJhZFl5X1hFMzNLYVI3OXYyTjNYMVdTLTl3Ynk1WmN1QmFHa3RabjBYWlRxaDR5R3JnWGppb1dmSFNXV1F5d0xjVWNtaE9IMDhMYmZDbGpqSDRDYk5pcHhhSVRhMVpfRmhiOXRKb2NJVURZX2ZEUFpIbHRDeklUN0dOdHV3bjhyZ0NxSG1oQ0NtMTdXVUVPcXZJTEZvQnZpSHFxeUotSTI5UlRpZGE1Y0ZXeXVOSzBXbUhIcm9LWnh1YVpHM2xSXzFscVlTX21IT1cwemZOekR4ODlrM1d3Z1E5RW1rMzdKWkNxRmFVZkxMZ0UtZklWVGVC?oc=5"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "나트륨",
+    "companies": [
+      "BYD",
+      "CATL",
+      "AGV"
+    ],
+    "summary_3_sentences": [
+      "BYD는 세계 최초로 나트륨이온 배터리를 탑재한 항만 AGV를 출시했으며, CATL은 나트륨 저장 시스템의 양산을 시작했습니다.",
+      "이는 기존 리튬이온 배터리를 대체할 수 있는 나트륨이온 배터리 기술의 상용화가 진행되고 있음을 보여줍니다.",
+      "이러한 움직임은 배터리 기술의 다변화와 새로운 시장 경쟁의 시작을 알립니다."
+    ],
+    "uid": "899b68d86be07811ee24c5a07bbfda01f6f8f25f"
+  },
+  {
+    "title": "Family loses Holiday home, 2 kittens after fire likely caused by lithium-ion battery, investigators say",
+    "published_at": "2026-12-11",
+    "source": "FOX 13 Tampa Bay",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGxtUU9BRnNTLUlNc2ZIanZ4ZlRvNWlXTW02bXVBOGxka3NlblZLalhJZG13bjJPR3lXTlNhalBtdnpCZU9ENW5qbFVRamVOX1NRZ3VJbFB5Y2dnalBWYm8xTlBSZkZKRjNESEFVY0FRaHZIVU1qWl94cnZWcDhkTG5EcWhFNzUxZS1OdWl0ek5Eend4ZHFFZkxZRVVobHlndHI5UmtRTUktRGpUbHZkSG41MHFvM0Y3aGFfcThJSWVnUDN6WHVLb9IBzgFBVV95cUxOTDJWQzB6NVpIOHVMUVdNOHI1ci1ta0NVSTd1dm8wN3ZpT3VXS2JEMF9LbVJrQ0lDeGxoNjg1SVhmdmdnZEI2dndQUlFOQzdOdW5IQVdic3dPOFQ5TWlWMDBiZ1BORHV0ZlZzUHZKRnZ0N0kwUzZ4MzNKaEpZUzZuLUpONVp4OWRQdFlFRkRFeGt4LTNGOUhqSE1KVjR0LUJ4Q3FZcVIyeEZrVkxJZTVRUkFhcjBaNnRBZnB4X0d1QzF6Y1lNZm54ZWdpZUlrUQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGxtUU9BRnNTLUlNc2ZIanZ4ZlRvNWlXTW02bXVBOGxka3NlblZLalhJZG13bjJPR3lXTlNhalBtdnpCZU9ENW5qbFVRamVOX1NRZ3VJbFB5Y2dnalBWYm8xTlBSZkZKRjNESEFVY0FRaHZIVU1qWl94cnZWcDhkTG5EcWhFNzUxZS1OdWl0ek5Eend4ZHFFZkxZRVVobHlndHI5UmtRTUktRGpUbHZkSG41MHFvM0Y3aGFfcThJSWVnUDN6WHVLb9IBzgFBVV95cUxOTDJWQzB6NVpIOHVMUVdNOHI1ci1ta0NVSTd1dm8wN3ZpT3VXS2JEMF9LbVJrQ0lDeGxoNjg1SVhmdmdnZEI2dndQUlFOQzdOdW5IQVdic3dPOFQ5TWlWMDBiZ1BORHV0ZlZzUHZKRnZ0N0kwUzZ4MzNKaEpZUzZuLUpONVp4OWRQdFlFRkRFeGt4LTNGOUhqSE1KVjR0LUJ4Q3FZcVIyeEZrVkxJZTVRUkFhcjBaNnRBZnB4X0d1QzF6Y1lNZm54ZWdpZUlrUQ?oc=5\" target=\"_blank\">Family loses Holiday home, 2 kittens after fire likely caused by lithium-ion battery, investigators say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 13 Tampa Bay</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "FOX"
+    ],
+    "summary_3_sentences": [
+      "리튬이온 배터리가 원인으로 추정되는 화재로 인해 한 가족이 휴가용 주택과 두 마리 새끼 고양이를 잃었습니다.",
+      "이는 리튬이온 배터리 취급 및 사용 시 발생할 수 있는 심각한 안전 사고의 위험성을 보여줍니다.",
+      "배터리 관련 안전 수칙 준수의 중요성이 다시 한번 강조됩니다."
+    ],
+    "uid": "3d563438bb1c45cfe7ed478cf32f928588b1aec5"
+  },
+  {
+    "title": "BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push",
+    "published_at": "2026-12-11",
+    "source": "CnEVPost",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnk4UEx2SjF6WlNGUEUzY1ExX0NaRXhlV3ozOERadUMzbTgtaDJ0VlBoT0NzUUtUeTJYSlJiZXZYTFNrcVloa1c5VlhDV3BocWFrN3RCM0FjdTBMOW1tZ2pYWlJyS0NRSnc2V3hPYVFlejYtSHN1UGp2TVU0TlVSYlVDcHJoUS14VGc?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnk4UEx2SjF6WlNGUEUzY1ExX0NaRXhlV3ozOERadUMzbTgtaDJ0VlBoT0NzUUtUeTJYSlJiZXZYTFNrcVloa1c5VlhDV3BocWFrN3RCM0FjdTBMOW1tZ2pYWlJyS0NRSnc2V3hPYVFlejYtSHN1UGp2TVU0TlVSYlVDcHJoUS14VGc?oc=5\" target=\"_blank\">BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CnEVPost</font>",
+    "provider": "google",
+    "related_links": [
+      {
+        "source": "Interesting Engineering",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRVhmaWZUSXlmeXpybUhjWGVFZTZaWGxGX1NkLXpOaG5ZdVRUZzNYZU40c2x0aktHcENiQlpEQjJvYktFUTY3NEkyRTVyMGhIdmdnSlE1ZlpqZDZkRWpXOXVXVmNLZ2k4VDlnZ25JNmtCWkxHVHZjbGNoN3cwekVseFVDSENkb3BLQWc?oc=5"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "나트륨",
+    "companies": [
+      "BYD",
+      "AGV"
+    ],
+    "summary_3_sentences": [
+      "BYD는 칭다오항 AGV에 나트륨이온 배터리를 적용하여 상용화를 추진하고 있습니다.",
+      "이는 나트륨이온 배터리 기술의 실질적인 적용 사례를 보여주며 상용화 가능성을 높입니다.",
+      "BYD의 이러한 움직임은 배터리 시장에서의 기술 경쟁 심화를 예고합니다."
+    ],
+    "uid": "1568976977abf87dc9771076c6be2e42681523e3"
+  },
+  {
+    "title": "E-bike battery explodes in Pomona as officials warn of dangers",
+    "published_at": "2026-12-11",
+    "source": "ABC7 Los Angeles",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkNTTDFjUG03MmFuYUJVeUNVaTVRSFVIZmJhck1aLXAwUm9ldlJTSTZhNVJuSWVjQVlveTRGQ1MySmNTMnB5OXI3S2ExN2VfVjJsSnNGM2ZDTnVRNmpHUElDbU9HS1hueE9vWEM4cHg3R1BjQS1YdWVVempiNGwwOUZTYXJYZUVDSXdV0gGQAUFVX3lxTFBLSVVOLWNHeDY5SUFVd1JkRnZIaVc1YS1KVEVaTEJGcVBiR0tNSG1fQUhyRW1FNk1HUkxWbjRRWDI3MGVyRktCRW1nU1hnN202YzRSS0lRR1hjTFYzX1pNV1Q2Sk1qdWVyWEdrUW5nNDh4WGNLM3dweXl2UGNtSDl3MXU0bE5nQTJrVmphNDU3NQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkNTTDFjUG03MmFuYUJVeUNVaTVRSFVIZmJhck1aLXAwUm9ldlJTSTZhNVJuSWVjQVlveTRGQ1MySmNTMnB5OXI3S2ExN2VfVjJsSnNGM2ZDTnVRNmpHUElDbU9HS1hueE9vWEM4cHg3R1BjQS1YdWVVempiNGwwOUZTYXJYZUVDSXdV0gGQAUFVX3lxTFBLSVVOLWNHeDY5SUFVd1JkRnZIaVc1YS1KVEVaTEJGcVBiR0tNSG1fQUhyRW1FNk1HUkxWbjRRWDI3MGVyRktCRW1nU1hnN202YzRSS0lRR1hjTFYzX1pNV1Q2Sk1qdWVyWEdrUW5nNDh4WGNLM3dweXl2UGNtSDl3MXU0bE5nQTJrVmphNDU3NQ?oc=5\" target=\"_blank\">E-bike battery explodes in Pomona as officials warn of dangers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "포모나에서 발생한 전동 자전거 배터리 폭발 사고와 관련하여 관계 당국이 위험성을 경고했습니다.",
+      "이는 리튬이온 배터리를 사용하는 전동 자전거의 안전 문제에 대한 우려를 제기합니다.",
+      "사용자들은 배터리 충전 및 사용 시 안전 지침을 준수해야 합니다."
+    ],
+    "uid": "a817556649ce56b0bb16bbbd0a4b57e6a8e42b94"
+  },
+  {
+    "title": "Video Fire departments across US warn of lithium-ion battery dangers - ABC News - Breaking News, Latest News and Videos",
+    "published_at": "2026-12-11",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jSENqUktudTN3UmptUEFCdGdONXBvNjZPclJWSWtaT0c5Q1kzdTgxSnFudU1PUmhUdU9kemxQVWRhckU2b0NEOUM0ZVk?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jSENqUktudTN3UmptUEFCdGdONXBvNjZPclJWSWtaT0c5Q1kzdTgxSnFudU1PUmhUdU9kemxQVWRhckU2b0NEOUM0ZVk?oc=5\" target=\"_blank\">Video Fire departments across US warn of lithium-ion battery dangers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+    "provider": "google",
+    "related_links": [
+      {
+        "source": "OurTownNY",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHh4cFoyQTlhT05JYmpLUjJtUXdVOGRjX2JNS0NNb2Nvc1BWMjlvblZLZ1RyNVBwX0FRY1lGdEQzOWpaUWU2NE1xTW9kQXhRZ2xRdzN1ZjFCcWRpaFAwQU90ZXBEdG5QSHlfd0RNSEJ6U0hHMlR4SUVEYjVaZ0w5Qjd4bUFlMWxoNlM3bkdiSVcyTjBMdXRRRk1hQzI2WFZGQ2VUckZBU2luVmtCUGRINg?oc=5"
+      },
+      {
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JR1NIN21IUFNVUnViMjFLc0dwUnI4VkN5b1VjMW5ybGhrNFJsXzVJWFNmQUt0R0J5VnBObWQxc2toUjhTekE1eDNHNGY?oc=5"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "US",
+      "ABC"
+    ],
+    "summary_3_sentences": [
+      "미국 전역의 소방 당국이 리튬이온 배터리의 위험성에 대해 경고하고 있습니다.",
+      "이는 리튬이온 배터리 사용 증가에 따른 안전 문제에 대한 우려를 반영합니다.",
+      "이러한 경고는 배터리 안전 관리의 중요성을 강조합니다."
+    ],
+    "uid": "d8f3b572ed7742df5821df3b6847b73d863587d6"
   },
   {
     "title": "'전해액 강자' 엔켐 무너졌다…K-배터리 공급망 비상",
