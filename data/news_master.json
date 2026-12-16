@@ -1,5 +1,61 @@
 [
   {
+    "title": "[단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다",
+    "description": "오는 2028년까지 ESS 물량을 확보한 만큼 전기차 LFP 배터리는 시너지셀즈 가동 이후로 추정됩니다. 이미 유럽에서 전기차용 LFP 프로젝트를 수주한데 더해 미국 물량까지 노리는 겁니다. 고급 전기차엔 기존 주력인...",
+    "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160083&t=NNv",
+    "source": "www.wowtv.co.kr",
+    "published_at": "2026-12-16",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "삼성SDI",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "삼성SDI가 2028년까지 ESS 물량 확보 후 미국에서 전기차용 LFP 배터리 생산을 시작할 것으로 예상됩니다.",
+      "이미 유럽에서 전기차용 LFP 프로젝트를 수주한 삼성SDI는 미국 시장까지 공략할 계획입니다.",
+      "고급 전기차에는 기존 주력 배터리 기술을 유지하면서 LFP 배터리를 통해 시장을 다변화할 것으로 보입니다."
+    ],
+    "uid": "f8d6927bc40c640723a9eb3bf742ba4c691321b2"
+  },
+  {
+    "title": "포항서 폐배터리 리튬 회수할 LFP 재활용 실증센터 착공",
+    "description": "포항에 전기차와 에너지저장장치(ESS) 등에 사용된 리튬인산철(LFP) 배터리에서 리튬을 회수하는 재활용... 후 배터리팩을 방전·해체·파쇄·열처리해 리튬 등 유가금속이 함유된 검은색 분말인 '블랙매스(Black Mass)'를...",
+    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631",
+    "source": "www.kyongbuk.co.kr",
+    "published_at": "2026-12-16",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.greenpostkorea.co.kr",
+        "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308378"
+      },
+      {
+        "source": "www.todayenergy.kr",
+        "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307057"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "포항에 전기차 및 에너지 저장 장치(ESS)에 사용되는 리튬인산철(LFP) 배터리에서 리튬을 회수하는 재활용 실증 센터가 착공되었습니다.",
+      "이 센터는 방전, 해체, 파쇄, 열처리 공정을 통해 블랙매스에서 리튬 등 유가 금속을 회수할 것입니다.",
+      "이는 국내 배터리 재활용 산업의 발전에 기여할 것으로 기대됩니다."
+    ],
+    "uid": "1da0f95b32c6362e3f5c6f059579fb7907c48964"
+  },
+  {
     "title": "청주시, 이차전지 중장기 육성 전략 수립…33개 세부사업 추진",
     "description": "아울러 전기차 중심에서 ESS·피지컬 AI·미래 모빌리티 등으로 확대되는 배터리 수요에 선제적으로 대응하고, 전고체전지 등 차세대 배터리 기술 확보와 AI·빅데이터 기반 제조공정 고도화, 기업 연구개발 기반 확충...",
     "link": "https://www.inews365.com/news/article.html?no=948151",
@@ -84,6 +140,59 @@
     "uid": "f32d359c08d8a9ac7778a798cd1170a3d1284e34"
   },
   {
+    "title": "Lithium-sulphur battery breakthrough could pave way for lighter, cheaper EVs",
+    "published_at": "2026-12-15",
+    "source": "The Driven",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM2lfQ0ZvTEdPZ1NvVW9jM3BrNlpXVGVnaE8xSy15Z0tLX0hkNU9WMUxkWTRUbXAwTE1qRFRFRXczU3AxUXFXMk8zVkN1bXd4VThwYXNHSUh1YldCcWx4YjNKQWx4VXJfZEF2cURRTzdYRDhfQl9BbmI3amNDbFdjWDV3QW5uUm9MT3JIaklvMWF1TWpMQ1RHeXIzQ2QwZEZGVG53RHdBZWlZWDR1a1pjeDhEaThGbEVFNzlWa2M4UU1tWmMzZlE0?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPM2lfQ0ZvTEdPZ1NvVW9jM3BrNlpXVGVnaE8xSy15Z0tLX0hkNU9WMUxkWTRUbXAwTE1qRFRFRXczU3AxUXFXMk8zVkN1bXd4VThwYXNHSUh1YldCcWx4YjNKQWx4VXJfZEF2cURRTzdYRDhfQl9BbmI3amNDbFdjWDV3QW5uUm9MT3JIaklvMWF1TWpMQ1RHeXIzQ2QwZEZGVG53RHdBZWlZWDR1a1pjeDhEaThGbEVFNzlWa2M4UU1tWmMzZlE0?oc=5\" target=\"_blank\">Lithium-sulphur battery breakthrough could pave way for lighter, cheaper EVs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Driven</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "The Driven"
+    ],
+    "summary_3_sentences": [
+      "리튬-황 배터리의 획기적인 발전은 더 가볍고 저렴한 전기차 개발의 길을 열 수 있습니다.",
+      "이 새로운 배터리 기술은 기존 리튬 이온 배터리에 비해 에너지 밀도가 높고 비용 효율적일 가능성이 있습니다.",
+      "이는 전기차의 성능을 향상시키고 대중화를 가속화하는 데 기여할 수 있습니다."
+    ],
+    "uid": "d0f28ac968d325346ab6e08efb31ff921da5b056"
+  },
+  {
+    "title": "2026 Solid-State Battery Review: Policy, Regulation, and Standards Trilogy—Standards",
+    "published_at": "2026-12-15",
+    "source": "Shanghai Metals Market",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYU5OMXJHeTJSVUxQZHVMSTQ0NGp4eVdqcUJqQi1DVUxBSnhiMXdCOENRTnBnR1doN0p2RzRrV2UxR1A2N0JNUWZQVVJ4Q3g5OEtERUxUdzJYTDZkTE9aVjZpMUdocGxQUzR1Mk9CU1pnVXZzNnd3ZllxeWx2RE56VFliZTNNTW5ZN1RxMkxTQnFGRDd2Zm1nTU5tRFpFTjBBc193bFU0dTdMMGE1RmNZdG41aTB1Vm00UG5xeHRZUEZ5bFd2eS1vX1p2VWtnSjlmbzVsTmdDMWlDTUhrbFVYaUFUdkZjZkFmLXRn?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYU5OMXJHeTJSVUxQZHVMSTQ0NGp4eVdqcUJqQi1DVUxBSnhiMXdCOENRTnBnR1doN0p2RzRrV2UxR1A2N0JNUWZQVVJ4Q3g5OEtERUxUdzJYTDZkTE9aVjZpMUdocGxQUzR1Mk9CU1pnVXZzNnd3ZllxeWx2RE56VFliZTNNTW5ZN1RxMkxTQnFGRDd2Zm1nTU5tRFpFTjBBc193bFU0dTdMMGE1RmNZdG41aTB1Vm00UG5xeHRZUEZ5bFd2eS1vX1p2VWtnSjlmbzVsTmdDMWlDTUhrbFVYaUFUdkZjZkFmLXRn?oc=5\" target=\"_blank\">2026 Solid-State Battery Review: Policy, Regulation, and Standards Trilogy—Standards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shanghai Metals Market</font>",
+    "provider": "google",
+    "related_links": [
+      {
+        "source": "Shanghai Metals Market",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNME81RTFrWjhFYkZ6c3pTb2o5MWZWVHVRLXI0RHdta0Y5VW5oWTg1NFNaaWhVVElwNUVmSVJPX21Hd2dQcWUyRlNYVjd1SlFZVWxuT2hvR2ExMXJGclNIZnVUenRBdi0wMjdtN3MwY1Q2Y3lwal82SzFMdzNnRkpUMVB1eGRkMC1zVTdPSTZDTG1PSldzMl9rTWRkd1R1ck9YdEh0NUVpaHQ2RjJnbzJlX09pRlhXOUYyazA0cDdtN2laU3AtZDZCRjBMTGtiNzQ2YlkzdjdUU1lTQ3UtbU1tazcxTHEwelM5YmNwaTdMRWt1T3lMXzdLXy04elV5c1k?oc=5"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "Shanghai Metals Market"
+    ],
+    "summary_3_sentences": [
+      "2026년 고체 배터리 검토는 정책, 규제, 표준 3부작 중 표준에 초점을 맞춥니다.",
+      "이 검토는 고체 배터리 기술의 현재 상태와 미래 전망을 평가할 것입니다.",
+      "표준화 노력은 고체 배터리의 상업적 채택을 촉진하는 데 중요한 역할을 할 것입니다."
+    ],
+    "uid": "12a6df35c7639e5eec7a4d56ddaa61bfa3a444a1"
+  },
+  {
     "title": "Solidion to buy Expion Energy's lithium battery business for ~$2M plus earnout (STI:NASDAQ)",
     "published_at": "2026-12-15",
     "source": "Seeking Alpha",
@@ -92,18 +201,14 @@
     "provider": "google",
     "related_links": [
       {
-        "source": "Mercomindia.com",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM08tMTVaZnBWMVNrSlFfMTVRd19mdlowR2gxcHdrakhpbnNWZ2tLbkZEcThDUkdzTTN6THcyRmRMaU9VSnZMUGVrRWlCblFVQXp2TlVGNXVqdWZoSGVVbWtJcm1SMUVMOGZ4Vko3VGNIMDhXUXRNTFhrT3JhYUpLQVF3MjlwUlR5OVBNaU1pZl8tRk52XzNoYVF3a2t6YkFGcWR0Rw?oc=5"
-      },
-      {
         "source": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVWRrVV9HOTlVc1JJT2xKT0oxQ0QwWktBNkRPM0ZBX0hFcTNMbDk2NzVmREhHOTVVZGJPa3ppOG5vb1RCbVJaOWp0UzNXS0JtaTdqVWtKcThTT1ZyZ1hjY2hvbVVRTUQ4OVNWMGg1V3FTUFFBWTFTZFZPNHBfRDVpanJnN05XZEpRdEJXU0dGYmFSTkNnQVA3YTBkdnEzMTVpcGlsRg?oc=5"
       }
     ],
     "popularity_signal": "unknown",
     "battery_relevance": 95,
-    "monitoring_importance": 85,
-    "monitor_score": 92,
+    "monitoring_importance": 75,
+    "monitor_score": 89,
     "tier": 3,
     "category": "기타",
     "companies": [
@@ -112,9 +217,9 @@
       "STI"
     ],
     "summary_3_sentences": [
-      "Solidion이 약 2백만 달러에 Expion Energy의 리튬 배터리 사업부를 인수합니다.",
-      "이번 인수는 Solidion의 사업 확장에 기여할 것으로 보입니다.",
-      "인수에는 성과 기반 추가 지급액도 포함될 예정입니다."
+      "솔리디온(Solidion)이 약 2백만 달러와 추가적인 성과 기반 지급액으로 엑스피온 에너지(Expion Energy)의 리튬 배터리 사업부를 인수할 예정입니다.",
+      "이번 인수는 솔리디온의 배터리 사업 포트폴리오를 확장하고 시장 경쟁력을 강화할 것입니다.",
+      "이는 배터리 산업 내 통합 및 성장을 위한 중요한 움직임입니다."
     ],
     "uid": "0de8ca4fefdf82b520c154ef55e6222b0d118812"
   },
@@ -154,17 +259,17 @@
     "related_links": [],
     "popularity_signal": "unknown",
     "battery_relevance": 95,
-    "monitoring_importance": 80,
-    "monitor_score": 90,
+    "monitoring_importance": 75,
+    "monitor_score": 89,
     "tier": 3,
     "category": "전고체",
     "companies": [
       "Talent New Energy"
     ],
     "summary_3_sentences": [
-      "Talent New Energy가 후베이성 첸장시에 위치한 전고체 배터리 공장의 생산을 시작했습니다.",
-      "이는 전고체 배터리 기술 상용화를 향한 중요한 진전입니다.",
-      "이 공장은 차세대 배터리 생산 능력 확보에 기여할 것입니다."
+      "탈렌트 뉴 에너지(Talent New Energy)가 후베이성 첸장시에 위치한 고체 배터리 공장에서 생산을 시작했습니다.",
+      "이 공장은 고체 배터리 기술의 상업적 생산 능력을 확대하는 데 중요한 역할을 할 것입니다.",
+      "이는 전기차 산업의 탈탄소화 노력에 기여할 것으로 기대됩니다."
     ],
     "uid": "07b74d2889346f1e9d105405a147ef3d8acde015"
   },
@@ -204,8 +309,8 @@
     "related_links": [],
     "popularity_signal": "unknown",
     "battery_relevance": 95,
-    "monitoring_importance": 80,
-    "monitor_score": 90,
+    "monitoring_importance": 75,
+    "monitor_score": 89,
     "tier": 3,
     "category": "cathode",
     "companies": [
@@ -213,9 +318,9 @@
       "US"
     ],
     "summary_3_sentences": [
-      "Fermi Energy가 미국 양극재 공급망 구축을 위해 1백만 달러의 보조금을 확보했습니다.",
-      "이는 미국 내 배터리 소재 생산 능력 강화에 기여할 것입니다.",
-      "이번 보조금은 미국 배터리 산업의 자립도를 높이는 데 중요한 역할을 할 것으로 예상됩니다."
+      "페르미 에너지(Fermi Energy)는 미국 내 양극재 공급망 구축을 위해 1백만 달러의 보조금을 확보했습니다.",
+      "이 자금은 미국 내 배터리 생산 능력 강화 및 공급망 안정화에 기여할 것입니다.",
+      "이는 미국의 전기차 및 배터리 산업 경쟁력 강화 전략의 일환입니다."
     ],
     "uid": "b59ed6fc618e7bcaf81b04f18c9bde67bf8fdfde"
   },
@@ -254,15 +359,17 @@
     "related_links": [],
     "popularity_signal": "unknown",
     "battery_relevance": 95,
-    "monitoring_importance": 90,
-    "monitor_score": 94,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
     "tier": 3,
     "category": "기타",
-    "companies": [],
+    "companies": [
+      "CnEVPost"
+    ],
     "summary_3_sentences": [
       "중국의 월간 전기차 배터리 설치량이 처음으로 100GWh를 초과했습니다.",
-      "이는 중국 전기차 시장의 가파른 성장세를 보여주는 지표입니다.",
-      "이러한 추세는 글로벌 전기차 및 배터리 시장에 큰 영향을 미칠 것으로 예상됩니다."
+      "이는 중국 전기차 시장의 급격한 성장을 보여주는 지표입니다.",
+      "이러한 추세는 글로벌 전기차 배터리 시장에도 큰 영향을 미칠 것으로 예상됩니다."
     ],
     "uid": "1e58a12b7b39b3a29ee28cb75f5dce071d80ff85"
   },
@@ -287,6 +394,56 @@
       "이 프로젝트는 리튬 자원의 부가가치를 높이는 데 기여할 것입니다."
     ],
     "uid": "6d9ed17667d067c81d4f8b29482216db7de9d9de"
+  },
+  {
+    "title": "China's solid-state battery stocks rally; XTC New Energy jumps over 14% on normal production, shipment response",
+    "published_at": "2026-12-15",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUGFrSm5pbW43UjlDQW8yN2psRF9PU1pwR0lOazV6dnNDcTV2dHozOTlLSmhEbGNSVHJIVFlnYjNscEp1ZmhZVXZTdGowUkFkTnB4NkgxdXhjaWMxby14bnRVNUsycGhDZlVLbXlIcEg2SS1DTWc?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUGFrSm5pbW43UjlDQW8yN2psRF9PU1pwR0lOazV6dnNDcTV2dHozOTlLSmhEbGNSVHJIVFlnYjNscEp1ZmhZVXZTdGowUkFkTnB4NkgxdXhjaWMxby14bnRVNUsycGhDZlVLbXlIcEg2SS1DTWc?oc=5\" target=\"_blank\">China's solid-state battery stocks rally; XTC New Energy jumps over 14% on normal production, shipment response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "XTC New Energy",
+      "XTC"
+    ],
+    "summary_3_sentences": [
+      "중국의 고체 배터리 관련 주식이 상승세를 보이고 있으며, 특히 XTC New Energy는 정상 생산 및 출하에 대한 응답으로 14% 이상 급등했습니다.",
+      "이는 고체 배터리 기술에 대한 시장의 기대감이 높아지고 있음을 시사합니다.",
+      "이러한 동향은 향후 고체 배터리 시장의 성장에 긍정적인 영향을 미칠 수 있습니다."
+    ],
+    "uid": "fc05fb3dcc28bfd21a1d7028cb7e30dd08207bce"
+  },
+  {
+    "title": "BASF & Veolia Move to Close the Battery Metal Refining Gap",
+    "published_at": "2026-12-15",
+    "source": "Battery Technology",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFJpWG1CVXgyT2p3d0FGZGlFbTczTzVJNWZyZ2RULTNKLUQtS1NOY1plcFJXUklrTERlTUM5QzNNTzBabl9ubk5ncTViUjB0THBieTVERGpiRTdtVEREVGtIQ2pfUkRHNXF5eFNFOTY2THJhWEFTeXhSTWNKRnljRm9LczVIUXA4M0tZZE5HdXpySjFHNXFzc2hjTHVlMDBONm04Wk0xNmw0VjM2UjdlQnp3?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFJpWG1CVXgyT2p3d0FGZGlFbTczTzVJNWZyZ2RULTNKLUQtS1NOY1plcFJXUklrTERlTUM5QzNNTzBabl9ubk5ncTViUjB0THBieTVERGpiRTdtVEREVGtIQ2pfUkRHNXF5eFNFOTY2THJhWEFTeXhSTWNKRnljRm9LczVIUXA4M0tZZE5HdXpySjFHNXFzc2hjTHVlMDBONm04Wk0xNmw0VjM2UjdlQnp3?oc=5\" target=\"_blank\">BASF & Veolia Move to Close the Battery Metal Refining Gap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Battery Technology</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "BASF",
+      "Veolia"
+    ],
+    "summary_3_sentences": [
+      "BASF와 Veolia는 배터리 금속 정제 격차를 해소하기 위해 협력하고 있습니다.",
+      "이 협력은 배터리 생산에 필요한 핵심 금속의 안정적인 공급망을 구축하는 데 중요합니다.",
+      "이는 전기차 배터리 산업의 지속 가능성과 성장에 기여할 것입니다."
+    ],
+    "uid": "98ced52b8c39b92b885b432f43fe17b4acb750c9"
   },
   {
     "title": "IPO 추진 피지티 \"세계 최초 LiPF6 연속 공정으로 탈중국 공급망 선점\"",
