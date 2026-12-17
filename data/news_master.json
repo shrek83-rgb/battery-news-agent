@@ -1,5 +1,37 @@
 [
   {
+    "title": "에코프로, 양극재 시장 로봇·항공으로 확대…\"사업 다각화\"",
+    "description": "에코프로는 내년 사업화에 나설 중점 기술로 ▲차세대 양극재 ▲전고체 배터리 소재 ▲폐배터리 재활용 ▲반도체 소재 ▲차세대 환경기술 등 5개 분야를 선정했다고 17일 밝혔다. 전기차에 주로 쓰이는 삼원계 양극재의...",
+    "link": "https://www.newsis.com/view/NISX20261217_0003913295",
+    "source": "www.newsis.com",
+    "published_at": "2026-12-17",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.sisacast.kr",
+        "link": "http://www.sisacast.kr/news/articleView.html?idxno=103305"
+      },
+      {
+        "source": "www.s-journal.co.kr",
+        "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46480"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 92,
+    "monitoring_importance": 92,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "에코프로"
+    ],
+    "summary_3_sentences": [
+      "에코프로는 내년에 차세대 양극재, 전고체 배터리 소재, 폐배터리 재활용 등 5개 분야를 중점 기술로 선정하고 사업화에 나섭니다.",
+      "이는 전기차용 삼원계 양극재 중심의 사업 구조에서 벗어나 사업 다각화를 통해 미래 성장 동력을 확보하려는 전략입니다.",
+      "에코프로는 이러한 신사업 추진을 통해 배터리 소재 시장에서의 경쟁력을 강화하고 새로운 시장을 개척할 것으로 기대됩니다."
+    ],
+    "uid": "b40c27690df55a2e0756b84008050010f98d3c88"
+  },
+  {
     "title": "[단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다",
     "description": "오는 2028년까지 ESS 물량을 확보한 만큼 전기차 LFP 배터리는 시너지셀즈 가동 이후로 추정됩니다. 이미 유럽에서 전기차용 LFP 프로젝트를 수주한데 더해 미국 물량까지 노리는 겁니다. 고급 전기차엔 기존 주력인...",
     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160083&t=NNv",
@@ -54,6 +86,227 @@
       "이는 국내 배터리 재활용 산업의 발전에 기여할 것으로 기대됩니다."
     ],
     "uid": "1da0f95b32c6362e3f5c6f059579fb7907c48964"
+  },
+  {
+    "title": "Expion Energy to Sell Lithium Iron Phosphate Battery Business to RangeVolt",
+    "published_at": "2026-12-16",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzYwY0VwYzg2UWN6TzJNeUJEc1FnVllVNVExTDJwM21aT1RkVHV6ckN3cDFhbW9LVktpN2xONHVYMGlUWjdqWDZsaWtPMFR4SWVBVmhZckhfeEFLU2JNQi0yR2lYSTV5cWo4ZXdhb1NnWXROWTZjdWxSaWNsTWNEMkNpcFgtdmR6dDgxVmdzV2NobGdmY0pNZ05LVWJEYlZvSk1Mc0I0SDFXNGtRalpoTy0wb0JXeUl6ejd1Y1FlOFBicGlqQ2ZDNWJmUjZJWV9IYUE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzYwY0VwYzg2UWN6TzJNeUJEc1FnVllVNVExTDJwM21aT1RkVHV6ckN3cDFhbW9LVktpN2xONHVYMGlUWjdqWDZsaWtPMFR4SWVBVmhZckhfeEFLU2JNQi0yR2lYSTV5cWo4ZXdhb1NnWXROWTZjdWxSaWNsTWNEMkNpcFgtdmR6dDgxVmdzV2NobGdmY0pNZ05LVWJEYlZvSk1Mc0I0SDFXNGtRalpoTy0wb0JXeUl6ejd1Y1FlOFBicGlqQ2ZDNWJmUjZJWV9IYUE?oc=5\" target=\"_blank\">Expion Energy to Sell Lithium Iron Phosphate Battery Business to RangeVolt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "Expion Energy",
+      "RangeVolt"
+    ],
+    "summary_3_sentences": [
+      "Expion Energy는 리튬 인산철 배터리 사업부를 RangeVolt에 매각할 예정입니다.",
+      "이번 매각은 Expion Energy의 사업 재편 전략의 일환으로 분석됩니다.",
+      "RangeVolt는 이번 인수를 통해 LFP 배터리 시장에서의 입지를 강화할 것으로 예상됩니다."
+    ],
+    "uid": "e58efab0172f66aba3c395b34aaa81f6cb097c28"
+  },
+  {
+    "title": "BMW Outlines Cell-to-Pack Gen6 EV Battery Manufacturing Process",
+    "published_at": "2026-12-16",
+    "source": "Thomasnet",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmpTeXQxY1BSaFpGbDZvM0I4d1RLdk1ybDBzX0g4Vk5wei1UZi1SZTd0UHFIQlh2VGM0c2d3aTYxYWlPRHZYVnBvalZpVG1UTEpRS2VQZUFsR0djUDZweXN2OE1ROTR4WFo3TDVNYzR2Mk4wbDFyUnJrMXIxMzdqSnl2LV82bWVSUk9jMXYzUjBHcEhrOHFNTE1vVmtyQ3o0?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmpTeXQxY1BSaFpGbDZvM0I4d1RLdk1ybDBzX0g4Vk5wei1UZi1SZTd0UHFIQlh2VGM0c2d3aTYxYWlPRHZYVnBvalZpVG1UTEpRS2VQZUFsR0djUDZweXN2OE1ROTR4WFo3TDVNYzR2Mk4wbDFyUnJrMXIxMzdqSnl2LV82bWVSUk9jMXYzUjBHcEhrOHFNTE1vVmtyQ3o0?oc=5\" target=\"_blank\">BMW Outlines Cell-to-Pack Gen6 EV Battery Manufacturing Process</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Thomasnet</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "BMW"
+    ],
+    "summary_3_sentences": [
+      "BMW는 차세대 Gen6 EV 배터리 제조 공정으로 셀투팩(Cell-to-Pack) 방식을 채택할 것이라고 밝혔습니다.",
+      "셀투팩 방식은 배터리 팩의 효율성과 에너지 밀도를 높여 전기차의 주행 거리를 늘리는 데 기여할 수 있습니다.",
+      "BMW는 이러한 기술 혁신을 통해 전기차 시장에서의 경쟁 우위를 확보하고 지속 가능한 모빌리티를 추구하고 있습니다."
+    ],
+    "uid": "8c7c008252b617980094041649890926da0786ca"
+  },
+  {
+    "title": "🔋 A milestone for solid-state batteries",
+    "published_at": "2026-12-16",
+    "source": "Techno-Science",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUlpd1RhRVNRak54SnV5ZTNzY3ZzTlU2WGNHdzRkV3ZwSTZLN0p2VmFhUTBpMlFPNFZ1REs2bmRIUFVJSHc3NXl1QXAxZDduQks5UlJYQ2RrZjlGMHd3cTRqODFJUjBNTUE4eWlVUXRucUpCaktDVEZDRmJpci04dUxxRlFBY2x6V2l4Vkg4ZTNHcTFs?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUlpd1RhRVNRak54SnV5ZTNzY3ZzTlU2WGNHdzRkV3ZwSTZLN0p2VmFhUTBpMlFPNFZ1REs2bmRIUFVJSHc3NXl1QXAxZDduQks5UlJYQ2RrZjlGMHd3cTRqODFJUjBNTUE4eWlVUXRucUpCaktDVEZDRmJpci04dUxxRlFBY2x6V2l4Vkg4ZTNHcTFs?oc=5\" target=\"_blank\">🔋 A milestone for solid-state batteries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Techno-Science</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [],
+    "summary_3_sentences": [
+      "전고체 배터리 기술은 중요한 이정표에 도달했습니다.",
+      "이는 기존 리튬 이온 배터리의 한계를 극복하고 더 높은 에너지 밀도와 안전성을 제공할 잠재력을 가지고 있습니다.",
+      "전고체 배터리의 상용화는 전기차 및 에너지 저장 시스템 분야에 혁신을 가져올 것으로 기대됩니다."
+    ],
+    "uid": "8044a1046c14b511b0fface05add17067de15b7b"
+  },
+  {
+    "title": "Cathode capacity concentrated release combined with battery cell ramp-up: sodium-ion battery industry chain shifting from \"tight balance\" to \"structural easing\" [SMM Analysis]",
+    "published_at": "2026-12-16",
+    "source": "Shanghai Metals Market",
+    "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMGdWbEtueHoycDlFZm9USFlxQXBleUlhQ2pwb0RyeFBuMTZqMzRBYXQ5ajByMnJTakp1a1Z0eVlhQXVabDN4UV9rM2Y0dkZWRzFnOEJ1U0hrdGl0OS1aRGVRdzF5Z0s1cDZYN0FRY0lHUzlQWEFqalQ2blRnSkFoTGdKWVc5alFIOE54Vi11c25HdFNqZElNc2s3QU82VXJDajJxLXI0djBzLXJRSmxaUk00U1ZmeVdsTl90eVI5bzJjb2NwMm92R3RubUp3MjR2MnpxSjJKYjNtVWhHYlRnS3g3Q3BZbW43d0ZLdlNnXzQ0SDNOMjlGTjdPUHVhTUhWRHU0Z0g5WEd5TWRnRXRVNTNCWFczMm5XN1czNEZkLXYzTTlXbTdXdTdwYnRrMUJiSmFnNkFjR2lmU3JpbWhodkJNeHBXdzVqeVVlSzZIcFluQWFleW1hMF9zUGFQLXk5?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMGdWbEtueHoycDlFZm9USFlxQXBleUlhQ2pwb0RyeFBuMTZqMzRBYXQ5ajByMnJTakp1a1Z0eVlhQXVabDN4UV9rM2Y0dkZWRzFnOEJ1U0hrdGl0OS1aRGVRdzF5Z0s1cDZYN0FRY0lHUzlQWEFqalQ2blRnSkFoTGdKWVc5alFIOE54Vi11c25HdFNqZElNc2s3QU82VXJDajJxLXI0djBzLXJRSmxaUk00U1ZmeVdsTl90eVI5bzJjb2NwMm92R3RubUp3MjR2MnpxSjJKYjNtVWhHYlRnS3g3Q3BZbW43d0ZLdlNnXzQ0SDNOMjlGTjdPUHVhTUhWRHU0Z0g5WEd5TWRnRXRVNTNCWFczMm5XN1czNEZkLXYzTTlXbTdXdTdwYnRrMUJiSmFnNkFjR2lmU3JpbWhodkJNeHBXdzVqeVVlSzZIcFluQWFleW1hMF9zUGFQLXk5?oc=5\" target=\"_blank\">Cathode capacity concentrated release combined with battery cell ramp-up: sodium-ion battery industry chain shifting from \"tight balance\" to \"structural easing\" [SMM Analysis]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shanghai Metals Market</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "SMM"
+    ],
+    "summary_3_sentences": [
+      "양극재 생산 능력 집중과 배터리 셀 생산 증가로 인해 나트륨 이온 배터리 산업 공급망이 '타이트한 균형'에서 '구조적 완화'로 전환되고 있습니다.",
+      "이는 나트륨 이온 배터리 시장의 공급 과잉 가능성을 시사하며, 가격 하락 압력으로 작용할 수 있습니다.",
+      "SMM 분석에 따르면, 이러한 변화는 관련 기업들의 생산 및 판매 전략에 영향을 미칠 것으로 보입니다."
+    ],
+    "uid": "0e037378f563065b938746cb60d9e73aea1d9d99"
+  },
+  {
+    "title": "Solid Power Targets Korean Partner as It Scales Solid-State Battery Materials Production",
+    "published_at": "2026-12-16",
+    "source": "NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0J6dHlvZ0U3T1FyRkRZM25MTXJvVndBN1BselYtRU9IMDNUNXFlS1RMVjQ4cUhFU2lSSVYtZlBrT3U0QXU3THpuSEdhRGhvVHJlREFhUkhBUVdDWHNsUHVPZDdMbldwcGZJOGQ3TXFHS1JGZkNDMFk1WVd6Tk5uNHhBb1U2UEtJbEQxZFB3X1RJQU5ORnZlemNYVy1Kc0tEWDFyZm16Z1lwWmpGNkVVX3hRY1dUUGxaaXJhN1ZBYWJISWtDVGNXX3p1VkhhOGQ2a1d4QVJqSmVnaE1XUlJKTlFCdw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0J6dHlvZ0U3T1FyRkRZM25MTXJvVndBN1BselYtRU9IMDNUNXFlS1RMVjQ4cUhFU2lSSVYtZlBrT3U0QXU3THpuSEdhRGhvVHJlREFhUkhBUVdDWHNsUHVPZDdMbldwcGZJOGQ3TXFHS1JGZkNDMFk1WVd6Tk5uNHhBb1U2UEtJbEQxZFB3X1RJQU5ORnZlemNYVy1Kc0tEWDFyZm16Z1lwWmpGNkVVX3hRY1dUUGxaaXJhN1ZBYWJISWtDVGNXX3p1VkhhOGQ2a1d4QVJqSmVnaE1XUlJKTlFCdw?oc=5\" target=\"_blank\">Solid Power Targets Korean Partner as It Scales Solid-State Battery Materials Production</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "Solid Power"
+    ],
+    "summary_3_sentences": [
+      "Solid Power는 전고체 배터리 소재 생산 확대를 위해 한국 파트너를 물색하고 있습니다.",
+      "이는 전고체 배터리 기술 상용화를 가속화하고 대량 생산 체계를 구축하기 위한 전략입니다.",
+      "Solid Power는 한국 파트너와의 협력을 통해 기술 개발 및 생산 효율성을 높여 시장 경쟁력을 강화할 것으로 기대됩니다."
+    ],
+    "uid": "8515d65da874765db7ece055d40213121e275cfe"
+  },
+  {
+    "title": "KP Group Signs INR 1.27 Lakh Cr MoU with Gujarat for RE, BESS, Battery Manufacturing, AI Data Centre",
+    "published_at": "2026-12-16",
+    "source": "Energetica India Magazine",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeG91Q3VDdWl0RTRCREFMOGJXdWYzcHZha1F3S2F4ZDJub1l0WS1Xd3RzVlBRdEZwcWk5Qm51UkRsRHFuYmw0XzIzdUV3bUJsSk5JMGVFLTJuVmRrMGs0Rnp2bHhIZjNrb2lfUE5DOUpvZGZaWXZYWlQxNVBQeVBYUENYZmswbU1TVmRtTC0ydndiejBxTFlPazNfQ0s2eWZWb05hRlE0UExvWi1lTVlaMFU2Z0lDaEIzd0JJWVZTS0ZtN1c3REJocVRMM2tZdWRR?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeG91Q3VDdWl0RTRCREFMOGJXdWYzcHZha1F3S2F4ZDJub1l0WS1Xd3RzVlBRdEZwcWk5Qm51UkRsRHFuYmw0XzIzdUV3bUJsSk5JMGVFLTJuVmRrMGs0Rnp2bHhIZjNrb2lfUE5DOUpvZGZaWXZYWlQxNVBQeVBYUENYZmswbU1TVmRtTC0ydndiejBxTFlPazNfQ0s2eWZWb05hRlE0UExvWi1lTVlaMFU2Z0lDaEIzd0JJWVZTS0ZtN1c3REJocVRMM2tZdWRR?oc=5\" target=\"_blank\">KP Group Signs INR 1.27 Lakh Cr MoU with Gujarat for RE, BESS, Battery Manufacturing, AI Data Centre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energetica India Magazine</font>",
+    "provider": "google",
+    "related_links": [
+      {
+        "source": "Multibagg AI",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3dBMU1zcjM5bmhDVEFEZ3Z0cUhqMnY5aEJtVVFVUDVjbHo1QkFROWZnSXdJTTRQZUZMcnpVQ0pJWlAyajVBUFY0RFJJOE92NlhzdVJlRkZ2anhEMkZETThKNEVpamtpcFQ4T0RsVDFJcEkyRmxSUC0ta1JVZzczNkhLY28?oc=5"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "KP Group",
+      "KP",
+      "INR"
+    ],
+    "summary_3_sentences": [
+      "KP Group은 구자라트 주와 재생 에너지, 에너지 저장 시스템(BESS), 배터리 제조, AI 데이터 센터 구축을 위한 1.27조 루피 규모의 양해각서(MoU)를 체결했습니다.",
+      "이번 협약은 인도 내 에너지 전환 및 첨단 기술 산업 육성에 크게 기여할 것으로 예상됩니다.",
+      "KP Group은 구자라트 주의 인프라와 지원을 바탕으로 대규모 투자를 통해 신성장 동력을 확보할 계획입니다."
+    ],
+    "uid": "e2597625ea90f032e2328d279701fc1e74230a91"
+  },
+  {
+    "title": "Canadian battery materials maker starts EU site search for LFP cathode plant",
+    "published_at": "2026-12-16",
+    "source": "ESS News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZSeXR3emtRVG1WaG93YTEtQk5RR05JYXo5RTNnV0MzSTBBY2ZFbUJRMmxNME9odjBnZVVBYklTcTNFdmNRZWF4SWpLejFlcFhTQURFYWMxUW9hMmRFVklBdDRoaVdWd1RSTzE3dE91eG9IVVkyLWs3QmNsWURCUEFpWnpBMHBlY0NtVFJIc0dvU3lucldDOE9oenVTYXFzQUozS1BmNXBDX0NQb3hNck9RQQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZSeXR3emtRVG1WaG93YTEtQk5RR05JYXo5RTNnV0MzSTBBY2ZFbUJRMmxNME9odjBnZVVBYklTcTNFdmNRZWF4SWpLejFlcFhTQURFYWMxUW9hMmRFVklBdDRoaVdWd1RSTzE3dE91eG9IVVkyLWs3QmNsWURCUEFpWnpBMHBlY0NtVFJIc0dvU3lucldDOE9oenVTYXFzQUozS1BmNXBDX0NQb3hNck9RQQ?oc=5\" target=\"_blank\">Canadian battery materials maker starts EU site search for LFP cathode plant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESS News</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "EU",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "캐나다의 배터리 소재 제조업체가 유럽에 LFP 양극재 공장 부지를 물색하고 있습니다.",
+      "이는 유럽 전기차 시장의 성장에 따른 현지 생산 수요 증가에 대응하기 위한 움직임입니다.",
+      "해당 업체는 유럽 내 파트너십을 통해 생산 능력을 확대하고 시장 점유율을 높일 계획입니다."
+    ],
+    "uid": "e83d4c490cae78d9262429455ce2abdaf92f4962"
+  },
+  {
+    "title": "CATL unveils seven solid-state battery patents targeting key cell design problems",
+    "published_at": "2026-12-16",
+    "source": "CarNewsChina.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUxwUERhZ1ExRGZQeUp1LXBNcXdkV0hzUzJWQl9aQnNWdjVyMGRPSkFtd2RRRnUxYWU0ZWkzWnVsV2RkTDBQc2pEaTk1VUR5eDNiSDlRZUw5NHJaZEZaeHFkQlA2WGNuNWRGMkdUNzhNX1o5QmNZR0F5QWNOOGtmcW5kN2Z6eS0tYlBPdTZvN2Z5ZXp1dk9tQ2psNjF5SE9JX05fR0ZqNzBQWDJGTk9FRzAzV2lMN1VtaVE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUxwUERhZ1ExRGZQeUp1LXBNcXdkV0hzUzJWQl9aQnNWdjVyMGRPSkFtd2RRRnUxYWU0ZWkzWnVsV2RkTDBQc2pEaTk1VUR5eDNiSDlRZUw5NHJaZEZaeHFkQlA2WGNuNWRGMkdUNzhNX1o5QmNZR0F5QWNOOGtmcW5kN2Z6eS0tYlBPdTZvN2Z5ZXp1dk9tQ2psNjF5SE9JX05fR0ZqNzBQWDJGTk9FRzAzV2lMN1VtaVE?oc=5\" target=\"_blank\">CATL unveils seven solid-state battery patents targeting key cell design problems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CarNewsChina.com</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "CATL"
+    ],
+    "summary_3_sentences": [
+      "CATL은 전고체 배터리 셀 설계의 주요 문제점을 해결하기 위한 7가지 특허를 공개했습니다.",
+      "이 특허들은 전고체 배터리의 상용화를 앞당기고 성능을 향상시키는 데 기여할 것으로 예상됩니다.",
+      "CATL은 전고체 배터리 기술 개발을 통해 미래 배터리 시장에서의 경쟁력을 강화하고 있습니다."
+    ],
+    "uid": "976c5cfe6488813c18b92277bd597b3b588d685f"
+  },
+  {
+    "title": "Jon Y Says Sodium-Ion Batteries Don't Work as Lithium Price Gap Closes",
+    "published_at": "2026-12-16",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vY3ZDWklMaUF6TlRBUEJ4UHNPelpmRDVyRDJSakJvWm1ydjREWnF5cFJwTVB1SEJUdG5zZXVIUnJRcDlVOHhwWXRrMWtFWXY2bkZJeXBkY29YcjQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vY3ZDWklMaUF6TlRBUEJ4UHNPelpmRDVyRDJSakJvWm1ydjREWnF5cFJwTVB1SEJUdG5zZXVIUnJRcDlVOHhwWXRrMWtFWXY2bkZJeXBkY29YcjQ?oc=5\" target=\"_blank\">Jon Y Says Sodium-Ion Batteries Don't Work as Lithium Price Gap Closes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "나트륨",
+    "companies": [],
+    "summary_3_sentences": [
+      "리튬 가격과 나트륨 가격의 격차가 줄어들면서 나트륨 이온 배터리의 경쟁력이 약화되고 있다는 주장이 제기되었습니다.",
+      "이는 나트륨 이온 배터리 기술의 경제성에 대한 의문을 제기하며, 향후 시장 전망에 영향을 미칠 수 있습니다.",
+      "리튬 가격 변동 추이에 따라 나트륨 이온 배터리의 채택 여부가 결정될 것으로 보입니다."
+    ],
+    "uid": "5863ae7ad1b74768bc28feeac3785db63f11687b"
   },
   {
     "title": "청주시, 이차전지 중장기 육성 전략 수립…33개 세부사업 추진",
