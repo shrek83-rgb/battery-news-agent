@@ -1,5 +1,222 @@
 [
   {
+    "title": "그룹14, 美 배터리 소재 공장 완공 초읽기…내년 중반 상업 생산 돌입",
+    "description": "그룹14의 주력 제품인 실리콘 음극재 'SCC55'는 기존 흑연 대비 에너지 저장 능력을 크게 높여 배터리 용량과 에너지 밀도를 개선할 수 있는 소재다. 향후 시장 전망도 밝게 봤다. 미국 내 전기차 수요가 둔화됐지만...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111279",
+    "source": "www.theguru.co.kr",
+    "published_at": "2026-12-19",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 92,
+    "monitoring_importance": 92,
+    "tier": 3,
+    "category": "anode",
+    "companies": [
+      "그룹14"
+    ],
+    "summary_3_sentences": [
+      "그룹14가 미국에 건설 중인 배터리 소재 공장이 완공을 앞두고 있으며, 내년 중반 상업 생산에 돌입할 예정이다.",
+      "이 공장은 기존 흑연 대비 에너지 저장 능력을 크게 높이는 실리콘 음극재 'SCC55'를 생산할 계획이다.",
+      "이는 배터리 용량과 에너지 밀도 개선에 기여하며, 미국 내 전기차 수요 둔화에도 불구하고 밝은 시장 전망을 가지고 있다."
+    ],
+    "uid": "21ef835e299fba93fa08fa2dcfa9175b0b113da5"
+  },
+  {
+    "title": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 전고체, 2027년 상용화 시간표 ...",
+    "description": "세 번째 주제는 전고체 배터리다. 일부 기업이 2027년을 상용화 시점으로 내건 가운데, 업계에 퍼진 주장 여섯 가지를 근거 자료로 하나씩 검증하고 판정했다. - 편집자주- [더구루=신선미 기자] 삼성SDI가 전고체 배터리의...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111148",
+    "source": "www.theguru.co.kr",
+    "published_at": "2026-12-19",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 92,
+    "monitoring_importance": 92,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "삼성SDI"
+    ],
+    "summary_3_sentences": [
+      "삼성SDI가 전고체 배터리 상용화 시점을 2027년으로 제시하며 기술 개발에 박차를 가하고 있다.",
+      "업계에서는 전고체 배터리의 상용화 가능성에 대한 다양한 주장이 제기되고 있다.",
+      "삼성SDI의 행보는 차세대 배터리 기술 경쟁에서 중요한 이정표가 될 수 있다."
+    ],
+    "uid": "147a41dcd1b214dd0acb2a9020957bf5fd541f0e"
+  },
+  {
+    "title": "[LFP 공급망의 빈틈②] 인산 공급망 새판 짜기…원료 확보·신공법 주목",
+    "description": "최근 전기차와 에너지저장장치(ESS) 시장을 중심으로 리튬인산철(LFP) 수요가 늘어날 전망이다. 이에 따라 향후 배터리용 인산 공급이 부족해질 수 있다는 전망이 나온다. 국내 배터리업계는 인산 원료의 중국 의존도가...",
+    "link": "https://www.mediapen.com/news/view/1145885",
+    "source": "www.mediapen.com",
+    "published_at": "2026-12-19",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 82,
+    "monitoring_importance": 82,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "전기차 및 ESS 시장에서 LFP 배터리 수요 증가 전망에 따라 인산 공급망의 중요성이 부각되고 있다.",
+      "향후 배터리용 인산 공급 부족 가능성이 제기되며, 국내 배터리 업계의 중국 원료 의존도 완화가 과제로 떠오르고 있다.",
+      "원료 확보 및 신공법 개발을 통한 인산 공급망 재편이 주목받고 있다."
+    ],
+    "uid": "fda3e6ee512a933cc5eed1458508e74ae4f8abf5"
+  },
+  {
+    "title": "SK온, 美ESS 사업 확대…네오볼타와 9GWh 배터리팩 구매 계약",
+    "description": "앞서 SK온은 지난 8월 네오볼타 파워와 2027년부터 2031년까지 5년간 9GWh 규모의 ESS용 LFP 배터리 셀을 공급하는 계약을 체결했다. 이와 별도로 9GWh 규모의 배터리 셀을 추가 제공하고 이를 팩으로 가공해 구매하는 협력...",
+    "link": "https://www.kpinews.kr/newsView/1065563104276616",
+    "source": "www.kpinews.kr",
+    "published_at": "2026-12-19",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 87,
+    "monitoring_importance": 87,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "SK온",
+      "네오볼타",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "SK온이 미국 ESS 사업 확대를 위해 네오볼타와 9GWh 규모의 배터리팩 구매 계약을 체결했다.",
+      "이는 2027년부터 2031년까지 5년간 ESS용 LFP 배터리 셀을 공급하는 기존 계약에 추가되는 협력이다.",
+      "SK온은 이번 계약을 통해 미국 ESS 시장에서의 입지를 강화할 것으로 기대된다."
+    ],
+    "uid": "cb432812c1946d8592e9ef5e2777b66e62e2a215"
+  },
+  {
+    "title": "포스코퓨처엠, 글로벌 배터리 업체와 4천200억원 음극재 장기 공급계약",
+    "description": "음극재는 배터리 충전과 방전 과정에서 리튬이온을 받아들이는 소재로, 2차전지의 4대 핵심 소재 가운데 하나다. 구체적인 계약 기간이나 상대 업체명은 경영상 비밀 유지를 위해 계약 종료 시점까지 공개하지 않도록...",
+    "link": "https://www.gokorea.kr/news/articleView.html?idxno=889820",
+    "source": "www.gokorea.kr",
+    "published_at": "2026-12-19",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "anode",
+    "companies": [
+      "포스코퓨처엠",
+      "리튬이온",
+      "2차전지"
+    ],
+    "summary_3_sentences": [
+      "포스코퓨처엠이 글로벌 배터리 업체와 4,200억원 규모의 음극재 장기 공급 계약을 체결했다.",
+      "음극재는 배터리의 4대 핵심 소재 중 하나로, 리튬이온을 받아들이는 역할을 한다.",
+      "계약 상대방과 구체적인 기간은 경영상 비밀 유지를 위해 공개되지 않았다."
+    ],
+    "uid": "2037ef241ebac24ff8264ee9d8c8dd63d50ea786"
+  },
+  {
+    "title": "전고체배터리주 약세…삼성SDI 1% 가까이 내림, SK이노베이션 1%대 상승",
+    "description": "전고체배터리 관련주가 18일 정규장에서 대체로 약세를 보였다. 삼성SDI는 1% 가까이 내렸고 LG에너지솔루션은 1%대 하락했다. 롯데에너지머티리얼즈와 대주전자재료, 이수스페셜티케미컬은 2%대...",
+    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637666",
+    "source": "www.cbci.co.kr",
+    "published_at": "2026-12-19",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 90,
+    "monitoring_importance": 90,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "삼성SDI",
+      "SK이노베이션",
+      "LG에너지솔루션"
+    ],
+    "summary_3_sentences": [
+      "전고체 배터리 관련 주식들이 약세를 보이며, 삼성SDI는 1% 가까이 하락했고 SK이노베이션은 소폭 상승했다.",
+      "LG에너지솔루션 역시 1%대 하락세를 기록했으며, 롯데에너지머티리얼즈, 대주전자재료, 이수스페셜티케미컬 등은 2%대 하락했다.",
+      "이는 전고체 배터리 기술의 상용화 및 시장 전망에 대한 투자자들의 심리가 반영된 결과로 해석된다."
+    ],
+    "uid": "e902d24068b57ccc79490252f175437c465daec7"
+  },
+  {
+    "title": "글로벌 ESS 10대 중 9대가 LFP…삼성SDI·LG엔솔 반격 시작되나",
+    "description": "LFP 배터리 생산 확대가 본격화하면 양극재와 전해액, 분리막 등 관련 소재 수요에도 변화가 생길 수 있다. 엘앤에프 등 양극재 기업과 엔켐 등 전해액 기업은 배터리 생산 확대에 따른 사업 기회를 확보할 수 있는 관련...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515835",
+    "source": "www.pinpointnews.co.kr",
+    "published_at": "2026-12-18",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 88,
+    "monitoring_importance": 88,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "삼성SDI",
+      "LG엔솔",
+      "엘앤에프"
+    ],
+    "summary_3_sentences": [
+      "글로벌 에너지저장장치(ESS) 시장에서 LFP 배터리가 차지하는 비중이 90%에 달하며, 삼성SDI와 LG엔솔의 반격이 예상된다.",
+      "LFP 배터리 생산 확대는 양극재, 전해액, 분리막 등 관련 소재 수요에도 변화를 가져올 수 있다.",
+      "엘앤에프, 엔켐 등 관련 소재 기업들은 배터리 생산 확대에 따른 사업 기회를 확보할 수 있을 것으로 보인다."
+    ],
+    "uid": "2cc7c6037b6b5d3cad402e370ca8e45bb0d6817b"
+  },
+  {
+    "title": "2차전지 소재주 다시 움직이…POSCO홀딩스·LG화학 거래 집중",
+    "description": "2차전지 소재·부품 업종은 배터리 셀 제조에 필요한 양극재와 음극재, 분리막, 전해질 등 4대 핵심 소재를 비롯해 동박과 전지 케이스, 보호회로 등 부품을 공급하는 기업들로 구성된다. 전기차와 ESS 시장의 성장에 따라...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515771",
+    "source": "www.pinpointnews.co.kr",
+    "published_at": "2026-12-18",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 88,
+    "monitoring_importance": 88,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "POSCO홀딩스",
+      "LG화학",
+      "2차전지"
+    ],
+    "summary_3_sentences": [
+      "2차전지 소재주들이 다시 움직임을 보이며 POSCO홀딩스와 LG화학에 거래가 집중되고 있다.",
+      "2차전지 소재·부품 업종은 양극재, 음극재, 분리막, 전해질 등 핵심 소재와 동박, 전지 케이스 등을 포함한다.",
+      "전기차 및 ESS 시장 성장에 따라 관련 소재 기업들의 중요성이 부각되고 있다."
+    ],
+    "uid": "46c69f99c4a06f4bf2a2401b9ecc50edefa81539"
+  },
+  {
+    "title": "에코프로 7만2500원, 0.83% 상승…전고체·재활용 등 사업화 후보 5개 선...",
+    "description": "대상에는 차세대 양극재와 전고체 배터리 소재, 재활용 기술이 포함됐다. 이날 장중 고가는 7만3400원, 저가는 7만1600원이었다. 같은 시각 거래량은 215,234주, 거래대금은 156억 1,700만원이었다. 반도체 소재와...",
+    "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246444",
+    "source": "www.job-post.co.kr",
+    "published_at": "2026-12-18",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 86,
+    "monitoring_importance": 86,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "에코프로"
+    ],
+    "summary_3_sentences": [
+      "에코프로 주가가 0.83% 상승한 72,500원에 거래되었으며, 차세대 양극재, 전고체 배터리 소재, 재활용 등 5개 사업화 후보에 대한 기대감이 반영되었다.",
+      "이날 장중 고가는 73,400원, 저가는 71,600원이었으며, 거래량은 215,234주, 거래대금은 156억 1,700만원을 기록했다.",
+      "이는 에코프로의 미래 성장 동력에 대한 시장의 긍정적인 평가를 보여준다."
+    ],
+    "uid": "c69c6f4e127e565ed5bec7a007dc424c27b95adb"
+  },
+  {
     "title": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
     "description": "전고체 배터리 표준 경쟁이 주가에 미칠 영향도 제한적일 것으로 판단했다. 투자 전략으로는 대형주 중심의 접근을 권했다. 염 이사는 “2차전지는 어쨌든 대형주만 하셨으면 좋겠다”며 “중소형주는 실적이 언제...",
     "link": "https://www.etoday.co.kr/news/view/2662694",
@@ -21,6 +238,257 @@
       "이는 2차전지 시장의 투자 방향에 대한 새로운 관점을 제시합니다."
     ],
     "uid": "9ce9a9cf6c8260764fe78150a8592b413bdbbabc"
+  },
+  {
+    "title": "환경공단, 사용후 LFP배터리 재활용 실증센터 착공…핵심광물 공급망 강...",
+    "description": "한국환경공단이 사용후 리튬인산철(LFP) 배터리에서 리튬을 회수하는 재활용 실증센터를 구축한다.... 사용후 배터리를 해체한 뒤 금속 성분이 함유된 검은색 분말인 블랙매스(Black Mass)를 추출하고 리튬 화합물을...",
+    "link": "https://www.ekn.kr/web/view.php?key=20261218026285332",
+    "source": "www.ekn.kr",
+    "published_at": "2026-12-18",
+    "provider": "naver",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "한국환경공단",
+      "LFP배터리",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "한국환경공단이 사용후 리튬인산철(LFP) 배터리에서 리튬을 회수하는 재활용 실증센터를 구축한다.",
+      "이는 사용후 배터리를 해체하여 블랙매스를 추출하고 리튬 화합물을 회수하는 과정을 포함한다.",
+      "이 센터는 핵심 광물 공급망 강화에 기여할 것으로 기대된다."
+    ],
+    "uid": "b270a902279b5a36ee733654077d5e5d483e6a98"
+  },
+  {
+    "title": "China Is Drafting National Safety Standards for Solid‑State Batteries, Battery Packs",
+    "published_at": "2026-12-18",
+    "source": "Yicai Global",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHRNMm5oY3hZSHA4cERfYzNkbVc4MXhjMENoSk9PMG5UOW9oZDdzYVI5NUt0eGNsekZZbUlXdGMyVFpIQ0NiODI3Vm9RWTJPWEZoaklWaUJZamNXS3VYSGxVcjdlRXQ5SjNaZDZsblltRFNvQjNPY1BBajFuYlA5SW5JSjFWVmcyaWZaZkNtZHZ2WDNla01kcDNFVFk4LUtSZnEyN0JtaU1SQQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHRNMm5oY3hZSHA4cERfYzNkbVc4MXhjMENoSk9PMG5UOW9oZDdzYVI5NUt0eGNsekZZbUlXdGMyVFpIQ0NiODI3Vm9RWTJPWEZoaklWaUJZamNXS3VYSGxVcjdlRXQ5SjNaZDZsblltRFNvQjNPY1BBajFuYlA5SW5JSjFWVmcyaWZaZkNtZHZ2WDNla01kcDNFVFk4LUtSZnEyN0JtaU1SQQ?oc=5\" target=\"_blank\">China Is Drafting National Safety Standards for Solid‑State Batteries, Battery Packs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yicai Global</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "중국이 전고체 배터리 및 배터리 팩에 대한 국가 안전 표준 제정을 추진하고 있다.",
+      "이는 빠르게 발전하는 전고체 배터리 기술의 안전성을 확보하기 위한 조치이다.",
+      "이러한 표준 제정은 중국 내 전고체 배터리 산업의 성장에 영향을 미칠 것으로 보인다."
+    ],
+    "uid": "ddf2ae5057e59059314dbf7624fe245a337494b4"
+  },
+  {
+    "title": "Interview: The dangers of lithium-ion batteries",
+    "published_at": "2026-12-18",
+    "source": "WTNH.com",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXNsb0lSeDB2c3VTWkZvODRLU2d2RXZ3OVgwcmhCUHFUSkNLSEQxdTBwb3MyVFpKYktzbHpWNjcxWFV1SVhFRWZ1UU1yRGdabzEteGthNXJhUFRSVzRQQjBWMF92bWxXVHppbm5VVFlZWGRlQk12RER6dDRLVXQ5VUpCTE1wNEUwWEtZ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXNsb0lSeDB2c3VTWkZvODRLU2d2RXZ3OVgwcmhCUHFUSkNLSEQxdTBwb3MyVFpKYktzbHpWNjcxWFV1SVhFRWZ1UU1yRGdabzEteGthNXJhUFRSVzRQQjBWMF92bWxXVHppbm5VVFlZWGRlQk12RER6dDRLVXQ5VUpCTE1wNEUwWEtZ?oc=5\" target=\"_blank\">Interview: The dangers of lithium-ion batteries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTNH.com</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 80,
+    "monitor_score": 87,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "WTNH"
+    ],
+    "summary_3_sentences": [
+      "리튬이온 배터리의 위험성에 대한 인터뷰가 진행되었다.",
+      "이 인터뷰는 리튬이온 배터리 사용과 관련된 잠재적 위험 요소를 조명한다.",
+      "배터리 안전에 대한 인식을 높이는 것이 중요하다."
+    ],
+    "uid": "ff62a3d2f6f8fb54349cb6451f4469565783bab1"
+  },
+  {
+    "title": "Rules for disposing of lithium-ion batteries to be tightened",
+    "published_at": "2026-12-18",
+    "source": "The Japan Times",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzN1WlZ0NmI4dlNaYmVNRmZrbkVzZFVnRGxESS1mQkw3RkE0TFBnZy1NS2hYMUpUQnRyRkcxNVZHYXRZQURjUmxlUmRrMVBtOFNDQjdkOU1SNmlET21JM0FqRHNPM0ZNTm5ldVpZc2FCQVZhRHRlMzU3c0xnVmI5QTVZOS1vc2M?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzN1WlZ0NmI4dlNaYmVNRmZrbkVzZFVnRGxESS1mQkw3RkE0TFBnZy1NS2hYMUpUQnRyRkcxNVZHYXRZQURjUmxlUmRrMVBtOFNDQjdkOU1SNmlET21JM0FqRHNPM0ZNTm5ldVpZc2FCQVZhRHRlMzU3c0xnVmI5QTVZOS1vc2M?oc=5\" target=\"_blank\">Rules for disposing of lithium-ion batteries to be tightened</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Japan Times</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 80,
+    "monitor_score": 87,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "리튬이온 배터리 폐기물 처리에 대한 규제가 강화될 예정이다.",
+      "이는 배터리 폐기로 인한 환경 및 안전 문제를 해결하기 위한 조치이다.",
+      "강화된 규제는 배터리 재활용 및 폐기물 관리 시스템에 영향을 미칠 것으로 보인다."
+    ],
+    "uid": "1658f65127ee8bc55a74af2853be84e848bb2fdf"
+  },
+  {
+    "title": "Deep Learning Gives Lithium-Ion Batteries a Clearer Charge Signal | Newswise",
+    "published_at": "2026-12-18",
+    "source": "Newswise",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0g1dVNhX014NkFFOU9UY0Zpb3VOdUp0N3JWRXoyXzl2MXdqQ2FyQjd1XzNidExmaE9FcWNOYjQzb1lLaXdtSDZfUGlXOU9vVE1ublJjcU1Ib2VMbjRVY1dLcEx6eXlaZFpKRVdrZndFSFZBWlVNNm9Qc05XdGROV1NhVEtsQ0NoSUhQZTNVSmRpTTRmR09uSUNxd1YwaUhZ0gGgAUFVX3lxTE5nSDV1U2FfTXg2QUU5T1RjRmlvdU51SnQ3clZFejJfOXYxd2pDYXJCN3VfM2J0TGZoT0VxY05iNDNvWUtpd21INl9QaVc5T29UTW5uUmNxTUhvZUxuNFVjV0twTHp5eVpkWkpFV2tmd0VIVkFaVU02b1BzTld0ZE5XU2FUS2xDQ2hJSFBlM1VKZGlNNGZHT25JQ3F3VjBpSFk?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0g1dVNhX014NkFFOU9UY0Zpb3VOdUp0N3JWRXoyXzl2MXdqQ2FyQjd1XzNidExmaE9FcWNOYjQzb1lLaXdtSDZfUGlXOU9vVE1ublJjcU1Ib2VMbjRVY1dLcEx6eXlaZFpKRVdrZndFSFZBWlVNNm9Qc05XdGROV1NhVEtsQ0NoSUhQZTNVSmRpTTRmR09uSUNxd1YwaUhZ0gGgAUFVX3lxTE5nSDV1U2FfTXg2QUU5T1RjRmlvdU51SnQ3clZFejJfOXYxd2pDYXJCN3VfM2J0TGZoT0VxY05iNDNvWUtpd21INl9QaVc5T29UTW5uUmNxTUhvZUxuNFVjV0twTHp5eVpkWkpFV2tmd0VIVkFaVU02b1BzTld0ZE5XU2FUS2xDQ2hJSFBlM1VKZGlNNGZHT25JQ3F3VjBpSFk?oc=5\" target=\"_blank\">Deep Learning Gives Lithium-Ion Batteries a Clearer Charge Signal | Newswise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newswise</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "딥러닝 기술을 활용하여 리튬이온 배터리의 충전 신호를 더욱 명확하게 파악하는 기술이 개발되었다.",
+      "이 기술은 배터리 관리 시스템(BMS)의 정확도를 향상시켜 효율적인 충전 및 사용을 가능하게 한다.",
+      "이는 리튬이온 배터리의 성능과 수명 연장에 기여할 수 있다."
+    ],
+    "uid": "7473bc624316e9ceb794715a60e1cc0a9ad39548"
+  },
+  {
+    "title": "Lithium-Air Batteries: The Race to Beat Gasoline",
+    "published_at": "2026-12-18",
+    "source": "Medium",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWtMX0ZwLU0zai1VRzlaSWV5aFBDTUNyVjZmMk1VTWk2RkdnSEdmWk1MSW0zT21lUTI5R2NRZFpMVVpBQmRSSXdObDBqTUE0R245U3hiYWlxeTJvZ1l1NktpS0xrb1Y4aTdLNXVodWtNOHpIMVVnd0tLdlRXajBGVGZ1MkxwUlI4cWtCUU9RTjM?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWtMX0ZwLU0zai1VRzlaSWV5aFBDTUNyVjZmMk1VTWk2RkdnSEdmWk1MSW0zT21lUTI5R2NRZFpMVVpBQmRSSXdObDBqTUE0R245U3hiYWlxeTJvZ1l1NktpS0xrb1Y4aTdLNXVodWtNOHpIMVVnd0tLdlRXajBGVGZ1MkxwUlI4cWtCUU9RTjM?oc=5\" target=\"_blank\">Lithium-Air Batteries: The Race to Beat Gasoline</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medium</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "리튬-공기 배터리가 휘발유를 대체할 수 있는 잠재력을 가진 기술로 주목받고 있다.",
+      "이 기술은 기존 배터리 기술의 한계를 극복하고 에너지 저장 용량을 크게 향상시킬 수 있다.",
+      "리튬-공기 배터리의 개발은 미래 에너지 저장 분야에 혁신을 가져올 것으로 예상된다."
+    ],
+    "uid": "bd9d87bcec11d211f87261acb0eebe878e53402d"
+  },
+  {
+    "title": "Lithium battery starts fire in garbage truck",
+    "published_at": "2026-12-18",
+    "source": "Lake Okeechobee News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnB3akJxbHI1NVdqV3lZazVGY0xYWHlNSFIzLWd1Wnd2dlVueHlZQ0VtaE52Nm9xTVdYQTZVSzlBY0laOXhQN3FVNmpaV2NuWGNMR2RGb0lpZFJBSUFaVUNqUzN0X2YyMk1KdGVkSUR2V3MxTVFnWVFvT0VveFBKbFJob2w5b1hhUEVSa19QY091TWxYRUFkZzNEdw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnB3akJxbHI1NVdqV3lZazVGY0xYWHlNSFIzLWd1Wnd2dlVueHlZQ0VtaE52Nm9xTVdYQTZVSzlBY0laOXhQN3FVNmpaV2NuWGNMR2RGb0lpZFJBSUFaVUNqUzN0X2YyMk1KdGVkSUR2V3MxTVFnWVFvT0VveFBKbFJob2w5b1hhUEVSa19QY091TWxYRUFkZzNEdw?oc=5\" target=\"_blank\">Lithium battery starts fire in garbage truck</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lake Okeechobee News</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "리튬 배터리가 쓰레기 수거 트럭에서 화재를 일으키는 사건이 발생했다.",
+      "이는 리튬 배터리의 안전한 취급 및 폐기물 관리에 대한 중요성을 강조한다.",
+      "배터리 화재 위험은 잠재적인 안전 문제로 인식되어야 한다."
+    ],
+    "uid": "130e15b2e4e58f48f4d8227c7bda42e000c30563"
+  },
+  {
+    "title": "China’s solid-state battery stocks bounce on safety rules after a bruising 2026",
+    "published_at": "2026-12-18",
+    "source": "IntelliNews",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXhpdVJrTWhJQ0pCV1BiOWcwa1lDR0xYMC1Wc2hPZUhKak1RbV9GMVJQR2M4ZDI1MG5pTWxpZjdtODduX3JhVEdhTDU3Y3FxT1JrY2hDSEtUaWx0ZXh2bW9EUmtGR2xRaXk2a3J4VzBMMmJlRmx6Rk1SbGgzUmF2Mm9iZ0hKR2JOaDVwbGw3bnotbkRDQ0FCazRwNmk3b2pkSEpmOEczM3hud00?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXhpdVJrTWhJQ0pCV1BiOWcwa1lDR0xYMC1Wc2hPZUhKak1RbV9GMVJQR2M4ZDI1MG5pTWxpZjdtODduX3JhVEdhTDU3Y3FxT1JrY2hDSEtUaWx0ZXh2bW9EUmtGR2xRaXk2a3J4VzBMMmJlRmx6Rk1SbGgzUmF2Mm9iZ0hKR2JOaDVwbGw3bnotbkRDQ0FCazRwNmk3b2pkSEpmOEczM3hud00?oc=5\" target=\"_blank\">China’s solid-state battery stocks bounce on safety rules after a bruising 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntelliNews</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [],
+    "summary_3_sentences": [
+      "중국의 전고체 배터리 관련 주식들이 안전 규제 발표 이후 반등세를 보이고 있다.",
+      "이는 규제 환경 변화가 관련 산업 및 투자 심리에 영향을 미치고 있음을 시사한다.",
+      "향후 전고체 배터리 시장의 성장과 규제 동향에 관심이 집중될 것으로 예상된다."
+    ],
+    "uid": "6767ac895fbc949df61d93d0f37d4a335c45a9de"
+  },
+  {
+    "title": "US Start-Up Emerges as Solid-State EV Battery Tech Leader",
+    "published_at": "2026-12-18",
+    "source": "Energy Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uY1ZQaW1Ic2FzMW53UVlkLXhQVnVESlAtZ180V0FrUkk1NnkzUTIzQ2s4Q21mZHlhLWFzcVl0bmoyNm9MYmpsNk0zTjlLalA3UHZacVgwWjJFOTN0OGxKSXJtbVNWUUJSVlg5cU05RVVldw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9uY1ZQaW1Ic2FzMW53UVlkLXhQVnVESlAtZ180V0FrUkk1NnkzUTIzQ2s4Q21mZHlhLWFzcVl0bmoyNm9MYmpsNk0zTjlLalA3UHZacVgwWjJFOTN0OGxKSXJtbVNWUUJSVlg5cU05RVVldw?oc=5\" target=\"_blank\">US Start-Up Emerges as Solid-State EV Battery Tech Leader</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy Intelligence</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "US"
+    ],
+    "summary_3_sentences": [
+      "미국의 한 스타트업이 전고체 전기차 배터리 기술 분야에서 선두 주자로 부상하고 있다.",
+      "이 스타트업은 혁신적인 전고체 배터리 기술을 개발하여 업계의 주목을 받고 있다.",
+      "이는 차세대 배터리 기술 경쟁에서 중요한 진전을 의미한다."
+    ],
+    "uid": "03394e8dea78b89acf8491017418d20cfd789abd"
+  },
+  {
+    "title": "Powering America’s drone dominance starts with domestic battery manufacturing",
+    "published_at": "2026-12-18",
+    "source": "Breaking Defense",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1BTekdKSXhnbUpkQVlyMk5vQ2RXQkthNUoyYUJ0eGlkYS1jTW95aXNrZmE5eXJrY1hyUkk2b2tNcmRWQjB3WElBWnRONlpsd2ZSZmRvU1l4RVVJM0IzUmdxT3ZpOHplUDBYT1doVWw0TVV3a0ZWVWJBZGEwZlJWdUtRQTdXa3Y3bTBPcTdrNDJLNUs0MzN0YU9YNkJpUGpNQ2tqaVloNlY4MEhPbTluRGRwbw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1BTekdKSXhnbUpkQVlyMk5vQ2RXQkthNUoyYUJ0eGlkYS1jTW95aXNrZmE5eXJrY1hyUkk2b2tNcmRWQjB3WElBWnRONlpsd2ZSZmRvU1l4RVVJM0IzUmdxT3ZpOHplUDBYT1doVWw0TVV3a0ZWVWJBZGEwZlJWdUtRQTdXa3Y3bTBPcTdrNDJLNUs0MzN0YU9YNkJpUGpNQ2tqaVloNlY4MEhPbTluRGRwbw?oc=5\" target=\"_blank\">Powering America’s drone dominance starts with domestic battery manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Breaking Defense</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [],
+    "summary_3_sentences": [
+      "미국의 드론 산업 경쟁력 강화를 위해서는 국내 배터리 제조 역량 확보가 필수적이다.",
+      "이는 안정적인 드론 운영과 기술 발전을 위한 핵심 요소로 작용한다.",
+      "국내 배터리 제조 기반 구축은 미국의 드론 기술 패권을 유지하는 데 중요한 역할을 할 것이다."
+    ],
+    "uid": "a40215fa86ff594e14cb2d090aeaa32caec9feda"
+  },
+  {
+    "title": "CLAM Outdoors Hand Warmer Recall Issued Due to Lithium-Ion Battery Fire and Burn Risks",
+    "published_at": "2026-12-18",
+    "source": "AboutLawsuits.com",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2FGR25aaW4yM3hTaTNTeEFRd2NsLTZ5czJMWDJPR0pEVDlCMG5LdzhhRkFVbXZBTzI4TUY3OElXUURsR050NEpmV0lGd19TSGJodWU0UjE4eWlvajBnUWxDN0NkUXhkTTlrUXRkTWVkUWRCSFREWTQtVWxidXQ3TXFpUHpJUjljT0ZHSEJKYzdab0M2bWNIUUQzOUJZbGJV?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2FGR25aaW4yM3hTaTNTeEFRd2NsLTZ5czJMWDJPR0pEVDlCMG5LdzhhRkFVbXZBTzI4TUY3OElXUURsR050NEpmV0lGd19TSGJodWU0UjE4eWlvajBnUWxDN0NkUXhkTTlrUXRkTWVkUWRCSFREWTQtVWxidXQ3TXFpUHpJUjljT0ZHSEJKYzdab0M2bWNIUUQzOUJZbGJV?oc=5\" target=\"_blank\">CLAM Outdoors Hand Warmer Recall Issued Due to Lithium-Ion Battery Fire and Burn Risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AboutLawsuits.com</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "CLAM"
+    ],
+    "summary_3_sentences": [
+      "CLAM Outdoors에서 판매된 휴대용 손난로에 대해 리튬이온 배터리 화재 및 화상 위험으로 인한 리콜이 발표되었다.",
+      "이 리콜은 제품의 안전성에 대한 우려를 제기한다.",
+      "소비자들은 해당 제품 사용에 주의해야 한다."
+    ],
+    "uid": "96c9401f446c8ac3d48d2126e0cbfd322a4aa5d9"
   },
   {
     "title": "에코프로, 양극재 시장 로봇·항공으로 확대…\"사업 다각화\"",
