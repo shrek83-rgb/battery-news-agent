@@ -1,5 +1,65 @@
 [
   {
+    "title": "SK이노, SKIET 흡수합병 승인…내년 2월1일 통합",
+    "description": "전기차용 리튬이온배터리의 핵심 소재인 리튬이온배터리분리막(LiBS) 생산 역량을 앞세워 2차전지 소재 시장에서 사업을 펼쳐왔다. 분할 7년여 만에 다시 통합을 선택한 핵심 배경은 업황 악화에 따른 선제적 리스크...",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=221149",
+    "source": "www.srtimes.kr",
+    "published_at": "2026-12-23",
+    "provider": "naver",
+    "related_links": [
+      {
+        "source": "www.wikileaks-kr.org",
+        "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196826"
+      },
+      {
+        "source": "news.bizwatch.co.kr",
+        "link": "https://news.bizwatch.co.kr/article/industry/2026/12/23/0009"
+      }
+    ],
+    "popularity_signal": "unknown",
+    "monitor_score": 94,
+    "monitoring_importance": 94,
+    "tier": 3,
+    "category": "separator",
+    "companies": [
+      "SK이노베이션",
+      "SK아이이테크놀로지",
+      "리튬이온배터리"
+    ],
+    "summary_3_sentences": [
+      "SK이노베이션이 SK아이이테크놀로지를 흡수 합병하기로 승인받았습니다.",
+      "내년 2월 1일 통합이 완료될 예정입니다.",
+      "이번 합병은 업황 악화에 따른 선제적 리스크 관리를 위한 것으로 풀이됩니다."
+    ],
+    "uid": "5c3c9ffa0e48e72c02122a729793432481a1fd7c"
+  },
+  {
+    "title": "SK On, Hyundai Glovis sign MOU to strengthen North America battery supply chain",
+    "published_at": "2026-12-22",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNMFFvRzJHaHhGTjZUUjltUjIyMV80X2hhanB0WVFOYm0taVVWNjhJNHp0WFFCYXBUZm5NRDlqVnhzcHVtNnJHNnFqVy16OHN3QXljNVFJZw?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNMFFvRzJHaHhGTjZUUjltUjIyMV80X2hhanB0WVFOYm0taVVWNjhJNHp0WFFCYXBUZm5NRDlqVnhzcHVtNnJHNnFqVy16OHN3QXljNVFJZw?oc=5\" target=\"_blank\">SK On, Hyundai Glovis sign MOU to strengthen North America battery supply chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "SK On",
+      "현대글로비스",
+      "SK"
+    ],
+    "summary_3_sentences": [
+      "SK On과 현대글로비스가 북미 배터리 공급망 강화를 위한 MOU를 체결했습니다.",
+      "이는 양사 간 협력을 통해 북미 시장에서의 입지를 강화하려는 움직임입니다.",
+      "이번 협력은 북미 전기차 배터리 시장의 성장에 기여할 것으로 예상됩니다."
+    ],
+    "uid": "230f0148b332d16ec727bfc3507051c0dc75782a"
+  },
+  {
     "title": "포스코퓨처엠, 국내 첫 LFP 양극재 출하…ESS 시장 공략",
     "description": "해당 제품은 북미 ESS 배터리 소재로 활용될 예정이다. 인공지능(AI) 데이터센터의 전력 수요 증가와 재생에너지 보급 확대로 글로벌 ESS 시장도 빠르게 성장하고 있다. 지난해 글로벌 ESS 시장 규모는 548GWh로 전년 대비...",
     "link": "https://www.mydaily.co.kr/page/view/2026122215261032995",
@@ -80,6 +140,225 @@
       "현대글로비스는 이러한 ESS 시장 경쟁에서 물류 파트너로서 중요한 역할을 수행할 것으로 보입니다."
     ],
     "uid": "82302a9cd833056c33651cd69aab7d03e9a66c72"
+  },
+  {
+    "title": "Company File: QuantumScape Starts Billing as Osprey Sets Its Solid-State Roadmap",
+    "published_at": "2026-12-22",
+    "source": "The EV Report",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3BFd2FNcmFMTEdfMlE1ZjJoS1hhNktqY1QxeUdGb3haLUdIWV9DaXpOd3d4Qmt1cC1zSUFKUkxkMVIzTWdGU2xaRXcxdWg4OWZXa2taMnlITlVQRG14YjhvN0FMSm1wNExETTBBVUtKZFh3b2ZOQ0ZWbXFCeDYtcXJZTQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3BFd2FNcmFMTEdfMlE1ZjJoS1hhNktqY1QxeUdGb3haLUdIWV9DaXpOd3d4Qmt1cC1zSUFKUkxkMVIzTWdGU2xaRXcxdWg4OWZXa2taMnlITlVQRG14YjhvN0FMSm1wNExETTBBVUtKZFh3b2ZOQ0ZWbXFCeDYtcXJZTQ?oc=5\" target=\"_blank\">Company File: QuantumScape Starts Billing as Osprey Sets Its Solid-State Roadmap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The EV Report</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "QuantumScape",
+      "Osprey"
+    ],
+    "summary_3_sentences": [
+      "QuantumScape가 청구 개시를 발표했습니다.",
+      "Osprey는 자체적인 전고체 배터리 로드맵을 설정했습니다.",
+      "이는 전고체 배터리 기술 개발 및 상용화에 대한 기대감을 높입니다."
+    ],
+    "uid": "e82edab06762d0a7859ceb80a49c21f3a0cc2109"
+  },
+  {
+    "title": "Shanghai's 15th Five-Year Plan lists solid-state batteries as a core research direction.",
+    "published_at": "2026-12-22",
+    "source": "Shanghai Metals Market",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWjlaX1kwMUpmQk45UFR6WDU5UTg3Mzk2WGMwcUxMeGxGc191ZWpmOV84bkd1ZUVGdE1ENnJ3NjBTQS05emVzMFlLT3JreUJFUk10ZGVQTC1HTU9idjN5a0h5dTdqVmlvU1VGNFBJWkJaYTNJQUNNbEZfaGlvZl9ZVHV6ZnNWZ2MzcWlYWWZSYU9yd01mVG5TZnVMaTF0TDBmR0hCNWYzZ3RYUU82RHI5TlRDWDFhWjVrNHl1RERySXRVdWpRdWxIYzFIeFJONFlZOExYUWQwUENWMS1CRXJEZjg1Z083WTF2dXM4QjA0OXZMWXc?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWjlaX1kwMUpmQk45UFR6WDU5UTg3Mzk2WGMwcUxMeGxGc191ZWpmOV84bkd1ZUVGdE1ENnJ3NjBTQS05emVzMFlLT3JreUJFUk10ZGVQTC1HTU9idjN5a0h5dTdqVmlvU1VGNFBJWkJaYTNJQUNNbEZfaGlvZl9ZVHV6ZnNWZ2MzcWlYWWZSYU9yd01mVG5TZnVMaTF0TDBmR0hCNWYzZ3RYUU82RHI5TlRDWDFhWjVrNHl1RERySXRVdWpRdWxIYzFIeFJONFlZOExYUWQwUENWMS1CRXJEZjg1Z083WTF2dXM4QjA0OXZMWXc?oc=5\" target=\"_blank\">Shanghai's 15th Five-Year Plan lists solid-state batteries as a core research direction.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shanghai Metals Market</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [],
+    "summary_3_sentences": [
+      "상하이의 제15차 5개년 계획에 전고체 배터리가 핵심 연구 방향으로 포함되었습니다.",
+      "이는 상하이시가 차세대 배터리 기술 개발에 집중하고 있음을 보여줍니다.",
+      "전고체 배터리 기술의 발전 및 상용화를 위한 정책적 지원이 기대됩니다."
+    ],
+    "uid": "93e274f1cb93eee61aef6ecfe6d84561aae7464e"
+  },
+  {
+    "title": "Solid-State Batteries May Work Better With Bigger Particles",
+    "published_at": "2026-12-22",
+    "source": "Securities.io",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWTQybGpqQ1lyM1hYWFlsa2JEeWgzdUp0b0lNQzdQQUFGdE5ibHl3SzBpTmphV0dLVlAxLTlHRlRTZTUyWGJMZnlpaF9vaFVldHMtdzE2dUM0Z0NReDFHVHBtbUFRSGVOYmo3R2ROSU5pSDg?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWTQybGpqQ1lyM1hYWFlsa2JEeWgzdUp0b0lNQzdQQUFGdE5ibHl3SzBpTmphV0dLVlAxLTlHRlRTZTUyWGJMZnlpaF9vaFVldHMtdzE2dUM0Z0NReDFHVHBtbUFRSGVOYmo3R2ROSU5pSDg?oc=5\" target=\"_blank\">Solid-State Batteries May Work Better With Bigger Particles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Securities.io</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [],
+    "summary_3_sentences": [
+      "전고체 배터리가 더 큰 입자 크기에서 더 잘 작동할 수 있다는 연구 결과가 나왔습니다.",
+      "이는 전고체 배터리 성능 향상에 대한 새로운 가능성을 제시합니다.",
+      "향후 전고체 배터리 설계 및 제조 공정에 영향을 미칠 수 있습니다."
+    ],
+    "uid": "5ba23434e48943ce8a255a11a53376186c2ac154"
+  },
+  {
+    "title": "CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test",
+    "published_at": "2026-12-22",
+    "source": "Notebookcheck",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5\" target=\"_blank\">CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Notebookcheck</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "CATL",
+      "LFP"
+    ],
+    "summary_3_sentences": [
+      "CATL이 LFP 배터리 가격의 두 배로 첫 나트륨 이온 그리드 배터리를 출하했습니다.",
+      "겨울철이 상환 테스트 기간이 될 것입니다.",
+      "이는 나트륨 이온 배터리 기술의 상업적 적용 가능성을 보여주는 중요한 단계입니다."
+    ],
+    "uid": "74a2e6fd2a69773d25257569b9acb4ce1d7e9036"
+  },
+  {
+    "title": "Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year",
+    "published_at": "2026-12-22",
+    "source": "Motor1.com",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkExRXB4dnZ4aXpaSU5tZFBOeGxEZUY4NF9OTWNHWmlIQmZ2ZGw5UEpCMXNldXZURTNjVjE3Nml6d3hDekp1SThuSkJuNmpOd3dEakJxRmhTS0tIMHBLRVdTeTNCZ0x6MlZEVmEwR1hjQzRUUjViN3J3?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkExRXB4dnZ4aXpaSU5tZFBOeGxEZUY4NF9OTWNHWmlIQmZ2ZGw5UEpCMXNldXZURTNjVjE3Nml6d3hDekp1SThuSkJuNmpOd3dEakJxRmhTS0tIMHBLRVdTeTNCZ0x6MlZEVmEwR1hjQzRUUjViN3J3?oc=5\" target=\"_blank\">Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Motor1.com</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 80,
+    "monitor_score": 90,
+    "tier": 3,
+    "category": "전고체",
+    "companies": [
+      "Toyota"
+    ],
+    "summary_3_sentences": [
+      "Toyota가 내년 초 전고체 배터리 탑재 전기차 출시를 목표로 하고 있습니다.",
+      "이는 전고체 배터리 기술의 상용화 가능성을 보여줍니다.",
+      "Toyota는 차세대 배터리 기술을 통해 전기차 시장에서의 경쟁력을 강화하고자 합니다."
+    ],
+    "uid": "c75e6c375ca8471cf90b52d87f8ce997c7d37a25"
+  },
+  {
+    "title": "Mississippi is exploring its lithium supply to serve booming battery market",
+    "published_at": "2026-12-22",
+    "source": "Mississippi Today",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm9Dd2ctdXEzWHJrZUVZWktwZVVxT0hTMDJ0ODdYUUxVaEVzOUZUdVNPRksxR0Fra2VhaGVQTHFva05fTWhqU2dYTFd1UHdRaWJaQ2lFZmpucTVNR0dSWGlTOHU2R0FTaUNjM0xmU3ZyckR6dXl3a2JkLV9OOU05Zg?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm9Dd2ctdXEzWHJrZUVZWktwZVVxT0hTMDJ0ODdYUUxVaEVzOUZUdVNPRksxR0Fra2VhaGVQTHFva05fTWhqU2dYTFd1UHdRaWJaQ2lFZmpucTVNR0dSWGlTOHU2R0FTaUNjM0xmU3ZyckR6dXl3a2JkLV9OOU05Zg?oc=5\" target=\"_blank\">Mississippi is exploring its lithium supply to serve booming battery market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mississippi Today</font>",
+    "provider": "google",
+    "related_links": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2dRMWlUcXZVcTZocTJBRzZ6d204cGFTUXR0a3c1bzZDTm9za3h3TDZtbHhEdF9pNVMxM19JTzVZVTZhUnZHM0FBZ3pqbkJXTTR5d0xxQUFJWFlmMGsybHdCelVRVTRRTi1YeFhCUFlCbXJreVB4MVZJcmlmMllPOEd0Y3pfd3k3VVg1TGIxYUtzWlJFRTIxbl9LcFM5NjNKcTk1NHNEMTFXRHRoc0tDbmhjV3I?oc=5"
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 85,
+    "monitor_score": 92,
+    "tier": 3,
+    "category": "기타",
+    "companies": [],
+    "summary_3_sentences": [
+      "미시시피주가 리튬 공급을 탐색하고 있습니다.",
+      "이는 급증하는 배터리 시장 수요에 대응하기 위함입니다.",
+      "주 정부는 지역 내 리튬 자원 개발을 통해 배터리 산업 성장에 기여하고자 합니다."
+    ],
+    "uid": "5e4fb3373c59f7cf40c2dd2d4030b7d925a186e3"
+  },
+  {
+    "title": "Firefighters warn caution on lithium-ion batteries",
+    "published_at": "2026-12-22",
+    "source": "FOX 8 Local First",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1o3dVhsSW41VzV1WWgzc0ZKeTJhNVhaM0tGeFNIVHB3TEZlNFIyLTVzclFRUktYZFFnVjVBcElNNG9rcHgtNjMxRE9rVmFFTDdxMEp2RVM3Mm0tRUFrMjZWd3JoUjM2ZXZwQWZMbTl3WUczaW1uQ2JQbFU4akJraFpCcGN1UGVBTThPbNIBoAFBVV95cUxPaGpHdjVXX3lZdlUxb2hqdjVNd3hBbnoxZ0V3anEyOUVNYzNBSVpaNkl4RU9nTFlzV2RTS1Y0WmRWVkROUzRMYnl3VTI2dnlRbEJjaDMxQ2t5UzBqcEs3ZlpTdkJvN3htUzlBSDFRbC1XYUdUdi14TU9iU0FHSHVnQ29mcDQ5dXg4TlkzTmhLaUd2c0p1SkROdmJFQjlFVDZt?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1o3dVhsSW41VzV1WWgzc0ZKeTJhNVhaM0tGeFNIVHB3TEZlNFIyLTVzclFRUktYZFFnVjVBcElNNG9rcHgtNjMxRE9rVmFFTDdxMEp2RVM3Mm0tRUFrMjZWd3JoUjM2ZXZwQWZMbTl3WUczaW1uQ2JQbFU4akJraFpCcGN1UGVBTThPbNIBoAFBVV95cUxPaGpHdjVXX3lZdlUxb2hqdjVNd3hBbnoxZ0V3anEyOUVNYzNBSVpaNkl4RU9nTFlzV2RTS1Y0WmRWVkROUzRMYnl3VTI2dnlRbEJjaDMxQ2t5UzBqcEs3ZlpTdkJvN3htUzlBSDFRbC1XYUdUdi14TU9iU0FHSHVnQ29mcDQ5dXg4TlkzTmhLaUd2c0p1SkROdmJFQjlFVDZt?oc=5\" target=\"_blank\">Firefighters warn caution on lithium-ion batteries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 8 Local First</font>",
+    "provider": "google",
+    "related_links": [
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0V4dHBOUUFxYnpNNVBDaXpJcUFveVQ1REtoSm1Jcm9QclUxSUt4Z0Z4SWticnlLOGxqRThPNzdMVVozc2tDQ3Z0MExDSHdIdkVMNG9zYWlkNWpVeFNsTDFGUGp4aDJuWURBQjJWTDROeUFVRlBGVEFjSThDSVpkc0xOb1lianZLMXhPUmRxWk9BUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUE51WFI5ajNsMl9Jb2hqa2JjYjBCUXQ3c2Jya21LX1dnendET1VoN0MwaGVKaFR6d0diRE4tTWRiTko5aVNsRWl0WF9HbUtrYl9pblplREdMZGRiT3ltYmZLd1VQczEtOEM0LWo0bmN5dzNtU250Zmg3OVhKOHprYldZbUdvOWx2RlVRSjRtcw?oc=5"
+    ],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "FOX"
+    ],
+    "summary_3_sentences": [
+      "소방 당국이 리튬 이온 배터리 사용에 대한 주의를 당부했습니다.",
+      "이는 리튬 이온 배터리의 잠재적 위험성에 대한 경각심을 높입니다.",
+      "안전한 배터리 사용 및 관리에 대한 중요성이 강조됩니다."
+    ],
+    "uid": "76098af977946f678892da8eeb922446d2671db5"
+  },
+  {
+    "title": "Gillibrand and Torres celebrate passage of federal lithium-ion battery safety bill in the Bronx",
+    "published_at": "2026-12-22",
+    "source": "Bushwick Daily",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGJxd0dWZDlUbFBtd3V4Nzl0V0FTRTE2Q3pnXzRqYktSTzhFS1RtQ2I4aG5lLVpVaS1hRnh3QlFYdjlzWkowWER6QTBYaXpsZmgxWFpxZ0pISjN6aHY3MnhjR21yWVVqMk1JT1MzME1TOUd4VFloS0IxbTdpd2VEYlR4WXZRR2Jqa2UwTGl2Q01LbEIwWWo5QWhVZUc0WFJHTjFiaUhBblU0T1AtWFRMRDg0QUhVMGRMSURJUEVOZHRDOTJNY3c?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGJxd0dWZDlUbFBtd3V4Nzl0V0FTRTE2Q3pnXzRqYktSTzhFS1RtQ2I4aG5lLVpVaS1hRnh3QlFYdjlzWkowWER6QTBYaXpsZmgxWFpxZ0pISjN6aHY3MnhjR21yWVVqMk1JT1MzME1TOUd4VFloS0IxbTdpd2VEYlR4WXZRR2Jqa2UwTGl2Q01LbEIwWWo5QWhVZUc0WFJHTjFiaUhBblU0T1AtWFRMRDg0QUhVMGRMSURJUEVOZHRDOTJNY3c?oc=5\" target=\"_blank\">Gillibrand and Torres celebrate passage of federal lithium-ion battery safety bill in the Bronx</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bushwick Daily</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 90,
+    "monitoring_importance": 85,
+    "monitor_score": 88,
+    "tier": 3,
+    "category": "기타",
+    "companies": [
+      "Gillibrand",
+      "Torres"
+    ],
+    "summary_3_sentences": [
+      "Gillibrand 의원과 Torres 의원이 연방 리튬 이온 배터리 안전 법안 통과를 축하했습니다.",
+      "이 법안은 브롱크스 지역에서 통과되었습니다.",
+      "이는 미국 내 리튬 이온 배터리 안전 규제 강화에 기여할 것으로 보입니다."
+    ],
+    "uid": "064fa2d6f27ddd8cb01686822d559dd6373bc0be"
+  },
+  {
+    "title": "China's Tianyuan Shares Forms Joint Venture with Yanjiang Construction Investment to Build 10,000-Ton Sodium-Ion Battery Cathode Materials Project",
+    "published_at": "2026-12-22",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWmhBdU5VcFIwSEkwZV9sby1aY2pLWDRpS3lZTHpXVGk3XzNab0FjOG02N2hQOE5IUkVJWVlwbUZjSWxNNnBZWGVla2Fib3VSTEJFRHV6LUhqUmdFZnp0ODVxSEtQZnFOamg0bGtlc1VrZDZ1WEE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWmhBdU5VcFIwSEkwZV9sby1aY2pLWDRpS3lZTHpXVGk3XzNab0FjOG02N2hQOE5IUkVJWVlwbUZjSWxNNnBZWGVla2Fib3VSTEJFRHV6LUhqUmdFZnp0ODVxSEtQZnFOamg0bGtlc1VrZDZ1WEE?oc=5\" target=\"_blank\">China's Tianyuan Shares Forms Joint Venture with Yanjiang Construction Investment to Build 10,000-Ton Sodium-Ion Battery Cathode Materials Project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+    "provider": "google",
+    "related_links": [],
+    "popularity_signal": "unknown",
+    "battery_relevance": 95,
+    "monitoring_importance": 90,
+    "monitor_score": 94,
+    "tier": 3,
+    "category": "cathode",
+    "companies": [
+      "Tianyuan Shares",
+      "Yanjiang Construction Investment"
+    ],
+    "summary_3_sentences": [
+      "중국의 Tianyuan Shares가 Yanjiang Construction Investment와 합작 투자를 설립했습니다.",
+      "이 합작 투자는 10,000톤 규모의 나트륨 이온 배터리 양극재 프로젝트를 건설할 것입니다.",
+      "이는 나트륨 이온 배터리 생산 능력 확대에 기여할 것으로 예상됩니다."
+    ],
+    "uid": "b69e5d65a0005beebc48f74a86c0753b7fd7e41b"
   },
   {
     "title": "엠플러스, 신규 배터리 장비 100억 수주…ESS 라인 개조용",
