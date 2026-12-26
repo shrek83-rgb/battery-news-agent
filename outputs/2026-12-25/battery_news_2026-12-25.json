@@ -1,0 +1,464 @@
+{
+  "date_range": "2026-12-25",
+  "items": [
+    {
+      "title": "전기차에 울고 ESS에 웃었다…K배터리, 성장 전략 대전환",
+      "description": "전고체 배터리 등 차세대 제품 개발도 병행하며 중장기 기술 경쟁력 확보에 나섰다. ◇하반기 실적 개선…내년은 수익성 확보 시험대 하반기 들어 국내 배터리 업체들의 실적도 개선되는 모습을 보였다....",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438870",
+      "source": "daily.hankooki.com",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 98,
+      "monitoring_importance": 98,
+      "tier": 3,
+      "category": "전고체",
+      "companies": [
+        "K배터리"
+      ],
+      "summary_3_sentences": [
+        "국내 배터리 업체들은 전기차 시장 둔화 속에서 에너지저장장치(ESS) 사업 호조에 힘입어 하반기 실적 개선을 이루었습니다.",
+        "차세대 전고체 배터리 등 미래 기술 개발에도 투자하며 중장기적인 기술 경쟁력 확보에 나서고 있습니다.",
+        "내년에는 수익성 확보가 중요한 과제가 될 것으로 보입니다."
+      ]
+    },
+    {
+      "title": "LG엔솔·파나소닉, 원통형 배터리 특허 분쟁 美 이어 독일까지 확대",
+      "description": "당시 소송 대상은 탭리스 기술을 포함한 원통형 배터리 관련 특허 4건과 분리막 관련 특허 1건 등 총 5건으로, 이브에너지뿐만 아니라 이 회사의 배터리를 사용하는 전동공구 제조업체들도 소송 대상에 포함됐다. 일본...",
+      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603242",
+      "source": "www.autodaily.co.kr",
+      "published_at": "2026-12-25",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 94,
+      "monitoring_importance": 94,
+      "tier": 3,
+      "category": "separator",
+      "companies": [
+        "LG에너지솔루션",
+        "파나소닉",
+        "이브에너지"
+      ],
+      "summary_3_sentences": [
+        "LG에너지솔루션과 파나소닉이 원통형 배터리 관련 특허 분쟁을 미국에 이어 독일로 확대했습니다.",
+        "이번 소송은 탭리스 기술을 포함한 원통형 배터리 특허 4건과 분리막 관련 특허 1건을 대상으로 합니다.",
+        "이브에너지와 해당 배터리를 사용하는 전동공구 제조업체들도 소송 대상에 포함되었습니다."
+      ]
+    },
+    {
+      "title": "Battery makers ramp up US ESS push as AI power demand surges",
+      "published_at": "2026-12-25",
+      "source": "The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUpnNEhsSURpVGloRW9hVkxIa2pLRDJRb1I0UzJXUzcwemROUUFCZVU1MHZKYzVtX1d5RXpxYzZ0WHhHOU1nWnZkVThvcFo1ZUhlVU1acnhUSnE3MEdWdjZibHFkVVJkUG5EU3dBWGlsbkkzWFZ5U0JfVDlob0hKMEwzM1U4cXRmbWc5ZjItNGpEb1o1R0gwUWdLOHUweEJtTjd4aGJlZENDTHNCR2k4RHJReE81MkFocHViYdIBwgFBVV95cUxNMXZiYVA2d3JnWWhjZmU0NEZVMGEzZklpbXo2RkZMdFVrcUVwNXJtVWFKQlpxUUVDUnBWS1lYcktYeVFJQldpM1FRcmZKWUJGbWJqSEN2dl9xZF9zS2lIcjRJQ3JTM3Z2dF9SQmJSLUpFUlNnQzBaZ0E0a1hrZ3dhRGs5M3hITjJGdGVSazZ3VldCRVdESUlyLUFvVERiTVRwSjBSSHQwRHE5MnQyTGl1czdhSGM1N2QwQzA0TVVjVGhUdw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUpnNEhsSURpVGloRW9hVkxIa2pLRDJRb1I0UzJXUzcwemROUUFCZVU1MHZKYzVtX1d5RXpxYzZ0WHhHOU1nWnZkVThvcFo1ZUhlVU1acnhUSnE3MEdWdjZibHFkVVJkUG5EU3dBWGlsbkkzWFZ5U0JfVDlob0hKMEwzM1U4cXRmbWc5ZjItNGpEb1o1R0gwUWdLOHUweEJtTjd4aGJlZENDTHNCR2k4RHJReE81MkFocHViYdIBwgFBVV95cUxNMXZiYVA2d3JnWWhjZmU0NEZVMGEzZklpbXo2RkZMdFVrcUVwNXJtVWFKQlpxUUVDUnBWS1lYcktYeVFJQldpM1FRcmZKWUJGbWJqSEN2dl9xZF9zS2lIcjRJQ3JTM3Z2dF9SQmJSLUpFUlNnQzBaZ0E0a1hrZ3dhRGs5M3hITjJGdGVSazZ3VldCRVdESUlyLUFvVERiTVRwSjBSSHQwRHE5MnQyTGl1czdhSGM1N2QwQzA0TVVjVGhUdw?oc=5\" target=\"_blank\">Battery makers ramp up US ESS push as AI power demand surges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 95,
+      "monitoring_importance": 90,
+      "monitor_score": 94,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "K배터리",
+        "US",
+        "AI"
+      ],
+      "summary_3_sentences": [
+        "미국에서 인공지능(AI) 전력 수요 급증으로 에너지저장장치(ESS) 시장이 확대되고 있습니다.",
+        "이에 따라 배터리 제조업체들은 미국 내 ESS 사업 확대를 서두르고 있습니다.",
+        "이는 K배터리 업체들에게 새로운 기회가 될 수 있습니다."
+      ]
+    },
+    {
+      "title": "［배터리 인사이드］ 中 광저우차, 전고체 배터리 양산 난항…K배터리 ...",
+      "description": "중국 광저우자동차그룹(GAC)이 60Ah(암페어시) 이상 대용량 전고체 배터리 셀 연속 제조에 성공했으나, 충·방전 수명과 셀 일관성은 자동차용 양산 기준에 못 미친다고 밝혔다. 연초 소규모 차량 장착 시험 계획을...",
+      "link": "https://www.g-enews.com/view.php?ud=2026122612302254862bd56fbc3c_1",
+      "source": "www.g-enews.com",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 94,
+      "monitoring_importance": 94,
+      "tier": 3,
+      "category": "전고체",
+      "companies": [
+        "광저우자동차그룹(GAC",
+        "K배터리",
+        "광저우자동차그룹"
+      ],
+      "summary_3_sentences": [
+        "중국 광저우자동차그룹(GAC)이 60Ah 이상 대용량 전고체 배터리 셀 연속 제조에 성공했습니다.",
+        "하지만 충·방전 수명과 셀 일관성이 자동차 양산 기준에 미치지 못해 양산에 어려움을 겪고 있습니다.",
+        "이는 K배터리 업체들에게 기술 격차를 벌릴 기회를 제공할 수 있습니다."
+      ]
+    },
+    {
+      "title": "HiTHIUM and GULF Sign 495 MWh Battery Storage Agreement Across Six Sites in Thailand",
+      "published_at": "2026-12-25",
+      "source": "SolarQuarter",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalRPa1BCZ2JKd3BUUzJ0ZWxzLTVrMW83RTJncjQyZkx2eDBjRVFGNlM0cnlobEpQT0l0TFBiVlVLNkYtTnU2QzZ6TW13RWh6TWpPaVhaWndLVmgyY2MwUkRlaFBGcGtjRE9LcXpMMkstRGJpdEotT2xldTVnOTNXOVdSX2hqbm1KZnE0cGRPTjNXUXVwZGdzaDFlVU5KcFpvT1hMUmZpY2lzclpFY18zRHgzSWxVTlR6NzE3OHRn?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOalRPa1BCZ2JKd3BUUzJ0ZWxzLTVrMW83RTJncjQyZkx2eDBjRVFGNlM0cnlobEpQT0l0TFBiVlVLNkYtTnU2QzZ6TW13RWh6TWpPaVhaWndLVmgyY2MwUkRlaFBGcGtjRE9LcXpMMkstRGJpdEotT2xldTVnOTNXOVdSX2hqbm1KZnE0cGRPTjNXUXVwZGdzaDFlVU5KcFpvT1hMUmZpY2lzclpFY18zRHgzSWxVTlR6NzE3OHRn?oc=5\" target=\"_blank\">HiTHIUM and GULF Sign 495 MWh Battery Storage Agreement Across Six Sites in Thailand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SolarQuarter</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 95,
+      "monitoring_importance": 85,
+      "monitor_score": 92,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "GULF",
+        "HiTHIUM"
+      ],
+      "summary_3_sentences": [
+        "태국의 GULF와 중국의 HiTHIUM이 6개 지역에 걸쳐 495MWh 규모의 배터리 에너지 저장 시스템(ESS) 공급 계약을 체결했습니다.",
+        "이번 계약은 태국의 전력망 안정화 및 신재생 에너지 통합에 기여할 것으로 예상됩니다.",
+        "이는 동남아시아 ESS 시장의 성장을 보여주는 사례입니다."
+      ]
+    },
+    {
+      "title": "전고체배터리주 동반 내림…대주전자재료·한농화성 1~2%대, 삼성SDI 1%대",
+      "description": "전고체배터리주가 성탄절 휴장 직전 거래일인 24일 정규장에서 대체로 내렸다. 이수스페셜티케미컬이 4%대 낙폭을 기록했고, LG에너지솔루션과 레이크머티리얼즈도 3%대 약세를 나타냈다. 이날...",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639291",
+      "source": "www.cbci.co.kr",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 92,
+      "monitoring_importance": 92,
+      "tier": 3,
+      "category": "전고체",
+      "companies": [
+        "LG에너지솔루션",
+        "대주전자재료",
+        "한농화성"
+      ],
+      "summary_3_sentences": [
+        "전고체 배터리 관련 주식들이 성탄절 휴장 직전 하락세를 보였습니다.",
+        "이수스페셜티케미컬이 4%대, LG에너지솔루션과 레이크머티리얼즈가 3%대 하락했습니다.",
+        "대주전자재료와 한농화성 등도 1~2%대 하락하며 전반적인 약세를 나타냈습니다."
+      ]
+    },
+    {
+      "title": "국산 LFP 양극재 첫 양산 출하…중국산과 가격 경쟁 가능할까",
+      "description": "미국은 대규모감세법(OBBBA)을 통해 금지외국기관(PFE)과 관련된 소재 및 부품의 사용 비중에 따라 ESS 투자와 배터리 생산에 대한 세액공제 혜택을 제한하고 있다. 이에 따라 북미 시장에 진출한 국내 배터리 업체들도...",
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322713",
+      "source": "www.wolyo.co.kr",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 92,
+      "monitoring_importance": 92,
+      "tier": 3,
+      "category": "cathode",
+      "companies": [
+        "K배터리",
+        "LFP",
+        "OBBBA"
+      ],
+      "summary_3_sentences": [
+        "국내에서 처음으로 LFP 양극재의 양산 출하가 시작되었습니다.",
+        "미국 IRA 법안은 특정 외국 기관의 소재·부품 사용 시 ESS 투자 및 배터리 생산에 대한 세액공제 혜택을 제한하고 있습니다.",
+        "이는 북미 시장에 진출한 국내 배터리 업체들에게 영향을 미칠 수 있습니다."
+      ]
+    },
+    {
+      "title": "Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year",
+      "published_at": "2026-12-25",
+      "source": "Motor1.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkExRXB4dnZ4aXpaSU5tZFBOeGxEZUY4NF9OTWNHWmlIQmZ2ZGw5UEpCMXNldXZURTNjVjE3Nml6d3hDekp1SThuSkJuNmpOd3dEakJxRmhTS0tIMHBLRVdTeTNCZ0x6MlZEVmEwR1hjQzRUUjViN3J3?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkExRXB4dnZ4aXpaSU5tZFBOeGxEZUY4NF9OTWNHWmlIQmZ2ZGw5UEpCMXNldXZURTNjVjE3Nml6d3hDekp1SThuSkJuNmpOd3dEakJxRmhTS0tIMHBLRVdTeTNCZ0x6MlZEVmEwR1hjQzRUUjViN3J3?oc=5\" target=\"_blank\">Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Motor1.com</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 90,
+      "monitoring_importance": 85,
+      "monitor_score": 88,
+      "tier": 3,
+      "category": "전고체",
+      "companies": [
+        "Toyota"
+      ],
+      "summary_3_sentences": [
+        "토요타는 내년 중 전고체 배터리를 탑재한 전기차 출시를 목표로 하고 있습니다.",
+        "이는 토요타의 전동화 전략에서 중요한 이정표가 될 것입니다.",
+        "전고체 배터리 기술의 상용화는 전기차 시장에 큰 변화를 가져올 수 있습니다."
+      ]
+    },
+    {
+      "title": "How Toyota's sulfide solid-state battery works, and how China's 2027 plans compare",
+      "published_at": "2026-12-25",
+      "source": "GlobalChinaEV",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGt0bElJRGxhRWpBTFlLVmpZVTV4U2otMjQ5cThXMkk0SUxvdFBLWjBCeThwX0tPMEIwM0tyb2RZNWNlcmQ2UFFFVThLVXV2Q214a1RtSXVYZmdwVnNDbjVIYjNNbEw4cl9fdm1zVW5Gejc3T3lUZlBQemNFRFZwY3ZsRndzcEZPdzA5d1l3X2FJV21sQkVzeXhVd1VzMF92VFFxbjdLdWJ4STNHTUxhVUpDOUU?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGt0bElJRGxhRWpBTFlLVmpZVTV4U2otMjQ5cThXMkk0SUxvdFBLWjBCeThwX0tPMEIwM0tyb2RZNWNlcmQ2UFFFVThLVXV2Q214a1RtSXVYZmdwVnNDbjVIYjNNbEw4cl9fdm1zVW5Gejc3T3lUZlBQemNFRFZwY3ZsRndzcEZPdzA5d1l3X2FJV21sQkVzeXhVd1VzMF92VFFxbjdLdWJ4STNHTUxhVUpDOUU?oc=5\" target=\"_blank\">How Toyota's sulfide solid-state battery works, and how China's 2027 plans compare</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GlobalChinaEV</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 90,
+      "monitoring_importance": 85,
+      "monitor_score": 88,
+      "tier": 3,
+      "category": "전고체",
+      "companies": [
+        "Toyota"
+      ],
+      "summary_3_sentences": [
+        "토요타는 황화물계 전고체 배터리 기술 개발에 집중하고 있습니다.",
+        "중국의 2027년 전고체 배터리 양산 계획과 비교했을 때, 토요타의 기술 방식과 일정은 주목할 만합니다.",
+        "각국의 전고체 배터리 기술 개발 경쟁이 치열해지고 있습니다."
+      ]
+    },
+    {
+      "title": "Wuke Jinsi raises $44.9M to scale silicon battery anode output",
+      "published_at": "2026-12-25",
+      "source": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkJxS0JxSGVUZldWa2VDd3B6WDBjUDI0ekVIX0RlZTV6Y1ZlXzUxMElFczR6Ukw3VlFFam9mLVUyOHY5dGtDNE5RWktiaWRJMEJPNkxuTllZcnJ5azFaOEdvVnhqWVI1bEt3am93X3REdjhrT2Z1RVpfM0tucjRUVWJELVY5amdUdlRjaGh1bXdkSThoQXg5WWNOWQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkJxS0JxSGVUZldWa2VDd3B6WDBjUDI0ekVIX0RlZTV6Y1ZlXzUxMElFczR6Ukw3VlFFam9mLVUyOHY5dGtDNE5RWktiaWRJMEJPNkxuTllZcnJ5azFaOEdvVnhqWVI1bEt3am93X3REdjhrT2Z1RVpfM0tucjRUVWJELVY5amdUdlRjaGh1bXdkSThoQXg5WWNOWQ?oc=5\" target=\"_blank\">Wuke Jinsi raises $44.9M to scale silicon battery anode output</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 95,
+      "monitoring_importance": 70,
+      "monitor_score": 88,
+      "tier": 3,
+      "category": "anode",
+      "companies": [
+        "Wuke Jinsi"
+      ],
+      "summary_3_sentences": [
+        "중국의 Wuke Jinsi가 실리콘 배터리 음극재 생산 확대를 위해 4,490만 달러의 투자를 유치했습니다.",
+        "이번 투자는 차세대 배터리 소재 기술 개발 및 생산 능력 강화에 기여할 것입니다.",
+        "이는 배터리 기술 혁신 경쟁이 심화되고 있음을 보여줍니다."
+      ]
+    },
+    {
+      "title": "\"악재 이미 대부분 반영, 바닥 확인했다\"…방산·드론·전고체로 날개 ...",
+      "description": "전기차 시장 둔화로 부침을 겪던 이차전지 조립공정 장비기업 엠플러스가 방산·드론·로봇·전고체 배터리로 수주 영역을 넓히며 반등의 발판을 마련하고 있다는 분석이 나왔다. 신한투자증권은 보고서를 통해...",
+      "link": "https://view.asiae.co.kr/article/2026122413490470211",
+      "source": "view.asiae.co.kr",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 88,
+      "monitoring_importance": 88,
+      "tier": 3,
+      "category": "전고체",
+      "companies": [
+        "엠플러스",
+        "이차전지"
+      ],
+      "summary_3_sentences": [
+        "이차전지 조립공정 장비 기업인 엠플러스가 전기차 시장 둔화 속에서 방산, 드론, 로봇, 전고체 배터리 분야로 사업 영역을 확장하고 있습니다.",
+        "신한투자증권은 이러한 사업 다각화를 통해 엠플러스가 반등의 발판을 마련할 것으로 분석했습니다.",
+        "이는 어려운 시장 환경 속에서 기업들이 새로운 성장 동력을 찾고 있음을 시사합니다."
+      ]
+    },
+    {
+      "title": "GAC solid state battery misses 2026 EV goal: here's why",
+      "published_at": "2026-12-25",
+      "source": "CarNewsChina.com",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2FpRHllNVhjbFBUZnN2ejdqdXk5UkpPa0xkSE1wSnZFMUxvSmFzcy13VlRGSDNPeU40LUh4OFN6RDNERmhPWXRxc1NuYlpLQ3VDb2ZkdHQ0NWZaczhzeVZySDJYY0JVMmFUZm1mVDBUNk11SjNmcDVCMmVJYkJWUk9fMGQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2FpRHllNVhjbFBUZnN2ejdqdXk5UkpPa0xkSE1wSnZFMUxvSmFzcy13VlRGSDNPeU40LUh4OFN6RDNERmhPWXRxc1NuYlpLQ3VDb2ZkdHQ0NWZaczhzeVZySDJYY0JVMmFUZm1mVDBUNk11SjNmcDVCMmVJYkJWUk9fMGQ?oc=5\" target=\"_blank\">GAC solid state battery misses 2026 EV goal: here's why</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CarNewsChina.com</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 90,
+      "monitoring_importance": 80,
+      "monitor_score": 87,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "GAC"
+      ],
+      "summary_3_sentences": [
+        "중국 광저우자동차그룹(GAC)이 전고체 배터리 탑재 전기차의 2026년 출시 목표 달성에 어려움을 겪고 있습니다.",
+        "기술적 난제와 양산 준비 부족이 주요 원인으로 지목됩니다.",
+        "이는 전고체 배터리 상용화의 현실적인 어려움을 보여줍니다."
+      ]
+    },
+    {
+      "title": "Battery passports: How to safeguard the future of battery recycling?",
+      "published_at": "2026-12-25",
+      "source": "Digital Journal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUxoYXVFVWl4amlBMUtjZjdsa0JQZzJrTENac2VacndURWlmWGhwVXpmdnAwWkUtTHJtZmY1Q05neVNsMFZ5NXgyVnFHMEQyNlE3S1JXMVFSZ1lNcTEwd3lPck53UWkzWXFBNWVjbzRCZzVhemxiZmVCV1Vpc1c2d3poci1qY2VsNWtQaV8yMjRaYjFZQUIxRTM4UWo2YmdudnV4Y3VDMGVzUQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUxoYXVFVWl4amlBMUtjZjdsa0JQZzJrTENac2VacndURWlmWGhwVXpmdnAwWkUtTHJtZmY1Q05neVNsMFZ5NXgyVnFHMEQyNlE3S1JXMVFSZ1lNcTEwd3lPck53UWkzWXFBNWVjbzRCZzVhemxiZmVCV1Vpc1c2d3poci1qY2VsNWtQaV8yMjRaYjFZQUIxRTM4UWo2YmdudnV4Y3VDMGVzUQ?oc=5\" target=\"_blank\">Battery passports: How to safeguard the future of battery recycling?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digital Journal</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 90,
+      "monitoring_importance": 80,
+      "monitor_score": 87,
+      "tier": 3,
+      "category": "재활용",
+      "companies": [],
+      "summary_3_sentences": [
+        "배터리 여권(Battery Passports) 도입은 배터리 재활용의 미래를 어떻게 보호할 수 있을지에 대한 논의를 촉발하고 있습니다.",
+        "이는 배터리 생산부터 폐기까지 전 과정의 투명성과 지속가능성을 높이는 방안이 될 수 있습니다.",
+        "배터리 재활용 기술 및 규제 논의가 중요해지고 있습니다."
+      ]
+    },
+    {
+      "title": "Andhra, EESL Explore 4 MW Battery Storage for Power Grid",
+      "published_at": "2026-12-25",
+      "source": "Rediff Money",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm5qNGFDbTBFYUdWZzY4el9FX2MtdnlaRnFBb0dKSlhwZUxXMmVSV0taUFp6ZDFfbW1oSmdQYnNyYUJOSkRmYnRxMWZERDF4Yk83NzNpQ1MxalhYOUlEcDcyTllVMGRaVkpWZVFOdWpzS0hJMUNvRWFWSl93V2lmemk5NUM3QnNaVTQ2b2hoazRmdmpPR3NibW56aHJoX3lRWFBxejNUMF9tZzTSAbABQVVfeXFMTzJwZG1JSWpwWU82MFRXcTIxSlRwWEs0RFRmNFRvLW12SF83Zk1LSEdTejFaUUJibGZ3Q3MtU3UwMm13eXNlcGNVeDhQa0hwS3JzRjI0d2JfcXRNcUI3d1l2amZuaTRiNzIxY0dUUXBNd1ZsSkF6V3J6MVpOLXRnd0tIbjd3OFB2Z19ERGdDMnQzeWU4LVB1bzkwc2g2Qkxyc2lzaktXZ0JOMkpsTVVJR1E?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm5qNGFDbTBFYUdWZzY4el9FX2MtdnlaRnFBb0dKSlhwZUxXMmVSV0taUFp6ZDFfbW1oSmdQYnNyYUJOSkRmYnRxMWZERDF4Yk83NzNpQ1MxalhYOUlEcDcyTllVMGRaVkpWZVFOdWpzS0hJMUNvRWFWSl93V2lmemk5NUM3QnNaVTQ2b2hoazRmdmpPR3NibW56aHJoX3lRWFBxejNUMF9tZzTSAbABQVVfeXFMTzJwZG1JSWpwWU82MFRXcTIxSlRwWEs0RFRmNFRvLW12SF83Zk1LSEdTejFaUUJibGZ3Q3MtU3UwMm13eXNlcGNVeDhQa0hwS3JzRjI0d2JfcXRNcUI3d1l2amZuaTRiNzIxY0dUUXBNd1ZsSkF6V3J6MVpOLXRnd0tIbjd3OFB2Z19ERGdDMnQzeWU4LVB1bzkwc2g2Qkxyc2lzaktXZ0JOMkpsTVVJR1E?oc=5\" target=\"_blank\">Andhra, EESL Explore 4 MW Battery Storage for Power Grid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rediff Money</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 90,
+      "monitoring_importance": 80,
+      "monitor_score": 87,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "EESL",
+        "MW"
+      ],
+      "summary_3_sentences": [
+        "인도의 안드라 주와 EESL이 전력망 안정을 위한 4MW 규모의 배터리 에너지 저장 시스템(ESS) 구축을 검토하고 있습니다.",
+        "이 프로젝트는 전력 공급의 신뢰성을 높이고 신재생 에너지 통합을 지원하는 데 목적이 있습니다.",
+        "인도 전력망 현대화 노력의 일환으로 ESS 도입이 확대될 가능성을 보여줍니다."
+      ]
+    },
+    {
+      "title": "\"리튬값 바닥 통과 임박\"…내년 2분기부터 리튬주 반등 시동 기대",
+      "description": "리튬은 전기차 등에 쓰이는 2차전지의 핵심 소재로, 배터리 생산량과 직결된다. 권 연구원은 \"중국 배터리 업체들의 재고 조정이 마무리되는 내년 1분기 말부터 리튬 가격이 지지될 것\"이라며 \"2분기에는 배터리 생산이...",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70281",
+      "source": "www.newsroad.co.kr",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 87,
+      "monitoring_importance": 87,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "2차전지"
+      ],
+      "summary_3_sentences": [
+        "리튬 가격이 바닥을 통과하고 있으며, 내년 2분기부터 리튬 관련 주식의 반등이 기대됩니다.",
+        "중국 배터리 업체들의 재고 조정이 마무리되는 내년 1분기 말부터 리튬 가격이 지지될 것으로 전망됩니다.",
+        "이는 전기차 및 배터리 시장의 회복 가능성을 시사합니다."
+      ]
+    },
+    {
+      "title": "Weekly Brief 12.25 | SK Innovation Approves SKIET Battery Separator Merger",
+      "published_at": "2026-12-25",
+      "source": "Korea IT Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wR3FzVmR3VDZYMWtWbS14ekNGV2ZrUnpRY09HUnVhc0RFc0dwdUNqR1ZDSTdMdUdKTHJUMmZ4UllGUG9aekFMZWk4ZmVOYlJqQVoxcVV5WXY4TmRReUVLV2lBRGpHTVhYck1TeWdLVEM?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9wR3FzVmR3VDZYMWtWbS14ekNGV2ZrUnpRY09HUnVhc0RFc0dwdUNqR1ZDSTdMdUdKTHJUMmZ4UllGUG9aekFMZWk4ZmVOYlJqQVoxcVV5WXY4TmRReUVLV2lBRGpHTVhYck1TeWdLVEM?oc=5\" target=\"_blank\">Weekly Brief 12.25 | SK Innovation Approves SKIET Battery Separator Merger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Korea IT Times</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 90,
+      "monitoring_importance": 75,
+      "monitor_score": 86,
+      "tier": 3,
+      "category": "separator",
+      "companies": [
+        "SK이노베이션",
+        "SKIET",
+        "SK"
+      ],
+      "summary_3_sentences": [
+        "SK이노베이션이 자회사인 SKIET와의 배터리 분리막 사업 합병을 승인했습니다.",
+        "이번 합병은 배터리 소재 사업의 경쟁력을 강화하고 시너지를 창출하기 위한 전략입니다.",
+        "이는 SK그룹의 배터리 사업 재편 움직임의 일환으로 해석됩니다."
+      ]
+    },
+    {
+      "title": "한겨울 ESS 배터리 온도 편차, 성능·열화에 영향",
+      "description": "2022년 ‘Journal of Energy Storage’에 실린 연구는 독일에서 운전된 7.2MW·7.12MWh 규모 ESS의 배터리 온도와 열화를 분석했다. 연구 대상에서는 바닥 쪽 배터리 팩의 연평균 온도가 23°C, 상단 쪽은 32°C로 관찰됐다. 이는...",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=430358",
+      "source": "www.vegannews.co.kr",
+      "published_at": "2026-12-26",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 82,
+      "monitoring_importance": 82,
+      "tier": 3,
+      "category": "기타",
+      "companies": [],
+      "summary_3_sentences": [
+        "겨울철 에너지저장장치(ESS) 배터리의 온도 편차가 성능 저하 및 열화에 영향을 미치는 것으로 나타났습니다.",
+        "독일의 ESS 연구에 따르면, 바닥 쪽 배터리 팩의 평균 온도가 상단 쪽보다 낮아 온도 관리가 중요함을 시사합니다.",
+        "이는 ESS의 효율적이고 안정적인 운영을 위한 온도 관리 기술의 중요성을 강조합니다."
+      ]
+    },
+    {
+      "title": "How Much Incremental Market Share Will Sodium-Ion Batteries Take From Lead-Acid in 2027?",
+      "published_at": "2026-12-25",
+      "source": "Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejdHaVpHSWozZUd1VW50YWZ1NDltVFhzaHo3bjVyY2t3ZjNNMDgxRHo1bWgzejc5cFVWdE1Val9DQzhXQ2NDd0dtNFdtd29RX0xvTExTSk1aeDk2eEVDemd5REE1MWY3dnFkWVlEamFBY2JzV0UzZnc5WE5pV0QtNHpkRE9yRV92MTk0bzJLdWlKN0NScHBBV3oxLXVNMGZZWkttYmZsd2JUalkweFRBSGRsWkhSNDVNMGpxRFBYV3ZwRmtra1lfdnVJMU41andzajBjZ0hVVjJOSFd5VnNkSWJBWlN0Q3MzNDRma3Z4am5mSHlk?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejdHaVpHSWozZUd1VW50YWZ1NDltVFhzaHo3bjVyY2t3ZjNNMDgxRHo1bWgzejc5cFVWdE1Val9DQzhXQ2NDd0dtNFdtd29RX0xvTExTSk1aeDk2eEVDemd5REE1MWY3dnFkWVlEamFBY2JzV0UzZnc5WE5pV0QtNHpkRE9yRV92MTk0bzJLdWlKN0NScHBBV3oxLXVNMGZZWkttYmZsd2JUalkweFRBSGRsWkhSNDVNMGpxRFBYV3ZwRmtra1lfdnVJMU41andzajBjZ0hVVjJOSFd5VnNkSWJBWlN0Q3MzNDRma3Z4am5mSHlk?oc=5\" target=\"_blank\">How Much Incremental Market Share Will Sodium-Ion Batteries Take From Lead-Acid in 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shanghai Metals Market</font>",
+      "provider": "google",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "battery_relevance": 85,
+      "monitoring_importance": 70,
+      "monitor_score": 80,
+      "tier": 3,
+      "category": "나트륨",
+      "companies": [],
+      "summary_3_sentences": [
+        "2027년까지 나트륨 이온 배터리가 납축전지 시장에서 일정 부분의 점유율을 차지할 것으로 예상됩니다.",
+        "나트륨 이온 배터리는 저렴한 비용과 친환경성으로 주목받고 있으며, 특히 에너지 저장 시스템(ESS) 분야에서 잠재력이 큽니다.",
+        "이는 차세대 배터리 기술의 발전과 시장 경쟁 구도 변화를 예고합니다."
+      ]
+    },
+    {
+      "title": "유럽 전기차 판매 사상 첫 300만대 돌파…美도 반등 전망",
+      "description": "한병화 유진투자증권 연구원은 “올해 배터리 업체 성과가 에너지저장장치(ESS)에 국한되었다면, 미국 전기차 시장 약진이 본격화하는 2027년은 중요 분기점이 될 것”이라고 말했다.",
+      "link": "https://economist.co.kr/article/view/ecn202612250008",
+      "source": "economist.co.kr",
+      "published_at": "2026-12-25",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 77,
+      "monitoring_importance": 77,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "K배터리"
+      ],
+      "summary_3_sentences": [
+        "유럽의 전기차 판매량이 사상 처음으로 300만 대를 돌파했으며, 미국 시장도 반등할 것으로 전망됩니다.",
+        "유진투자증권은 2027년 미국 전기차 시장의 약진이 K배터리 업체들에게 중요한 분기점이 될 것으로 분석했습니다.",
+        "이는 글로벌 전기차 시장의 성장세와 K배터리 산업의 기회를 보여줍니다."
+      ]
+    },
+    {
+      "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
+      "description": "한병화 유진투자증권 연구원은 “올해 배터리 업체 성과가 에너지저장장치(ESS)에 국한되었다면, 미국 전기차 시장 약진이 본격화하는 2027년은 중요 분기점이 될 것”이라고 말했다.",
+      "link": "https://www.joongang.co.kr/article/25490825",
+      "source": "www.joongang.co.kr",
+      "published_at": "2026-12-25",
+      "provider": "naver",
+      "related_links": [],
+      "popularity_signal": "unknown",
+      "monitor_score": 77,
+      "monitoring_importance": 77,
+      "tier": 3,
+      "category": "기타",
+      "companies": [
+        "K배터리"
+      ],
+      "summary_3_sentences": [
+        "미국 전기차 시장이 2년 만에 반등할 것이라는 전망이 나오면서 K배터리와 자동차 업계의 기대감이 커지고 있습니다.",
+        "유진투자증권은 2027년 미국 전기차 시장의 본격적인 성장이 K배터리 업체들에게 중요한 기회가 될 것이라고 내다봤습니다.",
+        "이는 미국 시장 회복이 국내 배터리 및 자동차 산업에 긍정적인 영향을 미칠 수 있음을 시사합니다."
+      ]
+    }
+  ]
+}
