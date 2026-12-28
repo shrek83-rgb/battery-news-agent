@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>배터리 카드뉴스 - 2026-12-27</title>
+  <style>
+    :root {
+      --blue:#0B4EDB;
+      --blue2:#0A43C2;
+      --yellow:#FFD24A;
+      --ink:#0A1B3D;
+      --muted:#5B6B88;
+      --line:rgba(10,27,61,.10);
+      --card:#FFFFFF;
+      --panel:#F5F7FF;
+
+      /* category colors */
+      --cathode:#FF5A5F;
+      --anode:#00A870;
+      --electrolyte:#7C3AED;
+      --separator:#2563EB;
+      --solid:#F59E0B;
+      --sodium:#06B6D4;
+      --recycling:#10B981;
+      --equipment:#6B7280;
+      --policy:#EF4444;
+      --etc:#64748B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg,var(--blue),var(--blue2));
+      color: var(--ink);
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 16px 60px;
+    }
+    .frame {
+      background: var(--card);
+      border-radius: 22px;
+      border: 6px solid rgba(255,255,255,.25);
+      box-shadow: 0 14px 40px rgba(0,0,0,.18);
+      overflow:hidden;
+    }
+    .head {
+      padding: 26px 26px 18px;
+      background: #fff;
+    }
+    .pill {
+      display:inline-flex; align-items:center; gap:10px;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight:800;
+      border-radius: 14px;
+      padding: 10px 14px;
+      border: 3px solid rgba(11,78,219,.18);
+    }
+    .pill .dot {
+      width:28px;height:28px;border-radius:10px;
+      background: var(--blue);
+      color:#fff; display:flex; align-items:center; justify-content:center;
+      font-weight:900;
+    }
+    h1 {
+      margin:16px 0 0;
+      font-size: 34px;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin-top:10px; color: var(--muted); font-size: 14px; line-height:1.5;
+    }
+    .sub a { color: var(--blue); text-decoration: none; border-bottom:1px solid rgba(11,78,219,.25); }
+
+    .grid {
+      padding: 18px 26px 26px;
+      background: var(--panel);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 900px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .card {
+      --cat: var(--etc);
+      display:block;
+      text-decoration:none;
+      color:inherit;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+      box-shadow: 0 10px 20px rgba(10,27,61,.06);
+      transition: transform .08s ease, box-shadow .12s ease, border-color .12s ease;
+      border-left: 10px solid var(--cat);
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px rgba(10,27,61,.12);
+      border-color: rgba(11,78,219,.25);
+    }
+
+    /* category color binding */
+    .cat-cathode { --cat: var(--cathode); }
+    .cat-anode { --cat: var(--anode); }
+    .cat-electrolyte { --cat: var(--electrolyte); }
+    .cat-separator { --cat: var(--separator); }
+    .cat-solid_state { --cat: var(--solid); }
+    .cat-sodium { --cat: var(--sodium); }
+    .cat-recycling { --cat: var(--recycling); }
+    .cat-equipment { --cat: var(--equipment); }
+    .cat-policy { --cat: var(--policy); }
+    .cat-etc { --cat: var(--etc); }
+
+    .cardTop {
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+      margin-bottom: 10px;
+    }
+    .num {
+      width:44px;height:44px;border-radius:14px;
+      background: var(--blue);
+      color:#fff;
+      display:flex; align-items:center; justify-content:center;
+      font-weight: 900;
+      letter-spacing:.02em;
+      flex: 0 0 auto;
+    }
+    .badgeRow {
+      flex:1;
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      padding-top: 2px;
+    }
+    .badge {
+      display:inline-flex;
+      padding: 6px 10px;
+      background: color-mix(in srgb, var(--cat) 14%, white);
+      color: var(--cat);
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 12px;
+      border: 1px solid color-mix(in srgb, var(--cat) 22%, white);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+      font-weight: 800;
+    }
+    .title {
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+
+    .rows { margin-top: 8px; display: grid; gap: 8px; }
+    .row { display:flex; gap:10px; align-items:flex-start; }
+    .k { width:64px; flex:0 0 auto; font-size:12px; color: var(--muted); font-weight:900; }
+    .v { flex:1; font-size:13px; color:#223253; line-height:1.35; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; }
+    .chip {
+      display:inline-flex; align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(11,78,219,.14);
+      background: rgba(11,78,219,.06);
+      color:#0B4EDB;
+      font-weight:900;
+      font-size:12px;
+    }
+    .chip.muted {
+      background: #f2f4f8;
+      color:#6b7280;
+      border-color:#e5e7eb;
+    }
+
+    .summaryBox {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .summaryTitle {
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .summary {
+      margin: 0;
+      padding-left: 18px;
+      color: #223253;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .footer {
+      margin-top: 12px;
+      display:flex; justify-content:flex-end;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .bottom {
+      padding: 14px 26px 20px;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .bottom a { color: var(--blue); text-decoration:none; border-bottom:1px solid rgba(11,78,219,.25); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="frame">
+      <div class="head">
+        <div class="pill"><span class="dot">N</span> 오늘의 배터리 카드뉴스</div>
+        <h1>2026-12-27 전날 뉴스 TOP</h1>
+        <div class="sub">
+          카드 클릭 시 원문이 새 탭에서 열립니다. · <a href="../">전체 아카이브</a>
+        </div>
+      </div>
+
+      <div class="grid">
+        
+        <a class="card cat-solid_state" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTm5BbTNJN2ViZjFXUThBQ3pYdnJMcVJ4VERKcTh1TjlGNDVzeVJoWmtXU0k3VVN1UzlGMWlvUnN1SzRtUlJJQVdudmFlVUlfMUlOS2xPMFg2dHR3Z1JCc3ZOUjJvUFBkRlV2Z2pzajZBVExDNnp3NHNZRWxDdw?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">01</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Toyota, the Hybrid King, Plans Its Big Leap With Solid-State Batteries</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.trendingtopics.eu</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Toyota</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Toyota is planning a significant advancement with solid-state batteries.</li><li>This move signals a major shift for the company, traditionally known as a leader in hybrid technology.</li><li>The development is expected to impact the future of electric vehicle battery technology.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://www.m-i.kr/news/articleView.html?idxno=2035849" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">02</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">K-배터리, 내년 각축전 예고…NCM·LFP부터 전고체·소듐까지</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.m-i.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">삼성SDI</span><span class="chip">SK온</span><span class="chip">K-배터리</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Korean battery companies are gearing up for intense competition in the upcoming year, exploring various battery chemistries.</li><li>Samsung SDI plans to expand its LFP production in the US and commercialize solid-state batteries in the latter half of the year.</li><li>SK On will begin mass-producing LFP batteries for ESS at its Seosan plant in the first half of the year, diversifying from its traditional NCM focus.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://www.job-post.co.kr/news/articleView.html?idxno=248108" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">03</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">에코프로비엠 9만6400원…삼성SDI와 전고체 소재 개발 협력</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.job-post.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">에코프로비엠</span><span class="chip">삼성SDI</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>EcoPro BM and Samsung SDI have signed an MOU to jointly develop materials for solid-state batteries.</li><li>This collaboration aims to advance the technology for next-generation batteries.</li><li>EcoPro BM&#x27;s stock price saw a slight increase on the day of the announcement.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNZE90TExjUkpCVHJFN25TUEZ0X25BT0hJVEtlTzBBZ3J5UEVZRmJzd1VJbU1lYl9DdFREQnJTNEM3eUxSUGY0dW5xSjJZVERzYWRFMS1SeXE3ZXZJU05Ud3ljWl9nODRsa1lCeEZEQ3h6M0VBTVRRTGFJUHloX0lNOS1SY3RBRkZFSFNpanI1YUQ?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">04</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">The ever-longer race to build the &#x27;holy grail&#x27; of batteries is heating up, and little-known QuantumScape is betting on itself</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Fortune</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">QuantumScape</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>The race to develop the &#x27;holy grail&#x27; of batteries, likely referring to advanced technologies like solid-state, is intensifying.</li><li>QuantumScape, a relatively lesser-known company, is making a significant bet on its own technology.</li><li>This competitive landscape highlights the ongoing innovation and investment in battery technology.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-sodium" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=518253" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">05</div>
+            <div class="badgeRow">
+              <span class="badge">나트륨</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">나트륨이온 배터리株 꿈틀…차세대 전지 시장 선점 경쟁 시작되나</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.pinpointnews.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">나트륨이온</span><span class="chip">2차전지</span><span class="chip">리튬이온</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Sodium-ion battery stocks are showing upward momentum, signaling the start of a race to dominate the next-generation battery market.</li><li>These batteries are being considered as a viable alternative to lithium-ion batteries.</li><li>There is growing anticipation for their potential use in energy storage systems (ESS) and entry-level electric vehicles.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://www.metroseoul.co.kr/article/20261227500393" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">06</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">삼성SDI, 전기차 넘어 전력망·로봇까지…내년 배터리 수요처 넓힌다</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.metroseoul.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">삼성SDI</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Samsung SDI is expanding its battery applications beyond electric vehicles to include power grids and robots.</li><li>The company plans to activate additional ESS lines at its US plant next year and begin mass production of solid-state batteries for robots in the second half.</li><li>This strategic move broadens the demand base for Samsung SDI&#x27;s battery products.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=725581" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">07</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">토요타, 1000km 달리는 전고체 배터리 2027~2028년 양산 &#x27;순항&#x27;</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.digitaltoday.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Toyota</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Toyota is on track to begin mass production of solid-state batteries capable of over 1000km range by 2027-2028.</li><li>The company&#x27;s electric vehicle concept model, Land Cruiser Se, showcases this potential.</li><li>This development is a significant step towards achieving longer driving ranges in EVs.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://www.consumernews.co.kr/news/articleView.html?idxno=771335" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">08</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">삼성SDI, &#x27;전기차 대신 ESS&#x27; 승부수 통했다…1.7조 적자 딛고 올해 6300억...</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.consumernews.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">삼성SDI</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Samsung SDI has successfully turned around its performance by focusing on ESS batteries amidst slowing EV demand.</li><li>The company achieved its operating profit turnaround target earlier than expected in the second quarter.</li><li>Samsung SDI&#x27;s projected revenue for the year is 16.7899 trillion won.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://www.shinailbo.co.kr/news/articleView.html?idxno=5099247" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">09</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">[2026결산-⑧배터리] LG·삼성·SK, 전기차서 &#x27;ESS&#x27;로…성장축 이동</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.shinailbo.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">LG</span><span class="chip">삼성</span><span class="chip">SK</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>LG, Samsung, and SK are shifting their growth focus from electric vehicles (EVs) to energy storage systems (ESS).</li><li>The demand for EV batteries has weakened in the US, while the ESS market is rapidly expanding.</li><li>A significant portion of revenue is generated overseas, not reflected in domestic export statistics, due to increased overseas production.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-electrolyte" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNdU9TVE9Nb1RtSUNfT2M4cEtYcmNGQlZ3NlVZUTgwckd2VVJub2FheUZDZGFLS3VMQjhnUUdXOGF2b2FieF9PbnRJeUpoc1QxbDRFWXgtN0tsV0ZjakhqeDFQR3ZiYWxieHRMbjl0UktLWmhaV1ZNOWhsNXFwd1ZZZ1BmUDBnRDBLQXktVEpLSGxZOEhYWW51OFhfdkpRall6bEE?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">10</div>
+            <div class="badgeRow">
+              <span class="badge">electrolyte</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Solid-State Battery Explained: 3 Electrolytes, 0 Guarantees</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">shattered.io</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>This article provides an explanation of solid-state batteries, mentioning their three types of electrolytes.</li><li>However, it also emphasizes that there are no guarantees regarding their successful development or market adoption.</li><li>The piece likely delves into the complexities and uncertainties surrounding this advanced battery technology.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=518261" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">11</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">전기차 주춤하니 &#x27;ESS&#x27;가 구원투수… 배터리 소재株에 다시 돈 몰리나</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.pinpointnews.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">2차전지</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>As the electric vehicle market slows, energy storage systems (ESS) are emerging as a key driver for the battery industry.</li><li>This shift is leading to renewed investor interest in battery materials stocks.</li><li>The article suggests focusing on companies with proven customer acquisition, production competitiveness, and actual supply records rather than just thematic trends.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://www.joongang.co.kr/article/25491070" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">12</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.joongang.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Solid-state batteries, hailed as the &#x27;dream battery&#x27; due to their fire resistance and high energy density, are facing skepticism about their commercial viability.</li><li>The high cost of these batteries is a major concern, leading to doubts about their profitability.</li><li>Industry experts suggest that solid-state batteries might find initial applications in robots before widespread adoption in electric vehicles.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-electrolyte" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=518247" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">13</div>
+            <div class="badgeRow">
+              <span class="badge">electrolyte</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">LG화학·포스코퓨처엠 &#x27;신바람&#x27;…리튬 반등이 배터리株 살릴까</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.pinpointnews.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">LG화학</span><span class="chip">포스코퓨처엠</span><span class="chip">코스모화학</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>LG Chem and POSCO Future M are experiencing positive momentum in the battery sector.</li><li>The rebound in lithium prices could potentially boost the stock performance of battery companies.</li><li>Cosmo Chemical, Cheonbo, and Hwaseung are mentioned for their involvement in battery materials and recycling.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-28</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9zRHRDYkFGdi1IN1RPR01iTzlnRW5LN0ROSmdhWjMtYXBiMXItQUhJak92QWx3T2hTWUlRaHlXSC00ODdXTUFpdTZRa1hMcWFSWWowVUcwMUNpV2NPZVBiOHBSakpneVo5cHJpSFUyeVZvRGxETWFQRDQwZi0?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">14</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Why Mercedes&#x27; solid-state EQS battery is still years from showrooms</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">AutoNext.co</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Mercedes</span><span class="chip">EQS</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Mercedes&#x27; solid-state battery technology for the EQS model is still several years away from being available in showrooms.</li><li>This indicates that the commercialization of solid-state batteries for automotive applications faces significant development timelines.</li><li>The article highlights the challenges in bringing this advanced technology to market.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1pM0JDVmk0ckNpbUZPcW0zU0o4c0JKNVlKUVVnUmszYVBGQUhqTElmX2NfSDdFYVFETGZGVFVzZFIzckNodmhtNnp1NFgzMy1yalgxTlU4S0JUUXhVZ0sxVkV6UXFMTG13NThkSlZtNWtrVWpvTzU3MA?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">15</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Honda Seeks Nissan Investment in Joint EV Battery Venture: Report</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Drive Tesla Canada</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Honda</span><span class="chip">Nissan</span><span class="chip">Tesla</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Honda is reportedly seeking investment from Nissan for their joint electric vehicle (EV) battery venture.</li><li>This collaboration aims to strengthen their position in the competitive EV battery market.</li><li>The partnership could lead to shared development and production of next-generation battery technologies.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1FbnV4VTYzTmV4ajdUcnY2Zk9pd1dqOVFQQWxFVnB3RVI4RkZOZVM1SlZqSGdJX2FYaE1JcmhYRk5ydTFIb0JjWHYwYkozRmlYR0piLUt4dThXQnF2Z1VlNnphRS1MX0wxRlU3aFRQdTFDc0JXdlE?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">16</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Lithium Vs. Nickel: Which Tesla Models Use Each Battery Type?</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">BGR</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Tesla</span><span class="chip">BGR</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>This article compares the use of lithium and nickel in Tesla models.</li><li>It clarifies which specific Tesla models utilize batteries based on lithium versus nickel chemistries.</li><li>Understanding battery composition is crucial for consumers interested in EV performance and range.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWEJLNDhZbEYzVGNub19ORXd4M2dzOUhjYVNuMXJKanNYUXpsLVAxSzMyS0MxNTBfSEtidTA5b3NINm5neVJPeUxwX0x2NXlpXzhlNUNKdDRQY3ljUnVVZC13QUFFMEFaM0JQSHl6Q2wxdW9KOWlvYTYxOUhseXF5SV9pLTRVcTR5a2hKLWEwZmdfOUpEVkxpWjRhR29YV3JOYnRHWllMOXZsSVU4bEQ4ZVJiQTNfZnBTM2ZJU1dhZWN6dlBWdlZkc1NEWnVaSFRBS3fSAdcBQVVfeXFMTndraG11VjhUSTljZ3RTMHBHTG1pci1EdjhPRVU5T2JsTHBmVGFSMTU3SVloYks1cmVNbndRRXRZLTk1dVRtQ1pQeUpkM3RCNl9fdnpvNXZybnNCUjRCN0dDZkcwc3U2TDdVV29YYV8wLWpqdGxjZ0RWcUxiSkdwZ0Q4cWdLMXlFYVhtZFVacGw0cmtrblZxbThWTEtiVVh1b1c4Uk5YT1ZnclZyRmpqcURqQTkxa1E5U1FXTlJwR0FqYWF4bV9pSW5fOVIyblFNVzR1bDZJTEk?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">17</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Lithium-ion battery charger likely caused fire at Brooksville office building: HCFR</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">WFLA</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">HCFR</span><span class="chip">WFLA</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>A fire at a Brooksville office building is believed to have been caused by a lithium-ion battery charger.</li><li>This incident highlights the potential safety risks associated with battery charging equipment.</li><li>Fire officials have identified the likely cause of the fire.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5GRTFyVWw4UVZjOVVqM1BCNzd0OUx5eWI1eVdEYXFCTUtUYzI1cUF5NGZiY1Y4ZzZNcGpiMmFvamJrcG9LanFTekZvOXV6a3pHcTQweTB4a1JXb1pRdDhndktqSERtcVpxVUVvMmQwWGV5elI0YjNTeg?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">18</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">The Risks Of Using Old Lithium-Ion Batteries You Should Know About</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Engadget</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>This article discusses the potential risks associated with using old lithium-ion batteries.</li><li>It aims to inform readers about the safety concerns and precautions they should be aware of.</li><li>Understanding these risks is important for maintaining safety when handling or using aging battery technology.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTA0OXlrcEMwNXV1ZnIwOUxrRkdXVnViWmN6a3Z5QUhCVEM4WXBZanpiOFMweWVnYkh3SGgxb0dYNnJuUkRQd0Y0aWhkbDBxbGhKalY2ajVDbjA1TmgzS1hNWk1FWldxaWZtb3FvaTByZGtiOEFua1VsdXlqTmJjeXJHZm9HQQ?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">19</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">9to5Mac</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Belkin</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>Belkin has introduced new semi-solid-state batteries that are significantly lighter.</li><li>A hands-on review suggests these batteries offer a more convenient and portable experience.</li><li>The reduced weight is a key benefit of this new battery technology.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2026-12-27</div>
+          </div>
+        </a>
+        
+      </div>
+
+      <div class="bottom">
+        <div>우선순위: 공시/보도자료(1) &gt; 주요 언론(2) &gt; 업계/기타(3)</div>
+        <div><a href="../">아카이브로 이동</a></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
