@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>배터리 카드뉴스 - 2027-01-01</title>
+  <style>
+    :root {
+      --blue:#0B4EDB;
+      --blue2:#0A43C2;
+      --yellow:#FFD24A;
+      --ink:#0A1B3D;
+      --muted:#5B6B88;
+      --line:rgba(10,27,61,.10);
+      --card:#FFFFFF;
+      --panel:#F5F7FF;
+
+      /* category colors */
+      --cathode:#FF5A5F;
+      --anode:#00A870;
+      --electrolyte:#7C3AED;
+      --separator:#2563EB;
+      --solid:#F59E0B;
+      --sodium:#06B6D4;
+      --recycling:#10B981;
+      --equipment:#6B7280;
+      --policy:#EF4444;
+      --etc:#64748B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg,var(--blue),var(--blue2));
+      color: var(--ink);
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 16px 60px;
+    }
+    .frame {
+      background: var(--card);
+      border-radius: 22px;
+      border: 6px solid rgba(255,255,255,.25);
+      box-shadow: 0 14px 40px rgba(0,0,0,.18);
+      overflow:hidden;
+    }
+    .head {
+      padding: 26px 26px 18px;
+      background: #fff;
+    }
+    .pill {
+      display:inline-flex; align-items:center; gap:10px;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight:800;
+      border-radius: 14px;
+      padding: 10px 14px;
+      border: 3px solid rgba(11,78,219,.18);
+    }
+    .pill .dot {
+      width:28px;height:28px;border-radius:10px;
+      background: var(--blue);
+      color:#fff; display:flex; align-items:center; justify-content:center;
+      font-weight:900;
+    }
+    h1 {
+      margin:16px 0 0;
+      font-size: 34px;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin-top:10px; color: var(--muted); font-size: 14px; line-height:1.5;
+    }
+    .sub a { color: var(--blue); text-decoration: none; border-bottom:1px solid rgba(11,78,219,.25); }
+
+    .grid {
+      padding: 18px 26px 26px;
+      background: var(--panel);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 900px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .card {
+      --cat: var(--etc);
+      display:block;
+      text-decoration:none;
+      color:inherit;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+      box-shadow: 0 10px 20px rgba(10,27,61,.06);
+      transition: transform .08s ease, box-shadow .12s ease, border-color .12s ease;
+      border-left: 10px solid var(--cat);
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px rgba(10,27,61,.12);
+      border-color: rgba(11,78,219,.25);
+    }
+
+    /* category color binding */
+    .cat-cathode { --cat: var(--cathode); }
+    .cat-anode { --cat: var(--anode); }
+    .cat-electrolyte { --cat: var(--electrolyte); }
+    .cat-separator { --cat: var(--separator); }
+    .cat-solid_state { --cat: var(--solid); }
+    .cat-sodium { --cat: var(--sodium); }
+    .cat-recycling { --cat: var(--recycling); }
+    .cat-equipment { --cat: var(--equipment); }
+    .cat-policy { --cat: var(--policy); }
+    .cat-etc { --cat: var(--etc); }
+
+    .cardTop {
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+      margin-bottom: 10px;
+    }
+    .num {
+      width:44px;height:44px;border-radius:14px;
+      background: var(--blue);
+      color:#fff;
+      display:flex; align-items:center; justify-content:center;
+      font-weight: 900;
+      letter-spacing:.02em;
+      flex: 0 0 auto;
+    }
+    .badgeRow {
+      flex:1;
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      padding-top: 2px;
+    }
+    .badge {
+      display:inline-flex;
+      padding: 6px 10px;
+      background: color-mix(in srgb, var(--cat) 14%, white);
+      color: var(--cat);
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 12px;
+      border: 1px solid color-mix(in srgb, var(--cat) 22%, white);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+      font-weight: 800;
+    }
+    .title {
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+
+    .rows { margin-top: 8px; display: grid; gap: 8px; }
+    .row { display:flex; gap:10px; align-items:flex-start; }
+    .k { width:64px; flex:0 0 auto; font-size:12px; color: var(--muted); font-weight:900; }
+    .v { flex:1; font-size:13px; color:#223253; line-height:1.35; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; }
+    .chip {
+      display:inline-flex; align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(11,78,219,.14);
+      background: rgba(11,78,219,.06);
+      color:#0B4EDB;
+      font-weight:900;
+      font-size:12px;
+    }
+    .chip.muted {
+      background: #f2f4f8;
+      color:#6b7280;
+      border-color:#e5e7eb;
+    }
+
+    .summaryBox {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .summaryTitle {
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .summary {
+      margin: 0;
+      padding-left: 18px;
+      color: #223253;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .footer {
+      margin-top: 12px;
+      display:flex; justify-content:flex-end;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .bottom {
+      padding: 14px 26px 20px;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .bottom a { color: var(--blue); text-decoration:none; border-bottom:1px solid rgba(11,78,219,.25); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="frame">
+      <div class="head">
+        <div class="pill"><span class="dot">N</span> 오늘의 배터리 카드뉴스</div>
+        <h1>2027-01-01 전날 뉴스 TOP</h1>
+        <div class="sub">
+          카드 클릭 시 원문이 새 탭에서 열립니다. · <a href="../">전체 아카이브</a>
+        </div>
+      </div>
+
+      <div class="grid">
+        
+        <a class="card cat-solid_state" href="https://www.asiatime.co.kr/article/20261230500119" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">01</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">[삼성SDI, 배터리의 미래를 열다]④ 전고체부터 휴머노이드까지…미래 ...</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.asiatime.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">삼성SDI</span><span class="chip">첨단산업</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>삼성SDI는 전고체 배터리 상용화를 준비하며 차세대 기술 확보에 나서고 있습니다.</li><li>휴머노이드 및 항공우주 분야로의 배터리 수요 확대에 대응하고 있습니다.</li><li>첨단 산업에 맞춤형 배터리를 제공하여 시장 차별화를 꾀하고 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-02</div>
+          </div>
+        </a>
+        
+        <a class="card cat-equipment" href="https://www.mk.co.kr/article/12247759" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">02</div>
+            <div class="badgeRow">
+              <span class="badge">장비</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">美 전기차 성장 둔화 직격탄 … K배터리 계약해지에 &#x27;흔들&#x27;</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.mk.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">SK온</span><span class="chip">포드</span><span class="chip">블루오벌SK</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>미국 전기차 시장 성장 둔화로 인해 국내 배터리 기업들이 계약 해지 위기에 놓였습니다.</li><li>SK온과 포드의 합작법인 블루오벌SK 체제 종료 여파로 국내 기업들은 총 1100억원 규모의 계약 해지를 경험했습니다.</li><li>이는 2차전지 조립공정 제조 설비 공급 계약에도 영향을 미쳤습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxORllVS2N6TElzYkx0cE1NOWt6YTZDcmRra0RFcG94RnVkSGlHQWFVMmE5QWhTb3dQZWo2YlBTYzNlSnJmWkdrZ2RSVUVJQ29VNnBEckNUWmxiV2hIVWVOOERXcDdSbHZ6RU1ERC1DYWxYNVNnbC1sdFk4bHRpbkItUTJZbmNxaHdVeVhHNlVjMFZUZk00alJNRGlrYw?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">03</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">How Toyota’s Solid-State Battery Roadmap Aims To Deliver 745 Miles Of Range And 10-Minute Charging</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">CarBuzz</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Toyota</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>토요타는 전고체 배터리 로드맵을 통해 745마일 주행 거리와 10분 충전 시간을 목표로 하고 있습니다.</li><li>이는 기존 전기차 배터리 기술의 한계를 극복하려는 시도입니다.</li><li>이러한 기술 발전은 전기차의 실용성을 크게 향상시킬 것으로 기대됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQR1l3VDhYZ1VaVWlJSURSRzFua3RlbTVFRnktWUFoZ1o3OUdXMmVRUFg2VWtHSzlBZzk1S2hDWm9GeVNSRC1mcGNzdC1RRjk4d0h3OHBsSGlPN2RsSWduUjJBSE9RUVc1b2VaSVBQbldpT0w0c3oybEd4TEpXdmdCX19XeXFMLUtFaUhzZDdySHBKUUZOOHdiYWZRTzczdHRCMjJxWnFMS0VRcGk2VnJMMW42LTkzbVdhVkFDdi01RkhZc3JNU1E?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">04</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">pv magazine Global</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>2026년 에너지 시장에서는 더 큰 저장 셀이 양산될 것으로 예상됩니다.</li><li>리튬 가격 변동성이 이러한 변화에 영향을 미칠 것으로 보입니다.</li><li>이는 에너지 저장 시스템(ESS) 시장의 성장을 촉진할 수 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://it.chosun.com/news/articleView.html?idxno=3000000004385" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">05</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">[2027 it피플] 배터리 3사 수장, 中 파고 뚫고 ESS 수익화 승부수</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">it.chosun.com</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">LG엔솔</span><span class="chip">삼성SDI</span><span class="chip">SK온</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>국내 배터리 3사 최고경영진은 중국 시장의 어려움을 극복하고 ESS 사업 수익화에 집중하고 있습니다.</li><li>김동명 LG엔솔 사장은 북미 ESS 및 원통형 배터리 수익화가 관건이라고 밝혔습니다.</li><li>최주선 삼성SDI 사장은 수익성 회복과 전고체 배터리 양산을, 이용욱 SK온 사장은 재무 부담 완화와 보조금 없는 흑자 전환을 과제로 안고 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-02</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://www.newsclaim.co.kr/news/articleView.html?idxno=3089678" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">06</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">삼성SDI 채용·연봉·복지… 최주선 대표와 ESS 흑자 전환</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.newsclaim.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">삼성SDI</span><span class="chip">LFP</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>삼성SDI의 최주선 대표는 올해를 턴어라운드 원년으로 삼고 ESS, LFP, 전고체 배터리에 집중하고 있습니다.</li><li>2026년 3월 주주총회에서는 하반기 분기 흑자 전환을 약속했습니다.</li><li>이사회는 사내이사 3명과 사외이사로 구성되어 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-02</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNU01KS003UHFZaV9KckxHRUlBNnlLbTl1ZlVQQjIzOE5YUDVmX1BXZG1yOEpsQlFKb0xYY050YVJNR1l6cno2VFRTWGRhLWRUZldoNkg5ZGVrYUk5and1WGxSQmhjVmw4VWZlUmhmcWJneEFFUzlnV21WTkVnWGhqWGxEVl8xa19rZTBhVEtBa29kZjYxazVtN1ZsZXluNGp2YUdaNDN1LVBYM29MVzdrcTQzYw?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">07</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Battery Stocks Split as Lithium Producers Firm Up, Startups Lag</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">ChartMill</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>배터리 주식 시장은 리튬 생산 업체는 강세를 보이는 반면 스타트업은 부진하며 양극화되는 모습을 보이고 있습니다.</li><li>이는 배터리 산업 내 기업들의 성장세가 엇갈리고 있음을 시사합니다.</li><li>투자자들은 이러한 시장 동향을 주시하며 투자 결정을 내릴 것으로 예상됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-policy" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDcwNEctOWhzSjR1MWVVMmplTVhQckEyMERpV3RvRzFHTmdSNEhrQktGd1FFcHJpY1dRMjhfU1VhZXFfVzBNTkE4X3lsOUdtZlVheFYzMG4xbzFBdWJMa0dYYURDcXZCOXRCOWNod3pwdzdtQlkwTXV4aER4eXVNTEtTNnoxaGJxN2hLMlJRZng2MVAtb0JhMC03eWRXSmZOMlRCU2JiUGxFaFQ4?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">08</div>
+            <div class="badgeRow">
+              <span class="badge">정책</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Maryland Company Develops a New Approach to Battery Technology</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">WBFF</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">WBFF</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>메릴랜드의 한 회사가 새로운 배터리 기술 접근 방식을 개발했습니다.</li><li>이 기술은 기존 배터리 성능을 향상시키거나 새로운 기능을 추가할 수 있을 것으로 기대됩니다.</li><li>이는 배터리 산업의 혁신을 이끌 잠재력을 가지고 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://www.sisajournal-e.com/news/articleView.html?idxno=426151" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">09</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">니켈부터 전구체까지···인도네시아에 눈 돌리는 韓 양극재 기업들</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.sisajournal-e.com</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">엘앤에프</span><span class="chip">LFP</span><span class="chip">NCM</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>국내 양극재 기업들이 니켈부터 전구체까지 인도네시아 시장에 주목하고 있습니다.</li><li>북미 전기차 시장 부진과 LFP 배터리의 약진 속에서 새로운 사업 기회를 모색하고 있습니다.</li><li>엘앤에프는 현지 생산 시설을 통해 NCM 전구체 확보에 나설 것으로 보입니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-02</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://www.newsway.co.kr/news/view?ud=2026123015354138667" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">10</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">中 배터리 수출 부가세 환급 폐지…한·중 ESS 수주전 새 변수</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.newsway.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">LG에너지솔루션</span><span class="chip">삼성SDI</span><span class="chip">CATL</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>중국의 배터리 수출 부가세 환급 폐지 결정은 한중 ESS 수주전에 새로운 변수로 작용할 전망입니다.</li><li>지난해 1~9월 북미 ESS용 리튬이온 배터리 시장에서 LG에너지솔루션과 삼성SDI의 합산 점유율은 20.9%로 상승했습니다.</li><li>이는 중국 CATL 및 하이티움과의 경쟁 구도에 영향을 미칠 수 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-02</div>
+          </div>
+        </a>
+        
+        <a class="card cat-recycling" href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1tTlFWYm9Ed011WnY1aVIxekxaN3RDcTRHSmkzOGRuREVFV19DZklFRUk0cDY2d3BXNjJ6cXJ5RC02Y1BiNjQ3Q1NCQk9OOTJaMTVUMURPRWdkSmM0RGJlWElmb3hQRWYyVGF3bk1vTk5JN3M?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">11</div>
+            <div class="badgeRow">
+              <span class="badge">재활용</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Can EV Batteries Power Their Own Recycling?</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Securities.io</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>전기차 배터리의 자체 재활용 가능성에 대한 논의가 이루어지고 있습니다.</li><li>이는 배터리 수명 주기 관리 및 지속 가능성 확보를 위한 중요한 과제입니다.</li><li>효율적인 재활용 시스템 구축은 미래 배터리 산업의 핵심 요소가 될 것입니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaTVzQWtwRFdJMko0UU56T2g2aVZpNzdDMjU1LS10aDFTam44bzVMTWdJY2l4S28xd01mSlVMVE5HRWVVN2VON0FMYVFRX0pPLWdHTmFyTU5uVktLcFpDdG9fZmVCdktwY29Gb2pwd2Q?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">12</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Pentagon Signs $250 Million Conditional Loan for Forge Nano Battery Plant</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">The Defense Post</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Forge Nano</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>미 국방부는 포지 나노 배터리 공장을 위해 2억 5천만 달러의 조건부 대출을 승인했습니다.</li><li>이는 미국 내 배터리 생산 능력 강화 및 공급망 안정을 위한 조치입니다.</li><li>포지 나노는 이 자금을 활용하여 배터리 생산 시설을 확장할 계획입니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-solid_state" href="https://www.cbci.co.kr/news/articleView.html?idxno=640684" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">13</div>
+            <div class="badgeRow">
+              <span class="badge">전고체</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">에코프로비엠 9%대 상승·나노신소재 6%대…전고체배터리주 대체로 강세</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">www.cbci.co.kr</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">에코프로비엠</span><span class="chip">나노신소재</span><span class="chip">대주전자재료</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>전고체 배터리 관련주들이 대체로 강세를 보이며 상승세를 타고 있습니다.</li><li>에코프로비엠은 9%대 상승률을 기록했으며, 나노신소재와 대주전자재료도 5~6%대 상승했습니다.</li><li>이는 전고체 배터리 기술 상용화에 대한 시장의 기대감을 반영하는 것으로 풀이됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-02</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFpxNTVhMTFRd3psRXpxS0Y2QU4wOG1jMHBFOGxYU29RZWg2Vk9iRndubDVtNHB1Nkl2M3FmMTJWNkxLMXdhT0hfS2I4Mk9zdTVwcTVoaVRKakw1UzQ5NHB3a1ZIUkdqRVJKb0lJZGRfcVEzRGpoa2lxNnY2ZFM1RzVRNmtlNWJoTDNvWXFSdGlUYWZWYnhndEdpUTRweGRiWVdudlItbkg?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">14</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Stellantis Offloads Stake in USA Battery JV</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Rigzone</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Stellantis</span><span class="chip">USA</span><span class="chip">JV</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>스텔란티스는 미국 내 배터리 합작법인 지분을 매각했습니다.</li><li>이는 스텔란티스의 배터리 사업 전략 변화를 시사합니다.</li><li>이번 지분 매각은 향후 배터리 시장 재편에 영향을 미칠 수 있습니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-recycling" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxOQnZaeXA4TG1HUVBDSV9kMnhsSHFWQkplVGdwdld1aFNBWktsbEFQcGJ1SWJ4dDdpVGJtaXIxNk5kR1JBdmM2Ni1hM2hFR1l2LUJPNlV2WXBsanM3X1BqSmhIdnN2Nl9fcEgxY2VTRzJWTHR4clRVVkRhWGpyVlFMeF9RQkZzSExHS0dJeW84b0Nxb0ZBVTh5LW9ZakNDdjRhcURNazRLRVM4WGIyWEVwYV9ZM09mWkp0VU1KSThKN0FnNnhqZURRNklGWFE?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">15</div>
+            <div class="badgeRow">
+              <span class="badge">재활용</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Oregon’s new battery recycling law starts Friday, but don’t change your habits yet</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Central Oregon Daily</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip muted">-</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>오리건주의 새로운 배터리 재활용 법규가 금요일부터 시행됩니다.</li><li>하지만 아직 소비자들이 즉시 습관을 바꿀 필요는 없습니다.</li><li>이는 배터리 폐기물 관리 및 재활용률 향상을 위한 조치입니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-etc" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPTUN0M0tsSXhXMktuWGJIZncyZ01NaVdBQ2REWWZHQWFSdU1DN21RbUNELThfbzNmNHhoSmhYUzMySk9xZnRuajdRNDlLQkE1a2Y4NHBYcEFTdWlFdEF5ejNlUFItbjI3Qi1XV1FwZUtnRm1KQ0duWC1uR3FhUTdZVjQxV0FPU2p3YURpNXo2OUVUVFFlMFZ6NGRILXpkQThFOTY5NDdXYzc3aE9RMldRMjVEME96NmdYOWFRa2llLWZ2ZmM3ZlE?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">16</div>
+            <div class="badgeRow">
+              <span class="badge">기타</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Eastman Enters Electric Two-Wheeler Battery Market With Two New Lithium Battery Launches</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">BW Auto World</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">Eastman</span><span class="chip">BW</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>이스트만은 두 가지 새로운 리튬 배터리 출시를 통해 전기 이륜차 배터리 시장에 진출했습니다.</li><li>이번 신제품 출시는 이스트만의 배터리 사업 포트폴리오 확장을 의미합니다.</li><li>이는 전기 이륜차 시장의 성장에 기여할 것으로 기대됩니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+        <a class="card cat-cathode" href="https://news.google.com/rss/articles/CBMickFVX3lxTFBfVnJkNEhwV2pIM0thbnVkNTdHZGt1WUxkX2VWR3lBUUlLOTJuOURVVTlObzN0SkQyQmx1dXZyUnJrTDFKMURKWTNCMi1VRWEwNWR2Sm5QUWtVblNJZVFPQktabUFxLS1BTXpWclpCLVYzdw?oc=5" target="_blank" rel="noopener noreferrer">
+          <div class="cardTop">
+            <div class="num">17</div>
+            <div class="badgeRow">
+              <span class="badge">cathode</span>
+              <span class="meta">Tier 3</span>
+            </div>
+          </div>
+
+          <div class="title">Oregon Battery Disposal Ban</div>
+
+          <div class="rows">
+            <div class="row">
+              <div class="k">언론사</div>
+              <div class="v">Deschutes County, OR (.gov)</div>
+            </div>
+            <div class="row">
+              <div class="k">관련기업</div>
+              <div class="v chips"><span class="chip">OR</span></div>
+            </div>
+          </div>
+
+          <div class="summaryBox">
+            <div class="summaryTitle">3문장 요약</div>
+            <ul class="summary"><li>오리건주에서 배터리 폐기 금지 규정이 시행됩니다.</li><li>이는 환경 보호 및 자원 재활용을 위한 중요한 정책입니다.</li><li>주민들은 해당 규정에 따라 배터리를 올바르게 폐기해야 합니다.</li></ul>
+          </div>
+
+          <div class="footer">
+            <div>2027-01-01</div>
+          </div>
+        </a>
+        
+      </div>
+
+      <div class="bottom">
+        <div>우선순위: 공시/보도자료(1) &gt; 주요 언론(2) &gt; 업계/기타(3)</div>
+        <div><a href="../">아카이브로 이동</a></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
